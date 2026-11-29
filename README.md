@@ -244,9 +244,10 @@ Apps that can be used across multiple social media apps.
 
 |  # |  |  |  Name | Platform | Description |
 |:--:| --- | --- | --- | --- | --- |
-| 1. | 🟥 | | [Threads Downloader](https://threadsdownloader.com) | Web | Threads Video Downloader |
-| 2. | 🟩 | | [ThreadFaker](https://threadfaker.com) | Web | Fake Threads Post Generator |
-| 3. | 🟩 | | [Threads Circles](https://threadscircles.com) | Web | Create your own Threads interaction circle |
+| 1. | 🟥 | | [SiloSave](https://silosave.com/threads-downloader) | Web | Save videos, photos and post text from public Threads posts; free, no sign-up |
+| 2. | 🟥 | | [Threads Downloader](https://threadsdownloader.com) | Web | Threads Video Downloader |
+| 3. | 🟩 | | [ThreadFaker](https://threadfaker.com) | Web | Fake Threads Post Generator |
+| 4. | 🟩 | | [Threads Circles](https://threadscircles.com) | Web | Create your own Threads interaction circle |
 
 * * *
 
