@@ -87,11 +87,12 @@ If you would like to add a project or suggest some other correction, edit this r
 | 15. | 🟦 | | [Kards](https://apps.apple.com/us/app/apple-store/id1448729099) | iOS | Instagram stories editor | 
 | 16. | 🟨 | | [Later](https://later.com/auto-publish/) | Web | Auto Publish for Instagram | 
 | 17. | 🟦 | | [Line Break Generator](https://pallyy.com/tools/instagram-line-break) | Web | Instagram Line Break Generator |
-| 18. | 🟥 | | [Stories Download](https://storiesdownload.com/) | Web | Free Instagram Story downloader for public Reels and posts in HD, no login or watermark. |
-| 19. | 🟥 | | [Turn](https://www.turn.audio/) | Web | Turn your audio into videos you can share on Instagram | 
-| 20. | 🟦 | | Unfold | [iOS](https://apps.apple.com/us/app/unfold-create-stories/id1247275033), [Android](https://play.google.com/store/apps/details?id=com.moonlab.unfold) | Create beautiful stories for Instagram |
-| 21. | 🟧 | | [UpGrow Engagement Calculator](https://www.upgrow.com/free-instagram-tools/instagram-engagement-calculator) | Web | Free engagement rate calculator for any public Instagram account |
-| 22. | 🟦 | | [ViewSocials](https://viewsocials.com/) | Web | Profile Viewer and Instagram Downloader |
+| 18. | 🟧 | | [PenguinRadar](https://penguinradar.com/) | Web, [MCP server](https://penguinradar.com/mcp) | Instagram viewer, tracker and analyzer for public accounts: view stories and track detected new follows, followers and unfollows over time |
+| 19. | 🟥 | | [Stories Download](https://storiesdownload.com/) | Web | Free Instagram Story downloader for public Reels and posts in HD, no login or watermark. |
+| 20. | 🟥 | | [Turn](https://www.turn.audio/) | Web | Turn your audio into videos you can share on Instagram | 
+| 21. | 🟦 | | Unfold | [iOS](https://apps.apple.com/us/app/unfold-create-stories/id1247275033), [Android](https://play.google.com/store/apps/details?id=com.moonlab.unfold) | Create beautiful stories for Instagram |
+| 22. | 🟧 | | [UpGrow Engagement Calculator](https://www.upgrow.com/free-instagram-tools/instagram-engagement-calculator) | Web | Free engagement rate calculator for any public Instagram account |
+| 23. | 🟦 | | [ViewSocials](https://viewsocials.com/) | Web | Profile Viewer and Instagram Downloader |
 
 
 * * *
@@ -104,13 +105,14 @@ If you would like to add a project or suggest some other correction, edit this r
 | 2.  | 🟫 | [❋](https://github.com/ebx/ebx-linkedin-sdk) | [ebx-linkedin-sdk](https://github.com/ebx/ebx-linkedin-sdk) | Java | A pure Java LinkedIn API client which implements the v2 API |
 | 3.  | 🟨 | | [HeyReagent](https://heyreagent.com/?utm_source=social-media-hacker-list&utm_medium=listing) | Web | AI agent and hosted MCP server for your own LinkedIn account: read your inbox, send messages and invitations, search people, and work with posts |
 | 4.  | 🟨 | | [LinkedIn Lead Generator](https://getleadfox.com/) | Web | Auto reply, and find emails and details of people who commented on your post. |
-| 5.  | 🟨 | [❋](https://github.com/JMPerez/linkedin-to-json-resume) | [LinkedIn to Json Résumé](https://jmperezperez.com/linkedin-to-json-resume/) | Web | An exporter from a LinkedIn profile to JSON Résumé |
-| 6.  | 🟫 | [❋](https://github.com/eracle/linkedin) | [Linkedin Scraper](https://github.com/eracle/linkedin) | Python | Linkedin Scraper using Selenium Web Driver |
-| 7.  | 🟫 | [❋](https://github.com/joeyism/linkedin_scraper) | [Linkedin Scraper](https://github.com/joeyism/linkedin_scraper) | Python | Scrape Linkedin for user data |
-| 8.  | 🟨 | | [LinkedNav](https://www.linkednav.com/?utm_source=social-media-hacker-list&utm_medium=listing) | Web | Detects LinkedIn buying signals and sends personalized outreach you approve, with a hosted MCP server for AI assistants |
-| 9.  | 🟨 | | [Reply Email Finder](https://chromewebstore.google.com/detail/reply-linkedin-email-find/amcdijdgmckgkkahhcobikllddfbfidi) | Extension | Automated email search on LinkedIn |
-| 10. | 🟧 | | [Resume Worded](https://resumeworded.com/linkedin-review/) | Web | AI powered resume analysis |
-| 11. | 🟧 | | [Taplio](https://taplio.com/) | Web | Content scheduling and analytics service  |
+| 5.  | 🟫 | | [LinkedIn Profile API](https://apify.com/johnvc/linkedin-profile-api) | Web, API, MCP | Public LinkedIn profiles as JSON from one or many profile URLs: name, headline, location, current company, experience, education and follower count; paid per profile on Apify |
+| 6.  | 🟨 | [❋](https://github.com/JMPerez/linkedin-to-json-resume) | [LinkedIn to Json Résumé](https://jmperezperez.com/linkedin-to-json-resume/) | Web | An exporter from a LinkedIn profile to JSON Résumé |
+| 7.  | 🟫 | [❋](https://github.com/eracle/linkedin) | [Linkedin Scraper](https://github.com/eracle/linkedin) | Python | Linkedin Scraper using Selenium Web Driver |
+| 8.  | 🟫 | [❋](https://github.com/joeyism/linkedin_scraper) | [Linkedin Scraper](https://github.com/joeyism/linkedin_scraper) | Python | Scrape Linkedin for user data |
+| 9.  | 🟨 | | [LinkedNav](https://www.linkednav.com/?utm_source=social-media-hacker-list&utm_medium=listing) | Web | Detects LinkedIn buying signals and sends personalized outreach you approve, with a hosted MCP server for AI assistants |
+| 10. | 🟨 | | [Reply Email Finder](https://chromewebstore.google.com/detail/reply-linkedin-email-find/amcdijdgmckgkkahhcobikllddfbfidi) | Extension | Automated email search on LinkedIn |
+| 11. | 🟧 | | [Resume Worded](https://resumeworded.com/linkedin-review/) | Web | AI powered resume analysis |
+| 12. | 🟧 | | [Taplio](https://taplio.com/) | Web | Content scheduling and analytics service  |
 
 * * *
 
@@ -257,28 +259,29 @@ Apps that can be used across multiple social media apps.
 |:---:| --- |--| --- | --- | --- |
 | 1.  | 🟥 |  | [hhhtik.com](https://hhhtik.com/) | Web | Download TikTok videos without watermark in HD MP4 or convert to MP3 |
 | 2.  | 🟥 |  | [PeekTok](https://peektok.net/) | Web | View public profile, watch videos, and download — no TikTok account needed. |
-| 3.  | 🟥 |  | [SnapTik Downloader](https://snaptik.pro/) | Web | TikTok Video Downloader Without Watermark |
-| 4.  | 🟥 |  | [SSSTikTok](https://ssstik.link/) | Web | No-Watermark TikTok Video Downloader |
-| 5.  | 🟧 |  | [SearchComments](https://searchcomments.com/) | Web | Search public TikTok and YouTube comments by text or author, filter the results, and download a basic CSV for free without a social account login |
-| 6.  | 🟥 |  | [TikFace](https://tikface.com/) | Web | TikTok Web Profile Viewer |
-| 7.  | 🟥 |  | [Tik.ninja](https://tik.ninja/) | Web | Fast and free TikTok viewer and downloader |
-| 8.  | 🟥 |  | [Tikstory](https://tikstory.net/) | Web | Best TikTok Story Viewer |
-| 9.  | 🟫 | [❋](https://github.com/davidteather/TikTok-Api) | [TikTok-Api](https://github.com/davidteather/TikTok-Api) | Python | The Unofficial TikTok API Wrapper In Python |
-| 10. | 🟫 | [❋](https://github.com/makiisthenes/TiktokAutoUploader) | [TiktokAutoUploader](https://github.com/makiisthenes/TiktokAutoUploader) | Python | CLI to handle TikTok video uploads and edits |
-| 11. | 🟥 |  | [TikTok Downloader](https://tiktokdownloader.com) | Web | TikTok Video Downloader |
-| 12. | 🟥 |  | [TikTokio](https://tiktokio.com/) | Web | Fast and Free TikTok Video Downloader |
-| 13. | 🟫 | [❋](https://github.com/isaackogan/TikTokLive) | [TikTokLive](https://github.com/isaackogan/TikTokLive) | Python | Receive livestream events in realtime from TikTok LIVE |
-| 14. | 🟫 | [❋](https://github.com/zerodytrash/TikTok-Live-Connector) | [TikTok-Live-Connector](https://github.com/zerodytrash/TikTok-Live-Connector) | Node.js | Node.js library to receive live stream events |
-| 15. | 🟫 | [❋](https://github.com/jwdeveloper/TikTokLiveJava) | [TikTokLiveJava](https://github.com/jwdeveloper/TikTokLiveJava) | Java | Implementation of TikTok Live-Connector library to track live stream events |
-| 16. | 🟧 | [❋](https://github.com/conoro/tiktok-rss-flat) | [TikTok RSS](https://github.com/conoro/tiktok-rss-flat) | GH Actions | Generate RSS feeds for TikTok accounts |
-| 17. | 🟫 | [❋](https://github.com/carcabot/tiktok-signature) | [tiktok-signature](https://github.com/carcabot/tiktok-signature) | Node.js | Generate tiktok signature tokens |
-| 18. | 🟥 |  | [TikTok Viewer](https://ttonlineviewer.com/) | Web | Anonymous TikTok viewer for public profiles and stories |
-| 19. | 🟥 | | [Tikvoya](https://tikvoya.com/) | Web | View public TikTok profiles, recent videos, comments, and available follower lists without a TikTok login |
-| 20. | 🟧 |  | [TKMetrics](https://tkmetrics.com/) | Web | TikTok creator stats: profile pages for 1,300+ creators (followers, engagement, earnings estimates), sample reports with plays and posting times, and a free money calculator; creator search and CSV exports are paid |
-| 21. | 🟥 |  | [Toklookup](https://toklookup.click/) | Web | View TikTok Story, Repost & Profile anonymously |
-| 22. | 🟥 |  | [VidQuark](https://vidquark.com/) | Web | Save individual public TikTok videos as MP4 or convert available audio to MP3, with file-saving guides |
-| 23. | 🟥 |  | [ViewTikStories](https://viewtikstories.com/) | Web | View and download public TikTok Stories and videos anonymously |
-| 24. | 🟥 |  | [ViewTiktok](https://viewtiktok.com/) | Web | TikTok video, music, photo and slideshow downloader, with public profile and story viewing tools |
+| 3.  | 🟥 |  | [RepostView](https://repostview.com/) | Web | View available reposts from public TikTok profiles and open the original videos |
+| 4.  | 🟧 |  | [SearchComments](https://searchcomments.com/) | Web | Search public TikTok and YouTube comments by text or author, filter the results, and download a basic CSV for free without a social account login |
+| 5.  | 🟥 |  | [SnapTik Downloader](https://snaptik.pro/) | Web | TikTok Video Downloader Without Watermark |
+| 6.  | 🟥 |  | [SSSTikTok](https://ssstik.link/) | Web | No-Watermark TikTok Video Downloader |
+| 7.  | 🟥 |  | [TikFace](https://tikface.com/) | Web | TikTok Web Profile Viewer |
+| 8.  | 🟥 |  | [Tik.ninja](https://tik.ninja/) | Web | Fast and free TikTok viewer and downloader |
+| 9.  | 🟥 |  | [Tikstory](https://tikstory.net/) | Web | Best TikTok Story Viewer |
+| 10. | 🟫 | [❋](https://github.com/davidteather/TikTok-Api) | [TikTok-Api](https://github.com/davidteather/TikTok-Api) | Python | The Unofficial TikTok API Wrapper In Python |
+| 11. | 🟫 | [❋](https://github.com/makiisthenes/TiktokAutoUploader) | [TiktokAutoUploader](https://github.com/makiisthenes/TiktokAutoUploader) | Python | CLI to handle TikTok video uploads and edits |
+| 12. | 🟥 |  | [TikTok Downloader](https://tiktokdownloader.com) | Web | TikTok Video Downloader |
+| 13. | 🟥 |  | [TikTokio](https://tiktokio.com/) | Web | Fast and Free TikTok Video Downloader |
+| 14. | 🟫 | [❋](https://github.com/isaackogan/TikTokLive) | [TikTokLive](https://github.com/isaackogan/TikTokLive) | Python | Receive livestream events in realtime from TikTok LIVE |
+| 15. | 🟫 | [❋](https://github.com/zerodytrash/TikTok-Live-Connector) | [TikTok-Live-Connector](https://github.com/zerodytrash/TikTok-Live-Connector) | Node.js | Node.js library to receive live stream events |
+| 16. | 🟫 | [❋](https://github.com/jwdeveloper/TikTokLiveJava) | [TikTokLiveJava](https://github.com/jwdeveloper/TikTokLiveJava) | Java | Implementation of TikTok Live-Connector library to track live stream events |
+| 17. | 🟧 | [❋](https://github.com/conoro/tiktok-rss-flat) | [TikTok RSS](https://github.com/conoro/tiktok-rss-flat) | GH Actions | Generate RSS feeds for TikTok accounts |
+| 18. | 🟫 | [❋](https://github.com/carcabot/tiktok-signature) | [tiktok-signature](https://github.com/carcabot/tiktok-signature) | Node.js | Generate tiktok signature tokens |
+| 19. | 🟥 |  | [TikTok Viewer](https://ttonlineviewer.com/) | Web | Anonymous TikTok viewer for public profiles and stories |
+| 20. | 🟥 | | [Tikvoya](https://tikvoya.com/) | Web | View public TikTok profiles, recent videos, comments, and available follower lists without a TikTok login |
+| 21. | 🟧 |  | [TKMetrics](https://tkmetrics.com/) | Web | TikTok creator stats: profile pages for 1,300+ creators (followers, engagement, earnings estimates), sample reports with plays and posting times, and a free money calculator; creator search and CSV exports are paid |
+| 22. | 🟥 |  | [Toklookup](https://toklookup.click/) | Web | View TikTok Story, Repost & Profile anonymously |
+| 23. | 🟥 |  | [VidQuark](https://vidquark.com/) | Web | Save individual public TikTok videos as MP4 or convert available audio to MP3, with file-saving guides |
+| 24. | 🟥 |  | [ViewTikStories](https://viewtikstories.com/) | Web | View and download public TikTok Stories and videos anonymously |
+| 25. | 🟥 |  | [ViewTiktok](https://viewtiktok.com/) | Web | TikTok video, music, photo and slideshow downloader, with public profile and story viewing tools |
 
 * * *
 
