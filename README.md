@@ -259,25 +259,26 @@ Apps that can be used across multiple social media apps.
 | 2.  | 🟥 |  | [PeekTok](https://peektok.net/) | Web | View public profile, watch videos, and download — no TikTok account needed. |
 | 3.  | 🟥 |  | [SnapTik Downloader](https://snaptik.pro/) | Web | TikTok Video Downloader Without Watermark |
 | 4.  | 🟥 |  | [SSSTikTok](https://ssstik.link/) | Web | No-Watermark TikTok Video Downloader |
-| 5.  | 🟥 |  | [TikFace](https://tikface.com/) | Web | TikTok Web Profile Viewer |
-| 6.  | 🟥 |  | [Tik.ninja](https://tik.ninja/) | Web | Fast and free TikTok viewer and downloader |
-| 7.  | 🟥 |  | [Tikstory](https://tikstory.net/) | Web | Best TikTok Story Viewer |
-| 8.  | 🟫 | [❋](https://github.com/davidteather/TikTok-Api) | [TikTok-Api](https://github.com/davidteather/TikTok-Api) | Python | The Unofficial TikTok API Wrapper In Python |
-| 9.  | 🟫 | [❋](https://github.com/makiisthenes/TiktokAutoUploader) | [TiktokAutoUploader](https://github.com/makiisthenes/TiktokAutoUploader) | Python | CLI to handle TikTok video uploads and edits |
-| 10. | 🟥 |  | [TikTok Downloader](https://tiktokdownloader.com) | Web | TikTok Video Downloader |
-| 11. | 🟥 |  | [TikTokio](https://tiktokio.com/) | Web | Fast and Free TikTok Video Downloader |
-| 12. | 🟫 | [❋](https://github.com/isaackogan/TikTokLive) | [TikTokLive](https://github.com/isaackogan/TikTokLive) | Python | Receive livestream events in realtime from TikTok LIVE |
-| 13. | 🟫 | [❋](https://github.com/zerodytrash/TikTok-Live-Connector) | [TikTok-Live-Connector](https://github.com/zerodytrash/TikTok-Live-Connector) | Node.js | Node.js library to receive live stream events |
-| 14. | 🟫 | [❋](https://github.com/jwdeveloper/TikTokLiveJava) | [TikTokLiveJava](https://github.com/jwdeveloper/TikTokLiveJava) | Java | Implementation of TikTok Live-Connector library to track live stream events |
-| 15. | 🟧 | [❋](https://github.com/conoro/tiktok-rss-flat) | [TikTok RSS](https://github.com/conoro/tiktok-rss-flat) | GH Actions | Generate RSS feeds for TikTok accounts |
-| 16. | 🟫 | [❋](https://github.com/carcabot/tiktok-signature) | [tiktok-signature](https://github.com/carcabot/tiktok-signature) | Node.js | Generate tiktok signature tokens |
-| 17. | 🟥 |  | [TikTok Viewer](https://ttonlineviewer.com/) | Web | Anonymous TikTok viewer for public profiles and stories |
-| 18. | 🟥 | | [Tikvoya](https://tikvoya.com/) | Web | View public TikTok profiles, recent videos, comments, and available follower lists without a TikTok login |
-| 19. | 🟧 |  | [TKMetrics](https://tkmetrics.com/) | Web | TikTok creator stats: profile pages for 1,300+ creators (followers, engagement, earnings estimates), sample reports with plays and posting times, and a free money calculator; creator search and CSV exports are paid |
-| 20. | 🟥 |  | [Toklookup](https://toklookup.click/) | Web | View TikTok Story, Repost & Profile anonymously |
-| 21. | 🟥 |  | [VidQuark](https://vidquark.com/) | Web | Save individual public TikTok videos as MP4 or convert available audio to MP3, with file-saving guides |
-| 22. | 🟥 |  | [ViewTikStories](https://viewtikstories.com/) | Web | View and download public TikTok Stories and videos anonymously |
-| 23. | 🟥 |  | [ViewTiktok](https://viewtiktok.com/) | Web | TikTok video, music, photo and slideshow downloader, with public profile and story viewing tools |
+| 5.  | 🟧 |  | [SearchComments](https://searchcomments.com/) | Web | Search public TikTok and YouTube comments by text or author, filter the results, and download a basic CSV for free without a social account login |
+| 6.  | 🟥 |  | [TikFace](https://tikface.com/) | Web | TikTok Web Profile Viewer |
+| 7.  | 🟥 |  | [Tik.ninja](https://tik.ninja/) | Web | Fast and free TikTok viewer and downloader |
+| 8.  | 🟥 |  | [Tikstory](https://tikstory.net/) | Web | Best TikTok Story Viewer |
+| 9.  | 🟫 | [❋](https://github.com/davidteather/TikTok-Api) | [TikTok-Api](https://github.com/davidteather/TikTok-Api) | Python | The Unofficial TikTok API Wrapper In Python |
+| 10. | 🟫 | [❋](https://github.com/makiisthenes/TiktokAutoUploader) | [TiktokAutoUploader](https://github.com/makiisthenes/TiktokAutoUploader) | Python | CLI to handle TikTok video uploads and edits |
+| 11. | 🟥 |  | [TikTok Downloader](https://tiktokdownloader.com) | Web | TikTok Video Downloader |
+| 12. | 🟥 |  | [TikTokio](https://tiktokio.com/) | Web | Fast and Free TikTok Video Downloader |
+| 13. | 🟫 | [❋](https://github.com/isaackogan/TikTokLive) | [TikTokLive](https://github.com/isaackogan/TikTokLive) | Python | Receive livestream events in realtime from TikTok LIVE |
+| 14. | 🟫 | [❋](https://github.com/zerodytrash/TikTok-Live-Connector) | [TikTok-Live-Connector](https://github.com/zerodytrash/TikTok-Live-Connector) | Node.js | Node.js library to receive live stream events |
+| 15. | 🟫 | [❋](https://github.com/jwdeveloper/TikTokLiveJava) | [TikTokLiveJava](https://github.com/jwdeveloper/TikTokLiveJava) | Java | Implementation of TikTok Live-Connector library to track live stream events |
+| 16. | 🟧 | [❋](https://github.com/conoro/tiktok-rss-flat) | [TikTok RSS](https://github.com/conoro/tiktok-rss-flat) | GH Actions | Generate RSS feeds for TikTok accounts |
+| 17. | 🟫 | [❋](https://github.com/carcabot/tiktok-signature) | [tiktok-signature](https://github.com/carcabot/tiktok-signature) | Node.js | Generate tiktok signature tokens |
+| 18. | 🟥 |  | [TikTok Viewer](https://ttonlineviewer.com/) | Web | Anonymous TikTok viewer for public profiles and stories |
+| 19. | 🟥 | | [Tikvoya](https://tikvoya.com/) | Web | View public TikTok profiles, recent videos, comments, and available follower lists without a TikTok login |
+| 20. | 🟧 |  | [TKMetrics](https://tkmetrics.com/) | Web | TikTok creator stats: profile pages for 1,300+ creators (followers, engagement, earnings estimates), sample reports with plays and posting times, and a free money calculator; creator search and CSV exports are paid |
+| 21. | 🟥 |  | [Toklookup](https://toklookup.click/) | Web | View TikTok Story, Repost & Profile anonymously |
+| 22. | 🟥 |  | [VidQuark](https://vidquark.com/) | Web | Save individual public TikTok videos as MP4 or convert available audio to MP3, with file-saving guides |
+| 23. | 🟥 |  | [ViewTikStories](https://viewtikstories.com/) | Web | View and download public TikTok Stories and videos anonymously |
+| 24. | 🟥 |  | [ViewTiktok](https://viewtiktok.com/) | Web | TikTok video, music, photo and slideshow downloader, with public profile and story viewing tools |
 
 * * *
 
