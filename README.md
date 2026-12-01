@@ -307,25 +307,26 @@ Apps that can be used across multiple social media apps.
 | 16. | 🟫 | [❋](https://github.com/Altimis/Scweet) | [Scweet](https://github.com/Altimis/Scweet) | Python | Twitter scraper using Selenium |
 | 17. | 🟧 | | [StockTwits](https://stocktwits.com/) | Web, iOS, Android | Realtime tweets about stocks, crypto, futures, and forex |
 | 18. | 🟨 | | [Thread Reader](https://threadreaderapp.com/) | Web/Bot | Read and share Twitter threads easily |
-| 19. | 🟫 | | [TweetAPI](https://tweetapi.com) | Web, API, MCP | Twitter data API with SDKs and a hosted MCP: search, profiles, followers, lists, communities and Spaces |
-| 20. | 🟫 | [❋](https://github.com/Xquik-dev/tweetclaw) | [TweetClaw](https://github.com/Xquik-dev/tweetclaw) | OpenClaw, npm | Automation plugin: search tweets, post tweets and replies, export followers, run monitors and webhooks, send DMs, and run giveaway draws. |
-| 21. | 🟪 | | [Tweetbot](https://tapbots.com/tweetbot/) | MacOS, iOS | alternative client |
-| 22. | 🟨 | | [Tweetfull](https://tweetfull.com/) | Web | Growth-hacking and automation tool |
-| 23. | 🟫 | [❋](https://github.com/tweepy/tweepy) | [Tweepy](https://www.tweepy.org/) | Python | Twitter API client |
-| 24. | 🟫 | | [TwexAPI](https://twexapi.io) | Web, API, MCP, Agent, AI | Affordable X/Twitter API replacement for developers |
-| 25. | 🟨 | | [Twiks](https://chromewebstore.google.com/detail/twiks/pkmjihonggeefhkldlbdnpnhecgfgojc) | Extension | Adds special features like undo button |
-| 26. | 🟫 | | [TwitterAPI.io](https://twitterapi.io) | Web, API, MCP, AI | X (Twitter) data API for developers: search, profiles, followers, timelines, real-time streams and webhooks, plus MCP and AI SDK tools |
-| 27. | 🟨 | | [Typefully](https://typefully.app/) | Web | Distraction-free editor to write & publish tweets and threads |
-| 28. | 🟨 | | [TWMate](https://twmate.com/) | Web | Twitter Video & GIF downloader |
-| 29. | 🟨 | | [Twitee Twitter Video Downloader](https://twitee.co/twitter-video-downloader) | Web | Download Twitter video for public X/Twitter viewer without account |
-| 30. | 🟨 | | [Xbase](https://xbase.so) | Web | Get more knowldge from X bookmarks |
-| 31. | 🟨 | | [Xbase Extension](https://chrome.google.com/webstore/detail/ipldmffgjegnflofelcomladejjllfli) | Extension | Export your X Bookmarks for free |
-| 32. | 🟫 | [❋](https://github.com/Xquik-dev/x-twitter-scraper) | [Xquik](https://xquik.com) | Web, API, MCP | X automation platform with REST API, webhooks, SDKs, and MCP access |
-| 33. | 🟫 | | [tweet.md](https://tweet.md/) | Web, API | Convert X posts, threads, Articles, and profiles to clean Markdown for AI, research, and archives |
-| 34. | 🟥 | | [hhhtwi.com](https://hhhtwi.com/) | Web | Download video, GIFs and photos from twitter.com, x.com or t.co links in original quality |
-| 35. | 🟧 | | [twtData](https://twtdata.com/) | Web | Export X followers, following and tweets to CSV (paid per export), plus a free dated archive of X trending topics by country and a free one-handle bot-risk check, no account needed |
-| 36. | 🟫 | | [xdataapi.io](https://xdataapi.io/) | Web, API, MCP | Read-only API for public X profiles, tweets, followers and search, billed per item, with a hosted MCP server |
-| 37. | 🟥 |  | [RememberThisX](https://www.rememberthisx.com/) | Web | Download videos, GIFs and MP3 audio from public X/Twitter posts, no account needed |
+| 19. | 🟨 | | [Transformer.gg](https://transformer.gg/?utm_source=social-media-hacker-list&utm_medium=referral&utm_campaign=backlinks&utm_content=listing) | Web, MCP | Marketplace where brands book sponsored posts on X creators, from the site or an MCP server |
+| 20. | 🟫 | | [TweetAPI](https://tweetapi.com) | Web, API, MCP | Twitter data API with SDKs and a hosted MCP: search, profiles, followers, lists, communities and Spaces |
+| 21. | 🟫 | [❋](https://github.com/Xquik-dev/tweetclaw) | [TweetClaw](https://github.com/Xquik-dev/tweetclaw) | OpenClaw, npm | Automation plugin: search tweets, post tweets and replies, export followers, run monitors and webhooks, send DMs, and run giveaway draws. |
+| 22. | 🟪 | | [Tweetbot](https://tapbots.com/tweetbot/) | MacOS, iOS | alternative client |
+| 23. | 🟨 | | [Tweetfull](https://tweetfull.com/) | Web | Growth-hacking and automation tool |
+| 24. | 🟫 | [❋](https://github.com/tweepy/tweepy) | [Tweepy](https://www.tweepy.org/) | Python | Twitter API client |
+| 25. | 🟫 | | [TwexAPI](https://twexapi.io) | Web, API, MCP, Agent, AI | Affordable X/Twitter API replacement for developers |
+| 26. | 🟨 | | [Twiks](https://chromewebstore.google.com/detail/twiks/pkmjihonggeefhkldlbdnpnhecgfgojc) | Extension | Adds special features like undo button |
+| 27. | 🟫 | | [TwitterAPI.io](https://twitterapi.io) | Web, API, MCP, AI | X (Twitter) data API for developers: search, profiles, followers, timelines, real-time streams and webhooks, plus MCP and AI SDK tools |
+| 28. | 🟨 | | [Typefully](https://typefully.app/) | Web | Distraction-free editor to write & publish tweets and threads |
+| 29. | 🟨 | | [TWMate](https://twmate.com/) | Web | Twitter Video & GIF downloader |
+| 30. | 🟨 | | [Twitee Twitter Video Downloader](https://twitee.co/twitter-video-downloader) | Web | Download Twitter video for public X/Twitter viewer without account |
+| 31. | 🟨 | | [Xbase](https://xbase.so) | Web | Get more knowldge from X bookmarks |
+| 32. | 🟨 | | [Xbase Extension](https://chrome.google.com/webstore/detail/ipldmffgjegnflofelcomladejjllfli) | Extension | Export your X Bookmarks for free |
+| 33. | 🟫 | [❋](https://github.com/Xquik-dev/x-twitter-scraper) | [Xquik](https://xquik.com) | Web, API, MCP | X automation platform with REST API, webhooks, SDKs, and MCP access |
+| 34. | 🟫 | | [tweet.md](https://tweet.md/) | Web, API | Convert X posts, threads, Articles, and profiles to clean Markdown for AI, research, and archives |
+| 35. | 🟥 | | [hhhtwi.com](https://hhhtwi.com/) | Web | Download video, GIFs and photos from twitter.com, x.com or t.co links in original quality |
+| 36. | 🟧 | | [twtData](https://twtdata.com/) | Web | Export X followers, following and tweets to CSV (paid per export), plus a free dated archive of X trending topics by country and a free one-handle bot-risk check, no account needed |
+| 37. | 🟫 | | [xdataapi.io](https://xdataapi.io/) | Web, API, MCP | Read-only API for public X profiles, tweets, followers and search, billed per item, with a hosted MCP server |
+| 38. | 🟥 |  | [RememberThisX](https://www.rememberthisx.com/) | Web | Download videos, GIFs and MP3 audio from public X/Twitter posts, no account needed |
 
 
 * * *
