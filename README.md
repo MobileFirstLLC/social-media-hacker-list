@@ -307,7 +307,7 @@ Apps that can be used across multiple social media apps.
 | 16. | 🟫 | [❋](https://github.com/Altimis/Scweet) | [Scweet](https://github.com/Altimis/Scweet) | Python | Twitter scraper using Selenium |
 | 17. | 🟧 | | [StockTwits](https://stocktwits.com/) | Web, iOS, Android | Realtime tweets about stocks, crypto, futures, and forex |
 | 18. | 🟨 | | [Thread Reader](https://threadreaderapp.com/) | Web/Bot | Read and share Twitter threads easily |
-| 19. | 🟨 | | [Transformer.gg](https://transformer.gg/?utm_source=social-media-hacker-list&utm_medium=referral&utm_campaign=backlinks&utm_content=listing) | Web, MCP | Marketplace where brands book sponsored posts on X creators, from the site or an MCP server |
+| 19. | 🟨 | | [Transformer.gg](https://transformer.gg) | Web, MCP | Marketplace where brands book sponsored posts on X creators, from the site or an MCP server |
 | 20. | 🟫 | | [TweetAPI](https://tweetapi.com) | Web, API, MCP | Twitter data API with SDKs and a hosted MCP: search, profiles, followers, lists, communities and Spaces |
 | 21. | 🟫 | [❋](https://github.com/Xquik-dev/tweetclaw) | [TweetClaw](https://github.com/Xquik-dev/tweetclaw) | OpenClaw, npm | Automation plugin: search tweets, post tweets and replies, export followers, run monitors and webhooks, send DMs, and run giveaway draws. |
 | 22. | 🟪 | | [Tweetbot](https://tapbots.com/tweetbot/) | MacOS, iOS | alternative client |
