@@ -9,6 +9,7 @@
   <a href="https://github.com/MobileFirstLLC/social-media-hacker-list/actions"><img src='https://github.com/MobileFirstLLC/social-media-hacker-list/actions/workflows/check.yaml/badge.svg'/></a>
 </p>
 <h3 align="center">
+  <a href="#bluesky">Bluesky</a> &bull; 
   <a href="#facebook">Facebook</a> &bull; 
   <a href="#instagram">Instagram</a> &bull; 
   <a href="#linkedin">LinkedIn</a> &bull; 
@@ -49,6 +50,14 @@ If you would like to add a project or suggest some other correction, edit this r
 🟨 Productivity & Tools &nbsp; &nbsp;
 🟥 Video  &nbsp; &nbsp;
 **❋**  = Open source
+
+* * *
+
+### Bluesky
+
+|  # |  |  |  Name | Platform | Description |
+|:--:| --- | --- | --- | --- | --- |
+| 1. | 🟧 | | [Bluesky Wrap 2026](https://theblue.social/tools/bluesky-wrap-2026) | Web | Year-to-date recap of a connected Bluesky account: top posts, favorite hashtags and a posting archetype; core recap free after sign-in |
 
 * * *
 
@@ -106,15 +115,16 @@ If you would like to add a project or suggest some other correction, edit this r
 | 2.  | 🟫 | [❋](https://github.com/ebx/ebx-linkedin-sdk) | [ebx-linkedin-sdk](https://github.com/ebx/ebx-linkedin-sdk) | Java | A pure Java LinkedIn API client which implements the v2 API |
 | 3.  | 🟨 | | [HeyReagent](https://heyreagent.com/?utm_source=social-media-hacker-list&utm_medium=listing) | Web | AI agent and hosted MCP server for your own LinkedIn account: read your inbox, send messages and invitations, search people, and work with posts |
 | 4.  | 🟨 | | [LinkedIn Lead Generator](https://getleadfox.com/) | Web | Auto reply, and find emails and details of people who commented on your post. |
-| 5.  | 🟫 | | [LinkedIn Profile API](https://apify.com/johnvc/linkedin-profile-api) | Web, API, MCP | Public LinkedIn profiles as JSON from one or many profile URLs: name, headline, location, current company, experience, education and follower count; paid per profile on Apify |
-| 6.  | 🟨 | [❋](https://github.com/JMPerez/linkedin-to-json-resume) | [LinkedIn to Json Résumé](https://jmperezperez.com/linkedin-to-json-resume/) | Web | An exporter from a LinkedIn profile to JSON Résumé |
-| 7.  | 🟫 | [❋](https://github.com/eracle/linkedin) | [Linkedin Scraper](https://github.com/eracle/linkedin) | Python | Linkedin Scraper using Selenium Web Driver |
-| 8.  | 🟫 | [❋](https://github.com/joeyism/linkedin_scraper) | [Linkedin Scraper](https://github.com/joeyism/linkedin_scraper) | Python | Scrape Linkedin for user data |
-| 9.  | 🟨 | | [LinkedNav](https://www.linkednav.com/?utm_source=social-media-hacker-list&utm_medium=listing) | Web | Detects LinkedIn buying signals and sends personalized outreach you approve, with a hosted MCP server for AI assistants |
-| 10. | 🟨 | | [MimikFlow](https://mimikflow.com/) | Web | AI SDR that finds hot leads (buying signals, post engagers, profile visitors), follows up on LinkedIn, email and WhatsApp, and books meetings with an AI setter |
-| 11. | 🟨 | | [Reply Email Finder](https://chromewebstore.google.com/detail/reply-linkedin-email-find/amcdijdgmckgkkahhcobikllddfbfidi) | Extension | Automated email search on LinkedIn |
-| 12. | 🟧 | | [Resume Worded](https://resumeworded.com/linkedin-review/) | Web | AI powered resume analysis |
-| 13. | 🟧 | | [Taplio](https://taplio.com/) | Web | Content scheduling and analytics service  |
+| 5.  | 🟫 | | [LinkedIn Posts API](https://apify.com/johnvc/linkedin-posts-api) | Web, API, MCP | Public LinkedIn posts as JSON from a profile URL or specific post URLs: text, reactions, comments, shares, media, hashtags and author details; paid per post on Apify |
+| 6.  | 🟫 | | [LinkedIn Profile API](https://apify.com/johnvc/linkedin-profile-api) | Web, API, MCP | Public LinkedIn profiles as JSON from one or many profile URLs: name, headline, location, current company, experience, education and follower count; paid per profile on Apify |
+| 7.  | 🟨 | [❋](https://github.com/JMPerez/linkedin-to-json-resume) | [LinkedIn to Json Résumé](https://jmperezperez.com/linkedin-to-json-resume/) | Web | An exporter from a LinkedIn profile to JSON Résumé |
+| 8.  | 🟫 | [❋](https://github.com/eracle/linkedin) | [Linkedin Scraper](https://github.com/eracle/linkedin) | Python | Linkedin Scraper using Selenium Web Driver |
+| 9.  | 🟫 | [❋](https://github.com/joeyism/linkedin_scraper) | [Linkedin Scraper](https://github.com/joeyism/linkedin_scraper) | Python | Scrape Linkedin for user data |
+| 10. | 🟨 | | [LinkedNav](https://www.linkednav.com/?utm_source=social-media-hacker-list&utm_medium=listing) | Web | Detects LinkedIn buying signals and sends personalized outreach you approve, with a hosted MCP server for AI assistants |
+| 11. | 🟨 | | [MimikFlow](https://mimikflow.com/) | Web | AI SDR that finds hot leads (buying signals, post engagers, profile visitors), follows up on LinkedIn, email and WhatsApp, and books meetings with an AI setter |
+| 12. | 🟨 | | [Reply Email Finder](https://chromewebstore.google.com/detail/reply-linkedin-email-find/amcdijdgmckgkkahhcobikllddfbfidi) | Extension | Automated email search on LinkedIn |
+| 13. | 🟧 | | [Resume Worded](https://resumeworded.com/linkedin-review/) | Web | AI powered resume analysis |
+| 14. | 🟧 | | [Taplio](https://taplio.com/) | Web | Content scheduling and analytics service  |
 
 * * *
 
@@ -195,16 +205,17 @@ Apps that can be used across multiple social media apps.
 | 52. | 🟩 | [❋](https://github.com/LydiaTools/aspectory) | [Social Post Image Maker](https://lydiatools.github.io/aspectory/) | Web | Compose platform-sized images for Pinterest, Instagram, Lemon8, and Facebook from your own copy; free and local-first |
 | 53. | 🟫 | [❋](https://github.com/opencoredev/social-sdk) | [Social SDK](https://social-sdk.dev) | TypeScript | MIT-licensed TypeScript toolkit for publishing, reading, analytics, and comments across social platforms where available |
 | 54. | 🟥 | | [SoundMadeSeen](https://soundmadeseen.com/) | Web | Create animated videos for sharing, add captions and create text content |
-| 55. | 🟥 | [❋](https://github.com/keenanlk/stayput) | [Stayput](https://stayput.dev/compress-video-for-discord) | Web | Fit a video under Discord's 10 MB free-account limit in the browser; the file is not uploaded and no account is needed |
-| 56. | 🟦 | | [Storybeat](https://www.storybeat.com/) | iOS, Android | Add music to your stories |
-| 57. | 🟧 | | [Storyheap](https://storyheap.com/) | Web | Analytics for Snapchat & Instagram Stories |
-| 58. | 🟨 | | [Tuckii](https://tuckii.app/) | iOS, Android | Save links and screenshots from TikTok, Instagram, X, YouTube, Reddit and other apps into searchable collections |
-| 59. | 🟦 | [❋](https://github.com/trypostit/trypost) | [TryPost](https://github.com/trypostit/trypost) | Web | Open-source Social Media Scheduling |
-| 60. | 🟥 | | [Video Size Reducer](https://videosizereducer.org/) | Web | Compress video to a target file size to fit platform upload limits |
-| 61. | 🟦 | | [WAVconverter](https://www.wavconverter.com/) | Web | Fast, free, secure audio file conversion for musicians and creators. |
-| 62. | 🟦 | | [Wavegrain](https://wavegrain.com/) | Web | Make curated TikTok slideshows and Instagram carousels for your brand, then schedule and post them; includes a hosted MCP server for AI clients |
-| 63. | 🟥 | | [Wavve](https://wavve.co/) | Web | Turn audio into animated videos for sharing |
-| 64. | 🟥 | | [Zubtitle](https://zubtitle.com/) | Web | Automatically add captions to any video |
+| 55. | 🟨 | | [Spreadcast](https://spreadcast.app/) | Web, MCP | Schedule posts to 11 networks from one calendar, or paste an App Store or Google Play link and get branded posts made from the app's news; free plan |
+| 56. | 🟥 | [❋](https://github.com/keenanlk/stayput) | [Stayput](https://stayput.dev/compress-video-for-discord) | Web | Fit a video under Discord's 10 MB free-account limit in the browser; the file is not uploaded and no account is needed |
+| 57. | 🟦 | | [Storybeat](https://www.storybeat.com/) | iOS, Android | Add music to your stories |
+| 58. | 🟧 | | [Storyheap](https://storyheap.com/) | Web | Analytics for Snapchat & Instagram Stories |
+| 59. | 🟨 | | [Tuckii](https://tuckii.app/) | iOS, Android | Save links and screenshots from TikTok, Instagram, X, YouTube, Reddit and other apps into searchable collections |
+| 60. | 🟦 | [❋](https://github.com/trypostit/trypost) | [TryPost](https://github.com/trypostit/trypost) | Web | Open-source Social Media Scheduling |
+| 61. | 🟥 | | [Video Size Reducer](https://videosizereducer.org/) | Web | Compress video to a target file size to fit platform upload limits |
+| 62. | 🟦 | | [WAVconverter](https://www.wavconverter.com/) | Web | Fast, free, secure audio file conversion for musicians and creators. |
+| 63. | 🟦 | | [Wavegrain](https://wavegrain.com/) | Web | Make curated TikTok slideshows and Instagram carousels for your brand, then schedule and post them; includes a hosted MCP server for AI clients |
+| 64. | 🟥 | | [Wavve](https://wavve.co/) | Web | Turn audio into animated videos for sharing |
+| 65. | 🟥 | | [Zubtitle](https://zubtitle.com/) | Web | Automatically add captions to any video |
 
 * * *
 
@@ -290,6 +301,7 @@ Apps that can be used across multiple social media apps.
 | 23. | 🟥 |  | [VidQuark](https://vidquark.com/) | Web | Save individual public TikTok videos as MP4 or convert available audio to MP3, with file-saving guides |
 | 24. | 🟥 |  | [ViewTikStories](https://viewtikstories.com/) | Web | View and download public TikTok Stories and videos anonymously |
 | 25. | 🟥 |  | [ViewTiktok](https://viewtiktok.com/) | Web | TikTok video, music, photo and slideshow downloader, with public profile and story viewing tools |
+| 26. | 🟥 |  | [Viewoo](https://viewoo.co/) | Web | View TikTok stories, profiles and videos without an account |
 
 * * *
 
