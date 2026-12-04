@@ -9,6 +9,7 @@
   <a href="https://github.com/MobileFirstLLC/social-media-hacker-list/actions"><img src='https://github.com/MobileFirstLLC/social-media-hacker-list/actions/workflows/check.yaml/badge.svg'/></a>
 </p>
 <h3 align="center">
+  <a href="#bluesky">Bluesky</a> &bull; 
   <a href="#facebook">Facebook</a> &bull; 
   <a href="#instagram">Instagram</a> &bull; 
   <a href="#linkedin">LinkedIn</a> &bull; 
@@ -49,6 +50,14 @@ If you would like to add a project or suggest some other correction, edit this r
 🟨 Productivity & Tools &nbsp; &nbsp;
 🟥 Video  &nbsp; &nbsp;
 **❋**  = Open source
+
+* * *
+
+### Bluesky
+
+|  # |  |  |  Name | Platform | Description |
+|:--:| --- | --- | --- | --- | --- |
+| 1. | 🟧 | | [Bluesky Wrap 2026](https://theblue.social/tools/bluesky-wrap-2026) | Web | Year-to-date recap of a connected Bluesky account: top posts, favorite hashtags and a posting archetype; core recap free after sign-in |
 
 * * *
 
