@@ -90,19 +90,20 @@ If you would like to add a project or suggest some other correction, edit this r
 | 9.  | 🟧 | | [IGDataHub](https://igdatahub.com/) | Web | Free stats for tracked Instagram accounts: engagement rate, top posts, follower-growth chart, etc. |
 | 10. | 🟨 | | [INDownloader](https://indownloader.app/) | Web | Instagram Downloader |
 | 11. | 🟦 | | [Instagram Font Generator](https://bestlatestapps.com/tools/instagram-fonts/) | Web | Turn text into bold, cursive, gothic, bubble and other Unicode styles to paste into a bio, name or caption |
-| 12. | 🟫 | [❋](https://github.com/adw0rd/instagrapi) | [instagrapi](https://github.com/adw0rd/instagrapi) | Python |  Unofficial Instagram private API for Python |
-| 13. | 🟫 | [❋](https://github.com/instaloader/instaloader) | [Instaloader](https://instaloader.github.io) | Python | Download pictures, video and metadata from Instagram | 
-| 14. | ⬛ | [❋](https://github.com/ayuuxh2/insta-p8) | [InstaAuto](https://ayush.myhabits.in) | Web | Self-hosted Instagram DM, comment, story, and AI reply automation |
-| 15. | 🟥 | | [iStoryTracker](https://istorytracker.com/) | Web | Anonymous Instagram Story viewer for public accounts — no Instagram login |
-| 16. | 🟦 | | [Kards](https://apps.apple.com/us/app/apple-store/id1448729099) | iOS | Instagram stories editor | 
-| 17. | 🟨 | | [Later](https://later.com/auto-publish/) | Web | Auto Publish for Instagram | 
-| 18. | 🟦 | | [Line Break Generator](https://pallyy.com/tools/instagram-line-break) | Web | Instagram Line Break Generator |
-| 19. | 🟧 | | [PenguinRadar](https://penguinradar.com/) | Web, [MCP server](https://penguinradar.com/mcp) | Instagram viewer, tracker and analyzer for public accounts: view stories and track detected new follows, followers and unfollows over time |
-| 20. | 🟥 | | [Stories Download](https://storiesdownload.com/) | Web | Free Instagram Story downloader for public Reels and posts in HD, no login or watermark. |
-| 21. | 🟥 | | [Turn](https://www.turn.audio/) | Web | Turn your audio into videos you can share on Instagram | 
-| 22. | 🟦 | | Unfold | [iOS](https://apps.apple.com/us/app/unfold-create-stories/id1247275033), [Android](https://play.google.com/store/apps/details?id=com.moonlab.unfold) | Create beautiful stories for Instagram |
-| 23. | 🟧 | | [UpGrow Engagement Calculator](https://www.upgrow.com/free-instagram-tools/instagram-engagement-calculator) | Web | Free engagement rate calculator for any public Instagram account |
-| 24. | 🟦 | | [ViewSocials](https://viewsocials.com/) | Web | Profile Viewer and Instagram Downloader |
+| 12. | 🟫 | | [Instagram Reels Downloader API](https://apiwren.com/instagram-reels-api) | API | REST API that returns an MP4 link with audio, thumbnail, caption, author and music for a public reel, video post or carousel; free plan of 1,000 requests a month on RapidAPI |
+| 13. | 🟫 | [❋](https://github.com/adw0rd/instagrapi) | [instagrapi](https://github.com/adw0rd/instagrapi) | Python |  Unofficial Instagram private API for Python |
+| 14. | 🟫 | [❋](https://github.com/instaloader/instaloader) | [Instaloader](https://instaloader.github.io) | Python | Download pictures, video and metadata from Instagram | 
+| 15. | ⬛ | [❋](https://github.com/ayuuxh2/insta-p8) | [InstaAuto](https://ayush.myhabits.in) | Web | Self-hosted Instagram DM, comment, story, and AI reply automation |
+| 16. | 🟥 | | [iStoryTracker](https://istorytracker.com/) | Web | Anonymous Instagram Story viewer for public accounts — no Instagram login |
+| 17. | 🟦 | | [Kards](https://apps.apple.com/us/app/apple-store/id1448729099) | iOS | Instagram stories editor | 
+| 18. | 🟨 | | [Later](https://later.com/auto-publish/) | Web | Auto Publish for Instagram | 
+| 19. | 🟦 | | [Line Break Generator](https://pallyy.com/tools/instagram-line-break) | Web | Instagram Line Break Generator |
+| 20. | 🟧 | | [PenguinRadar](https://penguinradar.com/) | Web, [MCP server](https://penguinradar.com/mcp) | Instagram viewer, tracker and analyzer for public accounts: view stories and track detected new follows, followers and unfollows over time |
+| 21. | 🟥 | | [Stories Download](https://storiesdownload.com/) | Web | Free Instagram Story downloader for public Reels and posts in HD, no login or watermark. |
+| 22. | 🟥 | | [Turn](https://www.turn.audio/) | Web | Turn your audio into videos you can share on Instagram | 
+| 23. | 🟦 | | Unfold | [iOS](https://apps.apple.com/us/app/unfold-create-stories/id1247275033), [Android](https://play.google.com/store/apps/details?id=com.moonlab.unfold) | Create beautiful stories for Instagram |
+| 24. | 🟧 | | [UpGrow Engagement Calculator](https://www.upgrow.com/free-instagram-tools/instagram-engagement-calculator) | Web | Free engagement rate calculator for any public Instagram account |
+| 25. | 🟦 | | [ViewSocials](https://viewsocials.com/) | Web | Profile Viewer and Instagram Downloader |
 
 
 * * *
@@ -266,9 +267,10 @@ Apps that can be used across multiple social media apps.
 |  # |  |  |  Name | Platform | Description |
 |:--:| --- | --- | --- | --- | --- |
 | 1. | 🟥 | | [SiloSave](https://silosave.com/threads-downloader) | Web | Save videos, photos and post text from public Threads posts; free, no sign-up |
-| 2. | 🟥 | | [Threads Downloader](https://threadsdownloader.com) | Web | Threads Video Downloader |
-| 3. | 🟩 | | [ThreadFaker](https://threadfaker.com) | Web | Fake Threads Post Generator |
-| 4. | 🟩 | | [Threads Circles](https://threadscircles.com) | Web | Create your own Threads interaction circle |
+| 2. | 🟫 | | [Threads API](https://rapidapi.com/apiwren-apiwren-default/api/threads-api-profiles-posts-replies-search) | API | REST API for public Threads profiles, user posts and replies, post details and media links, search and country feeds; free plan of 300 requests a month on RapidAPI |
+| 3. | 🟥 | | [Threads Downloader](https://threadsdownloader.com) | Web | Threads Video Downloader |
+| 4. | 🟩 | | [ThreadFaker](https://threadfaker.com) | Web | Fake Threads Post Generator |
+| 5. | 🟩 | | [Threads Circles](https://threadscircles.com) | Web | Create your own Threads interaction circle |
 
 * * *
 
