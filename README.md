@@ -66,13 +66,14 @@ If you would like to add a project or suggest some other correction, edit this r
 | #  |  |  | Name | Platform | Description | 
 |:--:| --- | --- | --- |----|----|
 | 1. | 🟨 | [❋](https://github.com/ArnaudLigny/F-Notifier) | [F-notifier](https://dev.ligny.org/F-Notifier/) | Extension | Displays Facebook notifications unread count |
-| 2. | 🟨 | | [Facebook Without Account](https://facebookwithoutaccount.com/) | Web | Free anonymous Facebook viewer for public profiles, posts, photos, and reels, with video download support |
-| 3. | 🟥 | | [FDOWN.net](https://fdown.net) | [Web](https://fdown.net), [Chrome](https://chromewebstore.google.com/detail/video-downloader-plus/njgehaondchbmjmajphnhlojfnbfokng) | Facebook video downloader |
-| 4. | 🟥 | | [hhhfac.com](https://hhhfac.com/) | Web | Facebook video, reels and photo downloader in HD MP4 |
-| 5. | 🟪 | | [Messenger for Desktop](https://messengerfordesktop.com/) | MacOS, Windows | Desktop client for Messenger |
-| 6. | 🟥 | | [FBTake.com](https://fbtake.com/) | Web |  Facebook video downloader |
-| 7. | 🟥 | | [FVDownloader.net](https://fvdownloader.net/) | Web | Facebook Reels, Video, Profile Picture Downloader |
-| 8. | 🟫 | [❋](https://github.com/restfb/restfb) | [RestFB](https://restfb.com/) | Java | Open source FB Graph API client |
+| 2. | 🟦 | | [Facebook Ads Mockup Generator](https://digitalscholar.in/fb-ads-mockup/1/mockup-generator/index.html) | Web | Previews a static Facebook feed ad and exports the mockup as a PNG |
+| 3. | 🟨 | | [Facebook Without Account](https://facebookwithoutaccount.com/) | Web | Free anonymous Facebook viewer for public profiles, posts, photos, and reels, with video download support |
+| 4. | 🟥 | | [FDOWN.net](https://fdown.net) | [Web](https://fdown.net), [Chrome](https://chromewebstore.google.com/detail/video-downloader-plus/njgehaondchbmjmajphnhlojfnbfokng) | Facebook video downloader |
+| 5. | 🟥 | | [hhhfac.com](https://hhhfac.com/) | Web | Facebook video, reels and photo downloader in HD MP4 |
+| 6. | 🟪 | | [Messenger for Desktop](https://messengerfordesktop.com/) | MacOS, Windows | Desktop client for Messenger |
+| 7. | 🟥 | | [FBTake.com](https://fbtake.com/) | Web |  Facebook video downloader |
+| 8. | 🟥 | | [FVDownloader.net](https://fvdownloader.net/) | Web | Facebook Reels, Video, Profile Picture Downloader |
+| 9. | 🟫 | [❋](https://github.com/restfb/restfb) | [RestFB](https://restfb.com/) | Java | Open source FB Graph API client |
 
 * * *
 
