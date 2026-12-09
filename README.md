@@ -97,7 +97,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | 16. | 🟦 | | [Kards](https://apps.apple.com/us/app/apple-store/id1448729099) | iOS | Instagram stories editor | 
 | 17. | 🟨 | | [Later](https://later.com/auto-publish/) | Web | Auto Publish for Instagram | 
 | 18. | 🟦 | | [Line Break Generator](https://pallyy.com/tools/instagram-line-break) | Web | Instagram Line Break Generator |
-| 19. | 🟧 | | [PenguinRadar](https://penguinradar.com/) | Web, [MCP server](https://penguinradar.com/mcp) | Instagram viewer, tracker and analyzer for public accounts: view stories and track detected new follows, followers and unfollows over time |
+| 19. | 🟧 | | [PenguinRadar](https://penguinradar.com/) | Web, MPC | Instagram viewer, tracker and analyzer for public accounts: view stories and track detected new follows, followers and unfollows over time |
 | 20. | 🟥 | | [Stories Download](https://storiesdownload.com/) | Web | Free Instagram Story downloader for public Reels and posts in HD, no login or watermark. |
 | 21. | 🟥 | | [Turn](https://www.turn.audio/) | Web | Turn your audio into videos you can share on Instagram | 
 | 22. | 🟦 | | Unfold | [iOS](https://apps.apple.com/us/app/unfold-create-stories/id1247275033), [Android](https://play.google.com/store/apps/details?id=com.moonlab.unfold) | Create beautiful stories for Instagram |
@@ -186,9 +186,9 @@ Apps that can be used across multiple social media apps.
 | 33. | 🟨 | | [Multi Upload Tool](https://multi-upload-tool.com/) | Web | Schedule one video to TikTok, YouTube Shorts, Instagram, Facebook, LinkedIn, Pinterest, Bluesky, Threads and X, with a REST API and MCP server |
 | 34. | 🟩 | [❋](https://github.com/non-npc/No-WEBP) | [No-WEBP](https://github.com/non-npc/No-WEBP) | Javascript | Chrome plugin to force original image formats (GIF, PNG, JPG) instead of WebP/AVIF |
 | 35. | 🟥 | | [NoWM](https://nowm.dev/) | Web | No-watermark video downloader for TikTok, Douyin, Instagram, X, Threads, Kuaishou, Xiaohongshu & Weibo |
-| 36. | 🟨 | [❋](https://github.com/getopenpost/openpost) | [OpenPost](https://openpo.st/) | Web | Self-hosted scheduling and publishing across multiple social networks |
-| 37. | 🟨 | | [ORANO](https://oranoai.com) | iOS, Android, Web | Turn saved Reels, TikToks and YouTube videos into summaries, links and step-by-step plans |
-| 38. | 🟥 | | [pitchboom.io](https://pitchboom.io) | Web | Turn a product URL or short brief into motion-design video ads for TikTok, Reels, Shorts and other feeds |
+| 36. | 🟨 | | [Octopost](https://octopost.ink/) | Web, API, MCP | Post, schedule and thread to X, Bluesky, Mastodon and LinkedIn from one place or from an agent over MCP, with a queue and human approval |
+| 37. | 🟨 | [❋](https://github.com/getopenpost/openpost) | [OpenPost](https://openpo.st/) | Web | Self-hosted scheduling and publishing across multiple social networks |
+| 38. | 🟨 | | [ORANO](https://oranoai.com) | iOS, Android, Web | Turn saved Reels, TikToks and YouTube videos into summaries, links and step-by-step plans |
 | 39. | 🟩 | | [Profile Pic Maker](https://pfpmaker.com/) | Web | Make an awesome profile picture |
 | 40. | 🟥 | | [Recast Studio](https://recast.studio/) | Web | Turn long-form video & audio content into engaging social media videos |
 | 41. | 🟥 | | [RefVid](https://refvid.com) | Web | Make AI videos that keep a character or product the same in every shot, from a few reference images |
@@ -301,8 +301,7 @@ Apps that can be used across multiple social media apps.
 | 23. | 🟥 |  | [VidQuark](https://vidquark.com/) | Web | Save individual public TikTok videos as MP4 or convert available audio to MP3, with file-saving guides |
 | 24. | 🟥 |  | [ViewTikStories](https://viewtikstories.com/) | Web | View and download public TikTok Stories and videos anonymously |
 | 25. | 🟥 |  | [ViewTiktok](https://viewtiktok.com/) | Web | TikTok video, music, photo and slideshow downloader, with public profile and story viewing tools |
-| 26. | 🟥 |  | [Viewoo](https://viewoo.co/) | Web | View TikTok stories, profiles and videos without an account |
-
+    
 * * *
 
 ### X
@@ -374,13 +373,14 @@ Apps that can be used across multiple social media apps.
 | 17. | 🟨 | | [Transcribe Video: To The Text](https://apps.apple.com/us/app/transcribe-video-to-the-text/id6757491608) | iOS | Turn YouTube and Vimeo links, video and audio files into searchable transcripts with speaker split, summaries and TXT/DOCX export; free tier, Pro subscription |
 | 18. | 🟨 | | [Transpose](https://transpose.video/) | Extension | Pitch shifter, speed changer and looper for online videos like YouTube. |
 | 19. | 🟨 | | [Unhook](https://chromewebstore.google.com/detail/unhook-remove-youtube-rec/khncfooichmfjbepaaaebmommgaepoid) | Extension | Remove YouTube Recommended Videos, Comments, etc. |
-| 20. | 🟪 | | [YMusic Android](https://ymusic.io/) | Android | Music player with offline and download capabilities | 
-| 21. | 🟨 | [❋](https://github.com/soimort/you-get) | [You-Get](https://you-get.org/) | Python | Command-line utility to download media contents |
-| 22. | 🟨 | | [Yout](https://yout.com/) | Web | Record any YouTube video into an Mp3 or Mp4 |
-| 23. | 🟧 | [❋](https://github.com/nicklaunches/youtube-advanced-suite) | [Youtube Advanced Suite](https://github.com/nicklaunches/youtube-advanced-suite) | Node.js, MCP | Capture your own channel's YouTube Studio analytics into a local SQLite history, with a dashboard, CSV/JSON export and a read-only MCP server for AI agents; unofficial, not affiliated with YouTube or Google |
-| 24. | 🟫 | | [YouTube Transcript API](https://apify.com/johnvc/youtubetranscripts) | Web, API, MCP | Timestamped transcripts and subtitles for YouTube videos and Shorts as JSON, for up to 100 URLs or a channel's uploads per run; paid per video on Apify |
-| 25. | 🟫 | [❋](https://github.com/ytdl-org/youtube-dl/) | [youtube-dl](https://github.com/ytdl-org/youtube-dl/) | Python | Command-line program to download videos |
-| 26. | 🟫 | [❋](https://github.com/kkdai/youtube) | [youtubedr](https://github.com/kkdai/youtube) | Go | Video downloader in go |
-| 27. | 🟨 | [❋](https://github.com/Tyrrrz/YoutubeDownloader) | [YoutubeDownloader](https://github.com/Tyrrrz/YoutubeDownloader) | Windows | Downloads videos and playlists |
-| 28. | 🟫 | [❋](https://github.com/Tyrrrz/YoutubeExplode) | [YoutubeExplode](https://github.com/Tyrrrz/YoutubeExplode) | C# | query metadata of YouTube videos |
-| 29. | 🟫 | [❋](https://github.com/yt-dlp/yt-dlp) | [yt-dlp](https://github.com/yt-dlp/yt-dlp) | Python | A youtube-dl fork with additional features and fixes |
+| 20. | 🟨 | | [Unsaid](https://chromewebstore.google.com/detail/unsaid-youtube-ai-summary/pmflhgicnajckkbficlnlehhphbefkpn) | Extension | Chrome and Firefox extension that shows next to a YouTube video what it claims, whether each claim is backed by a source, and the interests at play. |
+| 21. | 🟪 | | [YMusic Android](https://ymusic.io/) | Android | Music player with offline and download capabilities | 
+| 22. | 🟨 | [❋](https://github.com/soimort/you-get) | [You-Get](https://you-get.org/) | Python | Command-line utility to download media contents |
+| 23. | 🟨 | | [Yout](https://yout.com/) | Web | Record any YouTube video into an Mp3 or Mp4 |
+| 24. | 🟧 | [❋](https://github.com/nicklaunches/youtube-advanced-suite) | [Youtube Advanced Suite](https://github.com/nicklaunches/youtube-advanced-suite) | Node.js, MCP | Capture your channel's YouTube Studio analytics into a local SQLite history, with a dashboard, CSV/JSON export and a read-only MCP server for AI agent |
+| 25. | 🟫 | | [YouTube Transcript API](https://apify.com/johnvc/youtubetranscripts) | Web, API, MCP | Timestamped transcripts and subtitles for YouTube videos and Shorts as JSON, for up to 100 URLs or a channel's uploads per run; paid per video on Apify |
+| 26. | 🟫 | [❋](https://github.com/ytdl-org/youtube-dl/) | [youtube-dl](https://github.com/ytdl-org/youtube-dl/) | Python | Command-line program to download videos |
+| 27. | 🟫 | [❋](https://github.com/kkdai/youtube) | [youtubedr](https://github.com/kkdai/youtube) | Go | Video downloader in go |
+| 28. | 🟨 | [❋](https://github.com/Tyrrrz/YoutubeDownloader) | [YoutubeDownloader](https://github.com/Tyrrrz/YoutubeDownloader) | Windows | Downloads videos and playlists |
+| 29. | 🟫 | [❋](https://github.com/Tyrrrz/YoutubeExplode) | [YoutubeExplode](https://github.com/Tyrrrz/YoutubeExplode) | C# | query metadata of YouTube videos |
+| 30. | 🟫 | [❋](https://github.com/yt-dlp/yt-dlp) | [yt-dlp](https://github.com/yt-dlp/yt-dlp) | Python | A youtube-dl fork with additional features and fixes |
