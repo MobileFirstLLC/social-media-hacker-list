@@ -3,7 +3,7 @@
 </p>
 <p align="center">
   <img src='https://img.shields.io/github/last-commit/mobilefirstllc/better-social-media?style=flat-square'/>
-  <img src='https://img.shields.io/badge/entries-242-orange?style=flat-square' />
+  <img src='https://img.shields.io/badge/entries-243-orange?style=flat-square' />
   <img src='https://img.shields.io/badge/made%20with-Markdown-33A6B8.svg?style=flat-square'/>
   <img src='https://img.shields.io/badge/PRs-welcome-E87A90.svg?style=flat-square'/>
   <a href="https://github.com/MobileFirstLLC/social-media-hacker-list/actions"><img src='https://github.com/MobileFirstLLC/social-media-hacker-list/actions/workflows/check.yaml/badge.svg'/></a>
@@ -300,9 +300,10 @@ Apps that can be used across multiple social media apps.
 | 21. | 🟥 | | [Tikvoya](https://tikvoya.com/) | Web | View public TikTok profiles, recent videos, comments, and available follower lists without a TikTok login |
 | 22. | 🟧 |  | [TKMetrics](https://tkmetrics.com/) | Web | TikTok creator stats: profile pages for 1,300+ creators (followers, engagement, earnings estimates), sample reports with plays and posting times, and a free money calculator; creator search and CSV exports are paid |
 | 23. | 🟥 |  | [Toklookup](https://toklookup.click/) | Web | View TikTok Story, Repost & Profile anonymously |
-| 24. | 🟥 |  | [VidQuark](https://vidquark.com/) | Web | Save individual public TikTok videos as MP4 or convert available audio to MP3, with file-saving guides |
-| 25. | 🟥 |  | [ViewTikStories](https://viewtikstories.com/) | Web | View and download public TikTok Stories and videos anonymously |
-| 26. | 🟥 |  | [ViewTiktok](https://viewtiktok.com/) | Web | TikTok video, music, photo and slideshow downloader, with public profile and story viewing tools |
+| 24. | 🟥 |  | [Unduhku](https://unduhku.com/) | Web | Free Indonesian-language web tool to save public TikTok videos without watermark (MP4), photo slideshows, and original M4A audio without login or app |
+| 25. | 🟥 |  | [VidQuark](https://vidquark.com/) | Web | Save individual public TikTok videos as MP4 or convert available audio to MP3, with file-saving guides |
+| 26. | 🟥 |  | [ViewTikStories](https://viewtikstories.com/) | Web | View and download public TikTok Stories and videos anonymously |
+| 27. | 🟥 |  | [ViewTiktok](https://viewtiktok.com/) | Web | TikTok video, music, photo and slideshow downloader, with public profile and story viewing tools |
     
 * * *
 
