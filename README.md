@@ -66,12 +66,12 @@ If you would like to add a project or suggest some other correction, edit this r
 | #  |  |  | Name | Platform | Description | 
 |:--:| --- | --- | --- |----|----|
 | 1. | 🟨 | [❋](https://github.com/ArnaudLigny/F-Notifier) | [F-notifier](https://dev.ligny.org/F-Notifier/) | Extension | Displays Facebook notifications unread count |
-| 2. | 🟨 | | [Facebook Without Account](https://facebookwithoutaccount.com/) | Web | Free anonymous Facebook viewer for public profiles, posts, photos, and reels, with video download support |
-| 3. | 🟥 | | [FDOWN.net](https://fdown.net) | [Web](https://fdown.net), [Chrome](https://chromewebstore.google.com/detail/video-downloader-plus/njgehaondchbmjmajphnhlojfnbfokng) | Facebook video downloader |
-| 4. | 🟥 | | [hhhfac.com](https://hhhfac.com/) | Web | Facebook video, reels and photo downloader in HD MP4 |
-| 5. | 🟪 | | [Messenger for Desktop](https://messengerfordesktop.com/) | MacOS, Windows | Desktop client for Messenger |
-| 6. | 🟥 | | [FBTake.com](https://fbtake.com/) | Web |  Facebook video downloader |
-| 7. | 🟥 | | [FVDownloader.net](https://fvdownloader.net/) | Web | Facebook Reels, Video, Profile Picture Downloader |
+| 2. | 🟥 | | [FDOWN.net](https://fdown.net) | [Web](https://fdown.net), [Chrome](https://chromewebstore.google.com/detail/video-downloader-plus/njgehaondchbmjmajphnhlojfnbfokng) | Facebook video downloader |
+| 3. | 🟥 | | [hhhfac.com](https://hhhfac.com/) | Web | Facebook video, reels and photo downloader in HD MP4 |
+| 4. | 🟪 | | [Messenger for Desktop](https://messengerfordesktop.com/) | MacOS, Windows | Desktop client for Messenger |
+| 5. | 🟥 | | [FBTake.com](https://fbtake.com/) | Web |  Facebook video downloader |
+| 6. | 🟥 | | [FVDownloader.net](https://fvdownloader.net/) | Web | Facebook Reels, Video, Profile Picture Downloader |
+| 7. | 🟨 | | [PeekVoya](https://peekvoya.com/) | Web | Free anonymous Facebook viewer for public profiles, posts, photos, and reels, with video download support |
 | 8. | 🟫 | [❋](https://github.com/restfb/restfb) | [RestFB](https://restfb.com/) | Java | Open source FB Graph API client |
 
 * * *
