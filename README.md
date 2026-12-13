@@ -266,6 +266,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟨 | | [Xbase Extension](https://chrome.google.com/webstore/detail/ipldmffgjegnflofelcomladejjllfli) | Extension | Export your X Bookmarks for free |
 | 🟨 | | [Xbase](https://xbase.so) | Web | Get more knowldge from X bookmarks |
 | 🟫 | | [xdataapi.io](https://xdataapi.io) | Web, API, MCP | Read-only API for public X profiles, tweets, followers and search, billed per item, with a hosted MCP server |
+| 🟫 | | [XFeedAPI](https://xfeedapi.com/) | Web, API, MCP | Search public X posts and read list timelines via REST or hosted MCP. The REST API also covers community feeds and Spaces metadata |
 | 🟫 | [❋](https://github.com/Xquik-dev/x-twitter-scraper) | [Xquik](https://xquik.com) | Web, API, MCP | X automation platform with REST API, webhooks, SDKs, and MCP access |
 
 
