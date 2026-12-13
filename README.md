@@ -13,7 +13,7 @@
   <a href="#instagram">Instagram</a> &bull; 
   <a href="#linkedin">LinkedIn</a> &bull; 
   <a href="#mastodon">Mastodon</a> &bull;   
-  <a href="#reddit">Reddit</a> <br/>
+  <a href="#reddit">Reddit</a> &bull; 
   <a href="#snapchat">Snapchat</a> &bull; 
   <a href="#telegram">Telegram</a> &bull;
   <a href="#threads">Threads</a> &bull; 
@@ -36,8 +36,6 @@ No sketchy extensions that must be run in dev mode.
 
 If you would like to add a project or suggest some other correction, edit this readme and submit a PR.
 
-* * *
-
 ### Legend
 
 🟪 Alternative client &nbsp; &nbsp;
@@ -50,7 +48,6 @@ If you would like to add a project or suggest some other correction, edit this r
 🟥 Video  &nbsp; &nbsp;
 **❋**  = Open source
 
-* * *
 
 ### Bluesky
 
@@ -58,7 +55,6 @@ If you would like to add a project or suggest some other correction, edit this r
 | --- | --- | --- | --- | --- |
 | 🟧 | | [Bluesky Wrap 2026](https://theblue.social/tools/bluesky-wrap-2026) | Web | Year-to-date recap of a connected Bluesky account: top posts, favorite hashtags and a posting archetype; core recap free after sign-in |
 
-* * *
 
 ### Facebook
 
@@ -73,7 +69,6 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟨 | | [PeekVoya](https://peekvoya.com/) | Web | Free anonymous Facebook viewer for public profiles, posts, photos, and reels, with video download support |
 | 🟫 | [❋](https://github.com/restfb/restfb) | [RestFB](https://restfb.com/) | Java | Open source FB Graph API client |
 
-* * *
 
 ### Instagram
 
@@ -106,8 +101,6 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟦 | | [ViewSocials](https://viewsocials.com/) | Web | Profile Viewer and Instagram Downloader |
 
 
-* * *
-
 ### LinkedIn
 
 |  |  | Name | Platform | Description |
@@ -127,7 +120,6 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟧 | | [Resume Worded](https://resumeworded.com/linkedin-review/) | Web | AI powered resume analysis |
 | 🟧 | | [Taplio](https://taplio.com/) | Web | Content scheduling and analytics service  |
 
-* * *
 
 ### Mastodon
 
@@ -144,8 +136,6 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟪 |  | [Toot](https://apps.apple.com/app/toot/id1229021451) | iOS, iPad | Social networking that is nice |
 | 🟫 | [❋](https://github.com/joschi/toot-together) | [Toot Together](https://github.com/joschi/toot-together) | GH Action | Publish toots from a GitHub repository | 
 
-
-* * *
 
 ### Reddit
 
@@ -168,8 +158,6 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟧 | | [Subreddit Stats](https://subredditstats.com/) | Web | Statistics for every subreddit |
 
 
-* * * 
-
 ### Snapchat
 
 | |  | Name | Platform | Description |
@@ -179,8 +167,6 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟩 | | [ViewSnapStories](https://viewsnapstories.com) | Web | View and Download Snapchat Stories and Spotlights Anonymously |
 
 
-* * *
-
 ### Telegram
 
 |  |  |  Name | Platform | Description |
@@ -188,7 +174,6 @@ If you would like to add a project or suggest some other correction, edit this r
 | ⬛ | | [Media Clean Save](https://t.me/MediaCleanSave_bot) | Bot | Downloads public TikTok and Instagram videos by link with hidden file metadata removed and shows a short report of what was in the file |
 | 🟨 | | [OpenSparta](https://opensparta.com/en) | Web | Telegram operations SaaS workspace for conversation discovery, connected-account management, and proxy operations.                      |
 
-* * *
 
 ### Threads
 
@@ -199,7 +184,6 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟩 | | [ThreadFaker](https://threadfaker.com) | Web | Fake Threads Post Generator |
 | 🟩 | | [Threads Circles](https://threadscircles.com) | Web | Create your own Threads interaction circle |
 
-* * *
 
 ### TikTok
 
@@ -233,7 +217,6 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟥 |  | [ViewTikStories](https://viewtikstories.com/) | Web | View and download public TikTok Stories and videos anonymously |
 | 🟥 |  | [ViewTiktok](https://viewtiktok.com/) | Web | TikTok video, music, photo and slideshow downloader, with public profile and story viewing tools |
 
-* * *
 
 ### X
 
@@ -279,7 +262,6 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟫 | | [xdataapi.io](https://xdataapi.io/) | Web, API, MCP | Read-only API for public X profiles, tweets, followers and search, billed per item, with a hosted MCP server |
 | 🟫 | [❋](https://github.com/Xquik-dev/x-twitter-scraper) | [Xquik](https://xquik.com) | Web, API, MCP | X automation platform with REST API, webhooks, SDKs, and MCP access |
 
-* * *
 
 ### YouTube
 
@@ -316,7 +298,6 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟫 | [❋](https://github.com/Tyrrrz/YoutubeExplode) | [YoutubeExplode](https://github.com/Tyrrrz/YoutubeExplode) | C# | query metadata of YouTube videos |
 | 🟫 | [❋](https://github.com/yt-dlp/yt-dlp) | [yt-dlp](https://github.com/yt-dlp/yt-dlp) | Python | A youtube-dl fork with additional features and fixes |
 
-* * *
 
 ### Multi-platform
 
