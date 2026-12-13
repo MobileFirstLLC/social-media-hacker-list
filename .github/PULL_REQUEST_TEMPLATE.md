@@ -3,12 +3,12 @@
 I have included:
 - [ ] app name
 - [ ] appropriate category (see "legend")
-- [ ] link to the app and, if applicable, link to a source code repository 
+- [ ] link to the app and, if applicable, link to the source code repository 
 - [ ] platform(s)
 - [ ] short description
 
 Placement:
-- [ ] listed under appropriate social media platform(s) 
-- [ ] placement maintains numbering and alphabetical order by app name
+- [ ] entry placement is under the appropriate social media platform
+- [ ] placement maintains alphabetical sort by app name
 
 Complete all of the above to have your PR approved.
