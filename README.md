@@ -171,8 +171,8 @@ If you would like to add a project or suggest some other correction, edit this r
 
 |  |  |  Name | Platform | Description |
 | --- | --- | --- | --- | --- |
-| ⬛ | | [Media Clean Save](https://t.me/MediaCleanSave_bot) | Bot | Downloads public TikTok and Instagram videos by link with hidden file metadata removed and shows a short report of what was in the file |
 | ⬛ | | [Media Clean Labels](https://t.me/AIMediaclean_bot?start=awesome_smhl) | Telegram | Remove hidden metadata (C2PA, XMP, IPTC, software tags) from photos and videos before posting to Instagram or TikTok with optional blur of intimate areas or the eye area |
+| ⬛ | | [Media Clean Save](https://t.me/MediaCleanSave_bot) | Bot | Downloads public TikTok and Instagram videos by link with hidden file metadata removed and shows a short report of what was in the file |
 | 🟨 | | [OpenSparta](https://opensparta.com/en) | Web | Telegram operations SaaS workspace for conversation discovery, connected-account management, and proxy operations.                      |
 
 
