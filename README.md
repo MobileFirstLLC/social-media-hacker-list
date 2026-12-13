@@ -227,6 +227,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | ⬛ | | [AwardThisTweet](https://twitter.com/AwardThisTweet) | Bot | Award your favorite tweets with this bot |
 | 🟨 | | [Bkmark](https://bkmark.io) | Extension, bot | Bookmark your favorite tweets |
 | 🟨 | | [Block Party](https://www.blockpartyapp.com/) | App | filter out unwanted Twitter @mentions | 
+| 🟧 | | [Celebex Fake Follower Checker](https://celebex.notpeople.ai/tools/fake-follower-checker) | Web | Compares real views per post with follower count and looks for bought likes on any public X account |
 | 🟩 | | [Chirpty](https://chirpty.com/) | Web |  Create your own Twitter interaction circle |
 | 🟨 | | [Dewey](https://getdewey.co/) | Web | Search, organize, and share all your Twitter bookmarks |
 | 🟥 | | [Download Twitter Videos](https://play.google.com/store/apps/details?id=tweeter.gif.twittervideodownloader) | Android | Download videos |
@@ -236,6 +237,10 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟪 | | [Kizie](https://kizie.co) | Web | Cleaner, better way to browse Twitter |
 | 🟨 | | [Megablock](https://megablock.xyz/) | Web | Block the tweet, its author, and every single person who liked it. |
 | 🟩 | | [Mugshot Bot](https://mugshotbot.com/) | Web | Automated link previews |
+| 🟨 | | [NotPeople Thread Reader](https://notpeople.ai/thread-reader) | Web | Unroll an X thread from any of its posts into one page and copy as text or Markdown |
+| 🟧 | | [NotPeople Twitter Stats Checker](https://notpeople.ai/twitter-stats-checker) | Web | Public stats for any X account: average views and likes, engagement rate, posting frequency and best hours |
+| 🟨 | | [NotPeople X Advanced Search](https://notpeople.ai/x-advanced-search) | Web | Build an X search query from words, accounts, minimum likes, dates and filters, with a link that opens the results on X |
+| 🟨 | | [NotPeople X Shadowban Checker](https://notpeople.ai/x-shadowban-checker) | Web | Logged-out test for search ban, reply deboost and reach throttle on any public X account |
 | 🟩 | | [poet.so](https://poet.so/) | Web | Capture and share tweets as images |
 | 🟧 | | [Politwoops](https://projects.propublica.org/politwoops/) | Web | Archive of deleted political tweets |
 | 🟨 | | [Readwise](https://readwise.io) | [iOS](https://apps.apple.com/us/app/readwise/id1476885528), [Android](https://play.google.com/store/apps/details?id=com.readwise) | Save and revisit your best twitter highlights |    
