@@ -3,7 +3,7 @@
 </p>
 <p align="center">
   <img src='https://img.shields.io/github/last-commit/mobilefirstllc/better-social-media?style=flat-square'/>
-  <img src='https://img.shields.io/badge/entries-242-orange?style=flat-square' />
+  <img src='https://img.shields.io/badge/entries-243-orange?style=flat-square' />
   <img src='https://img.shields.io/badge/made%20with-Markdown-33A6B8.svg?style=flat-square'/>
   <img src='https://img.shields.io/badge/PRs-welcome-E87A90.svg?style=flat-square'/>
   <a href="https://github.com/MobileFirstLLC/social-media-hacker-list/actions"><img src='https://github.com/MobileFirstLLC/social-media-hacker-list/actions/workflows/check.yaml/badge.svg'/></a>
@@ -66,12 +66,12 @@ If you would like to add a project or suggest some other correction, edit this r
 | #  |  |  | Name | Platform | Description | 
 |:--:| --- | --- | --- |----|----|
 | 1. | 🟨 | [❋](https://github.com/ArnaudLigny/F-Notifier) | [F-notifier](https://dev.ligny.org/F-Notifier/) | Extension | Displays Facebook notifications unread count |
-| 2. | 🟨 | | [Facebook Without Account](https://facebookwithoutaccount.com/) | Web | Free anonymous Facebook viewer for public profiles, posts, photos, and reels, with video download support |
-| 3. | 🟥 | | [FDOWN.net](https://fdown.net) | [Web](https://fdown.net), [Chrome](https://chromewebstore.google.com/detail/video-downloader-plus/njgehaondchbmjmajphnhlojfnbfokng) | Facebook video downloader |
-| 4. | 🟥 | | [hhhfac.com](https://hhhfac.com/) | Web | Facebook video, reels and photo downloader in HD MP4 |
-| 5. | 🟪 | | [Messenger for Desktop](https://messengerfordesktop.com/) | MacOS, Windows | Desktop client for Messenger |
-| 6. | 🟥 | | [FBTake.com](https://fbtake.com/) | Web |  Facebook video downloader |
-| 7. | 🟥 | | [FVDownloader.net](https://fvdownloader.net/) | Web | Facebook Reels, Video, Profile Picture Downloader |
+| 2. | 🟥 | | [FDOWN.net](https://fdown.net) | [Web](https://fdown.net), [Chrome](https://chromewebstore.google.com/detail/video-downloader-plus/njgehaondchbmjmajphnhlojfnbfokng) | Facebook video downloader |
+| 3. | 🟥 | | [hhhfac.com](https://hhhfac.com/) | Web | Facebook video, reels and photo downloader in HD MP4 |
+| 4. | 🟪 | | [Messenger for Desktop](https://messengerfordesktop.com/) | MacOS, Windows | Desktop client for Messenger |
+| 5. | 🟥 | | [FBTake.com](https://fbtake.com/) | Web |  Facebook video downloader |
+| 6. | 🟥 | | [FVDownloader.net](https://fvdownloader.net/) | Web | Facebook Reels, Video, Profile Picture Downloader |
+| 7. | 🟨 | | [PeekVoya](https://peekvoya.com/) | Web | Free anonymous Facebook viewer for public profiles, posts, photos, and reels, with video download support |
 | 8. | 🟫 | [❋](https://github.com/restfb/restfb) | [RestFB](https://restfb.com/) | Java | Open source FB Graph API client |
 
 * * *
@@ -98,12 +98,13 @@ If you would like to add a project or suggest some other correction, edit this r
 | 16. | 🟦 | | [Kards](https://apps.apple.com/us/app/apple-store/id1448729099) | iOS | Instagram stories editor | 
 | 17. | 🟨 | | [Later](https://later.com/auto-publish/) | Web | Auto Publish for Instagram | 
 | 18. | 🟦 | | [Line Break Generator](https://pallyy.com/tools/instagram-line-break) | Web | Instagram Line Break Generator |
-| 19. | 🟧 | | [PenguinRadar](https://penguinradar.com/) | Web, MPC | Instagram viewer, tracker and analyzer for public accounts: view stories and track detected new follows, followers and unfollows over time |
-| 20. | 🟥 | | [Stories Download](https://storiesdownload.com/) | Web | Free Instagram Story downloader for public Reels and posts in HD, no login or watermark. |
-| 21. | 🟥 | | [Turn](https://www.turn.audio/) | Web | Turn your audio into videos you can share on Instagram | 
-| 22. | 🟦 | | Unfold | [iOS](https://apps.apple.com/us/app/unfold-create-stories/id1247275033), [Android](https://play.google.com/store/apps/details?id=com.moonlab.unfold) | Create beautiful stories for Instagram |
-| 23. | 🟧 | | [UpGrow Engagement Calculator](https://www.upgrow.com/free-instagram-tools/instagram-engagement-calculator) | Web | Free engagement rate calculator for any public Instagram account |
-| 24. | 🟦 | | [ViewSocials](https://viewsocials.com/) | Web | Profile Viewer and Instagram Downloader |
+| 19. | 🟧 | | [Nolyn Reels Views Checker](https://www.nolyn.ai/tools/instagram-reels-views-checker) | Web | Check view counts for a list of Instagram Reels |
+| 20. | 🟧 | | [PenguinRadar](https://penguinradar.com/) | Web, MPC | Instagram viewer, tracker and analyzer for public accounts: view stories and track detected new follows, followers and unfollows over time |
+| 21. | 🟥 | | [Stories Download](https://storiesdownload.com/) | Web | Free Instagram Story downloader for public Reels and posts in HD, no login or watermark. |
+| 22. | 🟥 | | [Turn](https://www.turn.audio/) | Web | Turn your audio into videos you can share on Instagram | 
+| 23. | 🟦 | | Unfold | [iOS](https://apps.apple.com/us/app/unfold-create-stories/id1247275033), [Android](https://play.google.com/store/apps/details?id=com.moonlab.unfold) | Create beautiful stories for Instagram |
+| 24. | 🟧 | | [UpGrow Engagement Calculator](https://www.upgrow.com/free-instagram-tools/instagram-engagement-calculator) | Web | Free engagement rate calculator for any public Instagram account |
+| 25. | 🟦 | | [ViewSocials](https://viewsocials.com/) | Web | Profile Viewer and Instagram Downloader |
 
 
 * * *
@@ -278,32 +279,33 @@ Apps that can be used across multiple social media apps.
 |  #  |  |  |  Name | Platform | Description |
 |:---:| --- |--| --- | --- | --- |
 | 1.  | 🟥 |  | [hhhtik.com](https://hhhtik.com/) | Web | Download TikTok videos without watermark in HD MP4 or convert to MP3 |
-| 2.  | 🟥 |  | [Media Clean Save](https://t.me/MediaCleanSave_bot?start=awesome_smhl) | Telegram | Bot that downloads public TikTok and Instagram videos by link with hidden file metadata removed and shows a short report of what was in the file; visible logos are not altered |
+| 2.  | 🟥 |  | [Media Clean Save](https://t.me/MediaCleanSave_bot) | Telegram | Bot that downloads public TikTok and Instagram videos by link with hidden file metadata removed and shows a short report of what was in the file |
 | 3.  | 🟥 |  | [PeekTok](https://peektok.net/) | Web | View public profile, watch videos, and download — no TikTok account needed. |
 | 4.  | 🟥 |  | [RepostView](https://repostview.com/) | Web | View available reposts from public TikTok profiles and open the original videos |
 | 5.  | 🟧 |  | [SearchComments](https://searchcomments.com/) | Web | Search public TikTok and YouTube comments by text or author, filter the results, and download a basic CSV for free without a social account login |
 | 6.  | 🟥 |  | [SnapTik Downloader](https://snaptik.pro/) | Web | TikTok Video Downloader Without Watermark |
 | 7.  | 🟥 |  | [SSSTikTok](https://ssstik.link/) | Web | No-Watermark TikTok Video Downloader |
-| 8.  | 🟥 |  | [TikFace](https://tikface.com/) | Web | TikTok Web Profile Viewer |
-| 9.  | 🟥 |  | [Tik.ninja](https://tik.ninja/) | Web | Fast and free TikTok viewer and downloader |
-| 10.| 🟥 |  | [Tikstory](https://tikstory.net/) | Web | Best TikTok Story Viewer |
-| 11.| 🟫 | [❋](https://github.com/davidteather/TikTok-Api) | [TikTok-Api](https://github.com/davidteather/TikTok-Api) | Python | The Unofficial TikTok API Wrapper In Python |
-| 12.| 🟫 | [❋](https://github.com/makiisthenes/TiktokAutoUploader) | [TiktokAutoUploader](https://github.com/makiisthenes/TiktokAutoUploader) | Python | CLI to handle TikTok video uploads and edits |
-| 13.| 🟥 |  | [TikTok Downloader](https://tiktokdownloader.com) | Web | TikTok Video Downloader |
-| 14.| 🟥 |  | [TikTokio](https://tiktokio.com/) | Web | Fast and Free TikTok Video Downloader |
-| 15.| 🟫 | [❋](https://github.com/isaackogan/TikTokLive) | [TikTokLive](https://github.com/isaackogan/TikTokLive) | Python | Receive livestream events in realtime from TikTok LIVE |
-| 16.| 🟫 | [❋](https://github.com/zerodytrash/TikTok-Live-Connector) | [TikTok-Live-Connector](https://github.com/zerodytrash/TikTok-Live-Connector) | Node.js | Node.js library to receive live stream events |
-| 17.| 🟫 | [❋](https://github.com/jwdeveloper/TikTokLiveJava) | [TikTokLiveJava](https://github.com/jwdeveloper/TikTokLiveJava) | Java | Implementation of TikTok Live-Connector library to track live stream events |
-| 18.| 🟧 | [❋](https://github.com/conoro/tiktok-rss-flat) | [TikTok RSS](https://github.com/conoro/tiktok-rss-flat) | GH Actions | Generate RSS feeds for TikTok accounts |
-| 19.| 🟫 | [❋](https://github.com/carcabot/tiktok-signature) | [tiktok-signature](https://github.com/carcabot/tiktok-signature) | Node.js | Generate tiktok signature tokens |
-| 20.| 🟥 |  | [TikTokVDL](https://tiktokvdl.com/) | Web | Preview and save public TikTok videos as MP4 files in any browser — free, no app or TikTok login required, with device guides and 6 interface languages |
-| 21.| 🟥 |  | [TikTok Viewer](https://ttonlineviewer.com/) | Web | Anonymous TikTok viewer for public profiles and stories |
-| 22.| 🟥 | | [Tikvoya](https://tikvoya.com/) | Web | View public TikTok profiles, recent videos, comments, and available follower lists without a TikTok login |
-| 23.| 🟧 |  | [TKMetrics](https://tkmetrics.com/) | Web | TikTok creator stats: profile pages for 1,300+ creators (followers, engagement, earnings estimates), sample reports with plays and posting times, and a free money calculator; creator search and CSV exports are paid |
-| 24.| 🟥 |  | [Toklookup](https://toklookup.click/) | Web | View TikTok Story, Repost & Profile anonymously |
-| 25.| 🟥 |  | [VidQuark](https://vidquark.com/) | Web | Save individual public TikTok videos as MP4 or convert available audio to MP3, with file-saving guides |
-| 26.| 🟥 |  | [ViewTikStories](https://viewtikstories.com/) | Web | View and download public TikTok Stories and videos anonymously |
-| 27.| 🟥 |  | [ViewTiktok](https://viewtiktok.com/) | Web | TikTok video, music, photo and slideshow downloader, with public profile and story viewing tools |
+| 8.  | 🟨 |  | [StoryRecorder](https://storyrecorder.app/) | Web | Monitor public TikTok creators and automatically save detected Stories; download videos, photos, Stories and Highlights |
+| 9.  | 🟥 |  | [TikFace](https://tikface.com/) | Web | TikTok Web Profile Viewer |
+| 10. | 🟥 |  | [Tik.ninja](https://tik.ninja/) | Web | Fast and free TikTok viewer and downloader |
+| 11. | 🟥 |  | [Tikstory](https://tikstory.net/) | Web | Best TikTok Story Viewer |
+| 12. | 🟫 | [❋](https://github.com/davidteather/TikTok-Api) | [TikTok-Api](https://github.com/davidteather/TikTok-Api) | Python | The Unofficial TikTok API Wrapper In Python |
+| 13. | 🟫 | [❋](https://github.com/makiisthenes/TiktokAutoUploader) | [TiktokAutoUploader](https://github.com/makiisthenes/TiktokAutoUploader) | Python | CLI to handle TikTok video uploads and edits |
+| 14. | 🟥 |  | [TikTok Downloader](https://tiktokdownloader.com) | Web | TikTok Video Downloader |
+| 15. | 🟥 |  | [TikTokio](https://tiktokio.com/) | Web | Fast and Free TikTok Video Downloader |
+| 16. | 🟫 | [❋](https://github.com/isaackogan/TikTokLive) | [TikTokLive](https://github.com/isaackogan/TikTokLive) | Python | Receive livestream events in realtime from TikTok LIVE |
+| 17. | 🟫 | [❋](https://github.com/zerodytrash/TikTok-Live-Connector) | [TikTok-Live-Connector](https://github.com/zerodytrash/TikTok-Live-Connector) | Node.js | Node.js library to receive live stream events |
+| 18. | 🟫 | [❋](https://github.com/jwdeveloper/TikTokLiveJava) | [TikTokLiveJava](https://github.com/jwdeveloper/TikTokLiveJava) | Java | Implementation of TikTok Live-Connector library to track live stream events |
+| 19. | 🟧 | [❋](https://github.com/conoro/tiktok-rss-flat) | [TikTok RSS](https://github.com/conoro/tiktok-rss-flat) | GH Actions | Generate RSS feeds for TikTok accounts |
+| 20. | 🟫 | [❋](https://github.com/carcabot/tiktok-signature) | [tiktok-signature](https://github.com/carcabot/tiktok-signature) | Node.js | Generate tiktok signature tokens |
+| 21. | 🟥 |  | [TikTokVDL](https://tiktokvdl.com/) | Web | Preview and save public TikTok videos as MP4 files in any browser — free, no app or TikTok login required, with device guides and 6 interface languages |
+| 22. | 🟥 |  | [TikTok Viewer](https://ttonlineviewer.com/) | Web | Anonymous TikTok viewer for public profiles and stories |
+| 23. | 🟥 | | [Tikvoya](https://tikvoya.com/) | Web | View public TikTok profiles, recent videos, comments, and available follower lists without a TikTok login |
+| 24. | 🟧 |  | [TKMetrics](https://tkmetrics.com/) | Web | TikTok creator stats: profile pages for 1,300+ creators (followers, engagement, earnings estimates), sample reports with plays and posting times, and a free money calculator; creator search and CSV exports are paid |
+| 25. | 🟥 |  | [Toklookup](https://toklookup.click/) | Web | View TikTok Story, Repost & Profile anonymously |
+| 26. | 🟥 |  | [VidQuark](https://vidquark.com/) | Web | Save individual public TikTok videos as MP4 or convert available audio to MP3, with file-saving guides |
+| 27. | 🟥 |  | [ViewTikStories](https://viewtikstories.com/) | Web | View and download public TikTok Stories and videos anonymously |
+| 28. | 🟥 |  | [ViewTiktok](https://viewtiktok.com/) | Web | TikTok video, music, photo and slideshow downloader, with public profile and story viewing tools |
     
 * * *
 
@@ -336,19 +338,20 @@ Apps that can be used across multiple social media apps.
 | 23. | 🟨 | | [Tweetfull](https://tweetfull.com/) | Web | Growth-hacking and automation tool |
 | 24. | 🟫 | [❋](https://github.com/tweepy/tweepy) | [Tweepy](https://www.tweepy.org/) | Python | Twitter API client |
 | 25. | 🟫 | | [TwexAPI](https://twexapi.io) | Web, API, MCP, Agent, AI | Affordable X/Twitter API replacement for developers |
-| 26. | 🟨 | | [Twiks](https://chromewebstore.google.com/detail/twiks/pkmjihonggeefhkldlbdnpnhecgfgojc) | Extension | Adds special features like undo button |
-| 27. | 🟫 | | [TwitterAPI.io](https://twitterapi.io) | Web, API, MCP, AI | X (Twitter) data API for developers: search, profiles, followers, timelines, real-time streams and webhooks, plus MCP and AI SDK tools |
-| 28. | 🟨 | | [Typefully](https://typefully.app/) | Web | Distraction-free editor to write & publish tweets and threads |
-| 29. | 🟨 | | [TWMate](https://twmate.com/) | Web | Twitter Video & GIF downloader |
-| 30. | 🟨 | | [Twitee Twitter Video Downloader](https://twitee.co/twitter-video-downloader) | Web | Download Twitter video for public X/Twitter viewer without account |
-| 31. | 🟨 | | [Xbase](https://xbase.so) | Web | Get more knowldge from X bookmarks |
-| 32. | 🟨 | | [Xbase Extension](https://chrome.google.com/webstore/detail/ipldmffgjegnflofelcomladejjllfli) | Extension | Export your X Bookmarks for free |
-| 33. | 🟫 | [❋](https://github.com/Xquik-dev/x-twitter-scraper) | [Xquik](https://xquik.com) | Web, API, MCP | X automation platform with REST API, webhooks, SDKs, and MCP access |
-| 34. | 🟫 | | [tweet.md](https://tweet.md/) | Web, API | Convert X posts, threads, Articles, and profiles to clean Markdown for AI, research, and archives |
-| 35. | 🟥 | | [hhhtwi.com](https://hhhtwi.com/) | Web | Download video, GIFs and photos from twitter.com, x.com or t.co links in original quality |
-| 36. | 🟧 | | [twtData](https://twtdata.com/) | Web | Export X followers, following and tweets to CSV (paid per export), plus a free dated archive of X trending topics by country and a free one-handle bot-risk check, no account needed |
-| 37. | 🟫 | | [xdataapi.io](https://xdataapi.io/) | Web, API, MCP | Read-only API for public X profiles, tweets, followers and search, billed per item, with a hosted MCP server |
-| 38. | 🟥 |  | [RememberThisX](https://www.rememberthisx.com/) | Web | Download videos, GIFs and MP3 audio from public X/Twitter posts, no account needed |
+| 26. | 🟥 | | [TwiClip](https://twiclip.app/?lang=en#save) | Web | Free download links for videos in public X/Twitter posts. Files are served by the original host, and links can expire. |
+| 27. | 🟨 | | [Twiks](https://chromewebstore.google.com/detail/twiks/pkmjihonggeefhkldlbdnpnhecgfgojc) | Extension | Adds special features like undo button |
+| 28. | 🟫 | | [TwitterAPI.io](https://twitterapi.io) | Web, API, MCP, AI | X (Twitter) data API for developers: search, profiles, followers, timelines, real-time streams and webhooks, plus MCP and AI SDK tools |
+| 29. | 🟨 | | [Typefully](https://typefully.app/) | Web | Distraction-free editor to write & publish tweets and threads |
+| 30. | 🟨 | | [TWMate](https://twmate.com/) | Web | Twitter Video & GIF downloader |
+| 31. | 🟨 | | [Twitee Twitter Video Downloader](https://twitee.co/twitter-video-downloader) | Web | Download Twitter video for public X/Twitter viewer without account |
+| 32. | 🟨 | | [Xbase](https://xbase.so) | Web | Get more knowldge from X bookmarks |
+| 33. | 🟨 | | [Xbase Extension](https://chrome.google.com/webstore/detail/ipldmffgjegnflofelcomladejjllfli) | Extension | Export your X Bookmarks for free |
+| 34. | 🟫 | [❋](https://github.com/Xquik-dev/x-twitter-scraper) | [Xquik](https://xquik.com) | Web, API, MCP | X automation platform with REST API, webhooks, SDKs, and MCP access |
+| 35. | 🟫 | | [tweet.md](https://tweet.md/) | Web, API | Convert X posts, threads, Articles, and profiles to clean Markdown for AI, research, and archives |
+| 36. | 🟥 | | [hhhtwi.com](https://hhhtwi.com/) | Web | Download video, GIFs and photos from twitter.com, x.com or t.co links in original quality |
+| 37. | 🟧 | | [twtData](https://twtdata.com/) | Web | Export X followers, following and tweets to CSV (paid per export), plus a free dated archive of X trending topics by country and a free one-handle bot-risk check, no account needed |
+| 38. | 🟫 | | [xdataapi.io](https://xdataapi.io/) | Web, API, MCP | Read-only API for public X profiles, tweets, followers and search, billed per item, with a hosted MCP server |
+| 39. | 🟥 |  | [RememberThisX](https://www.rememberthisx.com/) | Web | Download videos, GIFs and MP3 audio from public X/Twitter posts, no account needed |
 
 
 * * *
