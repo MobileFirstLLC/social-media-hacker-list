@@ -360,6 +360,7 @@ Apps that can be used across multiple social media apps.
 | 🟫 | [❋](https://github.com/opencoredev/social-sdk) | [Social SDK](https://social-sdk.dev) | TypeScript | MIT-licensed TypeScript toolkit for publishing, reading, analytics, and comments across social platforms where available |
 | 🟨 | | [SocialEcho](https://www.socialecho.net/) | Web | Cross-network publishing, inbox, listening, and analytics workspace |
 | 🟫 |  | [SocialLens](https://sociallens.dev) | Web, API | Read public profiles, posts, comments and follower counts from 9 networks as JSON |
+| 🟫 | | [SocialTap](https://socialtap.dev) | Web, API, MCP | Public profiles, posts, comments, transcripts and ad libraries from TikTok, Instagram, YouTube, X, Reddit, LinkedIn and more as JSON in one schema, with a hosted MCP server |
 | 🟥 | | [SoundMadeSeen](https://soundmadeseen.com/) | Web | Create animated videos for sharing, add captions and create text content |
 | 🟨 | | [Spreadcast](https://spreadcast.app/) | Web, MCP | Schedule posts to 11 networks from one calendar, or paste an App Store or Google Play link and get branded posts made from the app's news; free plan |
 | 🟥 | [❋](https://github.com/keenanlk/stayput) | [Stayput](https://stayput.dev/compress-video-for-discord) | Web | Fit a video under Discord's 10 MB free-account limit in the browser; the file is not uploaded and no account is needed |
