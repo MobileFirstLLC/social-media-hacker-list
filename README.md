@@ -306,6 +306,7 @@ Apps that can be used across multiple social media apps.
 |  |  | Name | Platform | Description |
 | --- | --- | --- | --- | --- |
 | 🟫 | | [1322](https://1322.io/) | Web, API | Real-time alerts and WebSocket feeds of new posts from accounts you choose on X, Instagram, YouTube, TikTok, Truth Social, Binance Square, FOMO and news; paid, no free plan |
+| 🟧 | | [Adspy](https://www.adspy.sh/) | Web, MCP | Research brands' public Meta and Google ads and organic TikTok, YouTube and Instagram posts from Claude, ChatGPT or Codex, with counts and dates; paid, 3-day trial |
 | 🟩 | | [AI Anonymizer](https://generated.photos/anonymizer) | Web | Generate a synthetic profile picture |
 | 🟧 | | [Buffer](https://buffer.com/) | Web | Automation, scheduling, and analytics |
 | 🟨 | | [BulkPublish](https://www.bulkpublish.com) | Web | Schedule, cross-post, and analyze posts on 15 social platforms, with a REST API and MCP server |
