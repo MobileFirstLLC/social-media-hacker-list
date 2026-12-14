@@ -190,6 +190,7 @@ If you would like to add a project or suggest some other correction, edit this r
 
 |  |  |  Name | Platform | Description |
 | --- | --- | --- | --- | --- |
+| 🟧 | | [FollowGlide TikTok Engagement Calculator](https://followglide.com/tiktok-engagement-rate-calculator/) | Web | Compare median and combined engagement by views across up to ten videos and export a CSV |
 | 🟥 | | [hhhtik.com](https://hhhtik.com) | Web | Download TikTok videos without watermark in HD MP4 or convert to MP3 |
 | 🟥 | | [PeekTok](https://peektok.net) | Web | View public profile, watch videos, and download — no TikTok account needed. |
 | 🟥 | | [RepostView](https://repostview.com) | Web | View available reposts from public TikTok profiles and open the original videos |
