@@ -298,7 +298,6 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟨 | | [Unhook](https://chromewebstore.google.com/detail/unhook-remove-youtube-rec/khncfooichmfjbepaaaebmommgaepoid) | Extension | Remove YouTube Recommended Videos, Comments, etc. |
 | 🟨 | | [Unsaid](https://chromewebstore.google.com/detail/unsaid-youtube-ai-summary/pmflhgicnajckkbficlnlehhphbefkpn) | Extension | Chrome and Firefox extension that shows next to a YouTube video what it claims, whether each claim is backed by a source, and the interests at play. |
 | 🟪 | | [YMusic Android](https://ymusic.io) | Android | Music player with offline and download capabilities | 
-
 | 🟫 | | [YouTube Transcript API](https://apify.com/johnvc/youtubetranscripts) | Web, API, MCP | Timestamped transcripts and subtitles for YouTube videos and Shorts as JSON, for up to 100 URLs or a channel's uploads per run; paid per video on Apify |
 | 🟨 | | [Yout](https://yout.com) | Web | Record any YouTube video into an Mp3 or Mp4 |
 | 🟧 | [❋](https://github.com/nicklaunches/youtube-advanced-suite) | [Youtube Advanced Suite](https://github.com/nicklaunches/youtube-advanced-suite) | Node.js, MCP | Capture your channel's YouTube Studio analytics into a local SQLite history, with a dashboard, CSV/JSON export and a read-only MCP server for AI agent |
