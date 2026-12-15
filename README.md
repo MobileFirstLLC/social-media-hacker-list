@@ -83,6 +83,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟧 | | [HypeAuditor](https://hypeauditor.com) | Web | Analyze any Instagram account for fake followers and likes |
 | 🟧 | | [iFollowTracker](https://www.ifollowtracker.com) | Web, [Chrome](https://chromewebstore.google.com/detail/ifollowtracker-%E2%80%93-instagra/ijhkhodnjfdogpidfpamkmghhfkfopgh) | Research public Instagram profiles: recent follows, follower lists, and unfollow changes — no Instagram login |
 | 🟧 | | [IGDataHub](https://igdatahub.com) | Web | Free stats for tracked Instagram accounts: engagement rate, top posts, follower-growth chart, etc. |
+| 🟧 | | [igtrackr Follower Viewer](https://igtrackr.com/tools/follower-viewer) | Web | See who a public Instagram account recently followed, sorted by time, with no Instagram login; free to start with limits |
 | 🟨 | | [INDownloader](https://indownloader.app) | Web | Instagram Downloader |
 | 🟦 | | [Instagram Font Generator](https://bestlatestapps.com/tools/instagram-fonts) | Web | Turn text into bold, cursive, gothic, bubble and other Unicode styles to paste into a bio, name or caption |
 | 🟫 | [❋](https://github.com/adw0rd/instagrapi) | [instagrapi](https://github.com/adw0rd/instagrapi) | Python |  Unofficial Instagram private API for Python |
