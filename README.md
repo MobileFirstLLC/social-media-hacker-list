@@ -385,4 +385,5 @@ Apps that can be used across multiple social media apps.
 | 🟦 | | [WAVconverter](https://www.wavconverter.com) | Web | Fast, free, secure audio file conversion for musicians and creators. |
 | 🟦 | | [Wavegrain](https://wavegrain.com) | Web | Make curated TikTok slideshows and Instagram carousels for your brand, then schedule and post them; includes a hosted MCP server for AI clients |
 | 🟥 | | [Wavve](https://wavve.co) | Web | Turn audio into animated videos for sharing |
+| 🟦 | | [YouMind](https://youmind.com/) | Web | AI learning and creation workspace to research, script, and organize work for YouTube, TikTok, Instagram, LinkedIn, X, and Threads |
 | 🟥 | | [Zubtitle](https://zubtitle.com) | Web | Automatically add captions to any video |
