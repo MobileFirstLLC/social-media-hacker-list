@@ -245,6 +245,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟧 | | [NotPeople Twitter Stats Checker](https://notpeople.ai/twitter-stats-checker) | Web | Public stats for any X account: average views and likes, engagement rate, posting frequency and best hours |
 | 🟨 | | [NotPeople X Advanced Search](https://notpeople.ai/x-advanced-search) | Web | Build an X search query from words, accounts, minimum likes, dates and filters, with a link that opens the results on X |
 | 🟨 | | [NotPeople X Shadowban Checker](https://notpeople.ai/x-shadowban-checker) | Web | Logged-out test for search ban, reply deboost and reach throttle on any public X account |
+| 🟫 | [❋](https://github.com/offmedian/offmedian-mcp) | [OffMedian](https://offmedian.com/) | Web, API, MCP | Bilingual X (Twitter) outlier post radar, 30d/60d/90d creator reach benchmarks, rising topics, and read-only MCP |
 | 🟩 | | [poet.so](https://poet.so) | Web | Capture and share tweets as images |
 | 🟧 | | [Politwoops](https://projects.propublica.org/politwoops) | Web | Archive of deleted political tweets |
 | 🟨 | | [Readwise](https://readwise.io) | [iOS](https://apps.apple.com/us/app/readwise/id1476885528), [Android](https://play.google.com/store/apps/details?id=com.readwise) | Save and revisit your best twitter highlights |    
