@@ -280,6 +280,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | --- | --- | --- | --- | --- |
 | 🟫 | [❋](https://github.com/PierfrancescoSoffritti/android-youtube-player) | [Android Youtube Player](https://github.com/PierfrancescoSoffritti/android-youtube-player) | Kotlin | YouTube Player library for Android and Chromecast |
 | 🟫 | [❋](https://github.com/iawia002/annie) | [Annie](https://github.com/iawia002/annie) | Go | Video downloader |
+| 🟨 | [❋](https://github.com/SomeStay07/errand-for-youtube) | [Errand for YouTube](https://somestay07.github.io/errand-for-youtube/) | Extension | Hide Shorts, the home feed and recommendations in Chrome and get a prompt to close the tab when a video ends |
 | 🟪 | [❋](https://github.com/FreeTubeApp/FreeTube) | [FreeTube](https://github.com/FreeTubeApp/FreeTube) | Desktop | The Private YouTube Client |
 | 🟨 | | [GetYouTubeTranscript](https://getyoutubetranscript.com) | Web, API | Get YouTube video transcripts with timestamps and export them as SRT, VTT, JSON, CSV, Markdown or TXT |
 | 🟨 | [❋](https://github.com/code4charity/YouTube-Extension) | [ImprovedTube](https://github.com/code4charity/YouTube-Extension) | Extension | Improved youtube experience |
@@ -290,6 +291,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟨 | | [Picture in Picture - PiP View](https://chromewebstore.google.com/detail/picture-in-picture-pip-vi/eaeedemddlledlghhjebjgdmhjekgegd) | Extension | Watch videos in a floating PiP window (always on top of other windows) |
 | 🟪 | [❋](https://github.com/TeamPiped/Piped) | [Piped](https://piped.kavin.rocks) | Web | Privacy-friendly YouTube frontend which is efficient by design |
 | 🟨 | | [PocketTube](https://yousub.info) | Extension, iOS, Android | Organize subscriptions |
+| 🟨 | [❋](https://github.com/SomeStay07/shoo-for-youtube) | [Shoo for YouTube](https://somestay07.github.io/errand-for-youtube/shoo/) | Extension | Hide chosen channels in YouTube search and recommendations, filter titles by keyword and import BlockTube lists in Chrome |
 | 🟪 | [❋](https://github.com/SkyTubeTeam/SkyTube) | [SkyTube](https://f-droid.org/packages/free.rm.skytube.oss) | Android | Open-source Youtube client | 
 | 🟨 | [❋](https://github.com/ajayyy/SponsorBlock) | [SponsorBlock](https://sponsor.ajay.app) | Extension, Android | Skip sponsor segments in YouTube videos |
 | 🟫 | [❋](https://github.com/streamlink/streamlink) | [Streamlink](https://github.com/streamlink/streamlink) | Python | CLI utility which pipes video streams from various services into a video player |
