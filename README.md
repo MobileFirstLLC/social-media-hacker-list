@@ -344,6 +344,7 @@ Apps that can be used across multiple social media apps.
 | 🟦 | | [Kapwing](https://www.kapwing.com) | Web | Create images, videos, and GIFs. |
 | 🟨 | | [Kreatix](https://kreatix.cc) | Web, MCP | Schedule one video to many accounts at once: Instagram, TikTok, YouTube, Facebook, X, LinkedIn and Pinterest  |
 | 🟫 | | [LurkAPI](https://lurkapi.com) | Web, API, MCP | Public posts, profiles, comments, transcripts and ad library results from 16 platforms as JSON, for code or AI agents; 100 free credits, then paid credit packs |
+| 🟥 | | [Magic Hour](https://magichour.ai) | Web, API, CLI, MCP | Browser-based AI video, image, and audio creation and editing platform (image-to-video, AI video editor, lip sync, and video generation API) for creators and teams; free tier with paid plans and credit packs |
 | ⬛ | | [ManyChat](https://manychat.com) | Bot | Automate conversations in Facebook Messenger and Instagram |
 | 🟨 | | [MeetEdgar](https://meetedgar.com) | Web | Automation and scheduling |
 | 🟧 | | [metricool](https://metricool.com) | Web | Sheduling and analytics for multiple social media platforms |
