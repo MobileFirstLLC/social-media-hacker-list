@@ -157,6 +157,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟪 | [❋](https://github.com/QuantumBadger/RedReader) | [RedReader](https://play.google.com/store/apps/details?id=org.quantumbadger.redreader) | Android | An unofficial, open source client for reddit |
 | 🟥 | | [SaveVideo.red](https://savevideo.red) | Web | Reddit Video Downloader |
 | 🟨 | | [SeedTopic](https://seedtopic.com/en/home) | Web, API | Self-serve Reddit discussion discovery, subreddit rule pre-check, and logged-out visibility verification |
+| 🟧 | | [SpideyData Reddit Scraper](https://kieapi.com/tools/reddit-scraper) | Web | Free Reddit scraper for public data: list a subreddit's posts, export comments to CSV, or search Reddit posts, no login |
 | 🟫 | [❋](https://github.com/andrewbanchich/shreddit) | [Shreddit](https://github.com/andrewbanchich/shreddit) | Rust | Reddit post/comment mass deletion. |
 | 🟧 | | [Subreddit Stats](https://subredditstats.com) | Web | Statistics for every subreddit |
 
