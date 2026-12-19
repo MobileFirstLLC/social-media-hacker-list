@@ -203,6 +203,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟨 | | [StoryRecorder](https://storyrecorder.app) | Web | Monitor public TikTok creators and automatically save detected Stories; download videos, photos, Stories and Highlights |
 | 🟧 | | [TKMetrics](https://tkmetrics.com) | Web | TikTok creator stats: profile pages for 1,300+ creators, sample reports with plays and posting times, and a free money calculator |
 | 🟥 | | [Tik.ninja](https://tik.ninja) | Web | Fast and free TikTok viewer and downloader |
+| 🟥 | | [TikDodo](https://tikdodo.com/) | Web | Watch public TikTok videos, expand replies and share a direct link to the comments section without signing in |
 | 🟥 | | [TikFace](https://tikface.com) | Web | TikTok Web Profile Viewer |
 | 🟥 | | [TikTok Downloader](https://tiktokdownloader.com) | Web | TikTok Video Downloader |
 | 🟧 | [❋](https://github.com/conoro/tiktok-rss-flat) | [TikTok RSS](https://github.com/conoro/tiktok-rss-flat) | GH Actions | Generate RSS feeds for TikTok accounts |
