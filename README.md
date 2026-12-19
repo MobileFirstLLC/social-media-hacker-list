@@ -220,6 +220,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟫 | [❋](https://github.com/makiisthenes/TiktokAutoUploader) | [TiktokAutoUploader](https://github.com/makiisthenes/TiktokAutoUploader) | Python | CLI to handle TikTok video uploads and edits |
 | 🟥 | | [Tikvoya](https://tikvoya.com) | Web | View public TikTok profiles, recent videos, comments, and available follower lists without a TikTok login |
 | 🟥 | | [Toklookup](https://toklookup.click) | Web | View TikTok Story, Repost & Profile anonymously |
+| 🟥 | | [Unduhku](https://unduhku.com/) | Web | Free Indonesian-language web tool to save public TikTok videos without watermark (MP4), photo slideshows, and original M4A audio without login or app |
 | 🟥 | | [VidQuark](https://vidquark.com) | Web | Save individual public TikTok videos as MP4 or convert available audio to MP3, with file-saving guides |
 | 🟥 | | [ViewTikStories](https://viewtikstories.com) | Web | View and download public TikTok Stories and videos anonymously |
 | 🟥 | | [ViewTiktok](https://viewtiktok.com) | Web | TikTok video, music, photo and slideshow downloader, with public profile and story viewing tools |
