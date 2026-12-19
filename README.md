@@ -378,6 +378,7 @@ Apps that can be used across multiple social media apps.
 | 🟫 | | [SocialToAI](https://socialtoai.com) | Web, API, MCP | Pull what people post and comment about a brand on Instagram, Reddit, YouTube, TikTok and 14 other networks into an AI chat, as source-linked answers or JSON over REST |
 | 🟥 | | [SociHUB Upload Doctor](https://socihub.app/en/convert-video-for-instagram) | Web | Check a video against Instagram Reels, TikTok, YouTube Shorts and X upload rules in the browser and get a fixed copy; the file is not uploaded and no account is needed |
 | 🟥 | | [SoundMadeSeen](https://soundmadeseen.com) | Web | Create animated videos for sharing, add captions and create text content |
+| 🟥 | | [SpokesX](https://www.spokesx.com) | Web | Create short-form AI spokesperson and prompt-based marketing videos for TikTok, Instagram, and YouTube |
 | 🟨 | | [Spreadcast](https://spreadcast.app) | Web, MCP | Schedule posts to 11 networks from one calendar, or paste an App Store or Google Play link and get branded posts made from the app's news; free plan |
 | 🟥 | [❋](https://github.com/keenanlk/stayput) | [Stayput](https://stayput.dev/compress-video-for-discord) | Web | Fit a video under Discord's 10 MB free-account limit in the browser; the file is not uploaded and no account is needed |
 | 🟦 | | [Storybeat](https://www.storybeat.com) | iOS, Android | Add music to your stories |
