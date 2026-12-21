@@ -349,6 +349,7 @@ Apps that can be used across multiple social media apps.
 | 🟦 | | [Kapwing](https://www.kapwing.com) | Web | Create images, videos, and GIFs. |
 | 🟨 | | [Kreatix](https://kreatix.cc) | Web, MCP | Schedule one video to many accounts at once: Instagram, TikTok, YouTube, Facebook, X, LinkedIn and Pinterest  |
 | 🟫 | | [LurkAPI](https://lurkapi.com) | Web, API, MCP | Public posts, profiles, comments, transcripts and ad library results from 16 platforms as JSON, for code or AI agents; 100 free credits, then paid credit packs |
+| 🟧 | | [Maestro B2B Ad Library](https://maestrogtm.com/b2b-ad-library/) | Web | Search LinkedIn and Meta ads by brand, keyword or image and see the landing pages behind them. Free with email |
 | ⬛ | | [ManyChat](https://manychat.com) | Bot | Automate conversations in Facebook Messenger and Instagram |
 | 🟨 | | [MeetEdgar](https://meetedgar.com) | Web | Automation and scheduling |
 | 🟧 | | [metricool](https://metricool.com) | Web | Sheduling and analytics for multiple social media platforms |
