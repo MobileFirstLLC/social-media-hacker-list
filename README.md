@@ -253,6 +253,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟨 | | [Readwise](https://readwise.io) | [iOS](https://apps.apple.com/us/app/readwise/id1476885528), [Android](https://play.google.com/store/apps/details?id=com.readwise) | Save and revisit your best twitter highlights |    
 | 🟥 | | [RememberThisX](https://www.rememberthisx.com) | Web | Download videos, GIFs and MP3 audio from public X/Twitter posts, no account needed |
 | 🟫 | [❋](https://github.com/Altimis/Scweet) | [Scweet](https://github.com/Altimis/Scweet) | Python | Twitter scraper using Selenium |
+| 🟫 | [❋](https://github.com/Sorsa-io/sorsa-mcp) | [Sorsa API](https://api.sorsa.io/) | Web, API, MCP | Read public X profiles and timelines or look up posts by ID. Requires an API key, with 100 trial requests before paid use. |
 | 🟧 | | [StockTwits](https://stocktwits.com) | Web, iOS, Android | Realtime tweets about stocks, crypto, futures, and forex |
 | 🟨 | | [TWMate](https://twmate.com) | Web | Twitter Video & GIF downloader |
 | 🟨 | | [Thread Reader](https://threadreaderapp.com) | Web/Bot | Read and share Twitter threads easily |
