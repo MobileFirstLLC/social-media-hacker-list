@@ -75,7 +75,6 @@ If you would like to add a project or suggest some other correction, edit this r
 |  |  | Name | Platform | Description |
 | --- | --- | --- | --- | --- |
 | 🟥 | | [Audio Downloader](https://audiodownloader.app) | Web | Preview and download MP3 audio from public Instagram Reels, video posts, stories and highlights |
-| 🟦 | | [Caption Writer](https://www.captionwriter.app) | iOS, Android | Write captions with spaces & line breaks | 
 | ⬛ | | [CommentKeyword](https://commentkeyword.com) | Web, [MCP server](https://github.com/commentkeyword/agent-toolkit) | Sends an automatic DM with your link to everyone who comments a chosen keyword on your post or reel |
 | 🟧 | | [Engagement Rate Calculator](https://engagementrate.app) | [Chrome](https://chromewebstore.google.com/detail/engagement-rate-calculato/pbnhnemmmpipgiocpenpimbabmhfined) | Measure engagement and post outliers on public Instagram profiles while logged in |
 | 🟩 | | [Heepsy](https://www.heepsy.com) | Web | Uncover ideal influencers effortlessly |
