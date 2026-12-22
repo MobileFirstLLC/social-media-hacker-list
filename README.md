@@ -54,6 +54,7 @@ If you would like to add a project or suggest some other correction, edit this r
 |  |  |  Name | Platform | Description |
 | --- | --- | --- | --- | --- |
 | 🟧 | | [Bluesky Wrap 2026](https://theblue.social/tools/bluesky-wrap-2026) | Web | Year-to-date recap of a connected Bluesky account: top posts, favorite hashtags and a posting archetype; core recap free after sign-in |
+| 🟥 | | [BskyDo](https://bskydo.com/) | Web | Bluesky video downloader. Save videos, images and audio. |
 
 
 ### Facebook
