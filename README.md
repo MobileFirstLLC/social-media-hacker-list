@@ -95,6 +95,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟦 | | [Line Break Generator](https://pallyy.com/tools/instagram-line-break) | Web | Instagram Line Break Generator |
 | 🟧 | | [Nolyn Reels Views Checker](https://www.nolyn.ai/tools/instagram-reels-views-checker) | Web | Check view counts for a list of Instagram Reels |
 | 🟧 | | [PenguinRadar](https://penguinradar.com) | Web, MPC | Instagram viewer, tracker and analyzer for public accounts: view stories and track detected new follows, followers and unfollows over time |
+| 🟨 | | [SocialQ](https://socialq.richexplorer.com/) | macOS, Windows | $29 once (lifetime licence, no subscription): schedules Reels, photos and carousels to unlimited Instagram accounts from a Google Drive folder whose name sets the post time; uses your own Composio API key |
 | 🟥 | | [Stories Download](https://storiesdownload.com) | Web | Free Instagram Story downloader for public Reels and posts in HD, no login or watermark. |
 | 🟥 | | [Turn](https://www.turn.audio) | Web | Turn your audio into videos you can share on Instagram | 
 | 🟦 | | Unfold | [iOS](https://apps.apple.com/us/app/unfold-create-stories/id1247275033), [Android](https://play.google.com/store/apps/details?id=com.moonlab.unfold) | Create beautiful stories for Instagram |
