@@ -54,6 +54,7 @@ If you would like to add a project or suggest some other correction, edit this r
 |  |  |  Name | Platform | Description |
 | --- | --- | --- | --- | --- |
 | 🟧 | | [Bluesky Wrap 2026](https://theblue.social/tools/bluesky-wrap-2026) | Web | Year-to-date recap of a connected Bluesky account: top posts, favorite hashtags and a posting archetype; core recap free after sign-in |
+| 🟥 | | [BskyDo](https://bskydo.com/) | Web | Bluesky video downloader. Save videos, images and audio. |
 
 
 ### Facebook
@@ -174,6 +175,7 @@ If you would like to add a project or suggest some other correction, edit this r
 
 |  |  |  Name | Platform | Description |
 | --- | --- | --- | --- | --- |
+| 🟧 | | [Chat X-Ray](https://t.me/ChatXrayBot) | Telegram | Analyzes an exported WhatsApp or Telegram chat: relationship type, reply stats, signs of manipulation and contradictions with quotes, charts and a shareable result page |
 | ⬛ | | [Media Clean Labels](https://t.me/AIMediaclean_bot) | Telegram | Remove hidden metadata (C2PA, XMP, IPTC, software tags) from photos and videos before posting to Instagram or TikTok with optional blur of intimate areas or the eye area |
 | ⬛ | | [Media Clean Save](https://t.me/MediaCleanSave_bot) | Bot | Downloads public TikTok and Instagram videos by link with hidden file metadata removed and shows a short report of what was in the file |
 | 🟨 | | [OpenSparta](https://opensparta.com/en) | Web | Telegram operations SaaS workspace for conversation discovery, connected-account management, and proxy operations.                      |
@@ -218,6 +220,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟥 | | [Tikstory](https://tikstory.net) | Web | Best TikTok Story Viewer |
 | 🟫 | [❋](https://github.com/makiisthenes/TiktokAutoUploader) | [TiktokAutoUploader](https://github.com/makiisthenes/TiktokAutoUploader) | Python | CLI to handle TikTok video uploads and edits |
 | 🟥 | | [Tikvoya](https://tikvoya.com) | Web | View public TikTok profiles, recent videos, comments, and available follower lists without a TikTok login |
+| 🟥 | | [Tikwell](https://tikwell.com) | Web | Save public TikTok videos as MP4 without watermark or the sound as MP3, no app or account |
 | 🟥 | | [Toklookup](https://toklookup.click) | Web | View TikTok Story, Repost & Profile anonymously |
 | 🟥 | | [Unduhku](https://unduhku.com/) | Web | Free Indonesian-language web tool to save public TikTok videos without watermark (MP4), photo slideshows, and original M4A audio without login or app |
 | 🟥 | | [VidQuark](https://vidquark.com) | Web | Save individual public TikTok videos as MP4 or convert available audio to MP3, with file-saving guides |
@@ -232,6 +235,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟪 | | [Albatross for Twitter](https://play.google.com/store/apps/details?id=com.nick.mowen.albatross) | Android | Albatross for Twitter is an ad-free, effortless Twitter client |  
 | ⬛ | | [AwardThisTweet](https://twitter.com/AwardThisTweet) | Bot | Award your favorite tweets with this bot |
 | 🟨 | | [Bkmark](https://bkmark.io) | Extension, bot | Bookmark your favorite tweets |
+| 🟫 | | [Blipbird](https://blipbird.com/) | Web, API, MCP | Search public posts on X and retrieve profiles, replies and follower lists for use in apps or AI assistants. |
 | 🟨 | | [Block Party](https://www.blockpartyapp.com) | App | filter out unwanted Twitter @mentions | 
 | 🟧 | | [Celebex Fake Follower Checker](https://celebex.notpeople.ai/tools/fake-follower-checker) | Web | Compares real views per post with follower count and looks for bought likes on any public X account |
 | 🟩 | | [Chirpty](https://chirpty.com) | Web |  Create your own Twitter interaction circle |
@@ -252,6 +256,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟨 | | [Readwise](https://readwise.io) | [iOS](https://apps.apple.com/us/app/readwise/id1476885528), [Android](https://play.google.com/store/apps/details?id=com.readwise) | Save and revisit your best twitter highlights |    
 | 🟥 | | [RememberThisX](https://www.rememberthisx.com) | Web | Download videos, GIFs and MP3 audio from public X/Twitter posts, no account needed |
 | 🟫 | [❋](https://github.com/Altimis/Scweet) | [Scweet](https://github.com/Altimis/Scweet) | Python | Twitter scraper using Selenium |
+| 🟫 | [❋](https://github.com/Sorsa-io/sorsa-mcp) | [Sorsa API](https://api.sorsa.io/) | Web, API, MCP | Read public X profiles and timelines or look up posts by ID. Requires an API key, with 100 trial requests before paid use. |
 | 🟧 | | [StockTwits](https://stocktwits.com) | Web, iOS, Android | Realtime tweets about stocks, crypto, futures, and forex |
 | 🟨 | | [TWMate](https://twmate.com) | Web | Twitter Video & GIF downloader |
 | 🟨 | | [Thread Reader](https://threadreaderapp.com) | Web/Bot | Read and share Twitter threads easily |
@@ -293,6 +298,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟨 | | [Picture in Picture - PiP View](https://chromewebstore.google.com/detail/picture-in-picture-pip-vi/eaeedemddlledlghhjebjgdmhjekgegd) | Extension | Watch videos in a floating PiP window (always on top of other windows) |
 | 🟪 | [❋](https://github.com/TeamPiped/Piped) | [Piped](https://piped.kavin.rocks) | Web | Privacy-friendly YouTube frontend which is efficient by design |
 | 🟫 | | [Plainprobe YouTube Transcript](https://apify.com/plainprobe/youtube-transcript-ai) | Web, API, MCP | Transcripts of videos, playlists or channels as text, SRT, VTT or chunks linked to the exact second; paid per video on Apify, videos without captions are free |
+| 🟨 | | [Playlist Exporter for YouTube: CSV, JSON, TXT](https://chromewebstore.google.com/detail/lmmnokoophoddddlkpkmjlojlnlnipja) | Extension | Exports a whole YouTube playlist to CSV, JSON or a TXT link list, scrolling long playlists automatically; free, runs locally |
 | 🟨 | | [PocketTube](https://yousub.info) | Extension, iOS, Android | Organize subscriptions |
 | 🟨 | [❋](https://github.com/SomeStay07/shoo-for-youtube) | [Shoo for YouTube](https://somestay07.github.io/errand-for-youtube/shoo/) | Extension | Hide chosen channels in YouTube search and recommendations, filter titles by keyword and import BlockTube lists in Chrome |
 | 🟪 | [❋](https://github.com/SkyTubeTeam/SkyTube) | [SkyTube](https://f-droid.org/packages/free.rm.skytube.oss) | Android | Open-source Youtube client | 
@@ -303,6 +309,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟨 | | [Transpose](https://transpose.video) | Extension | Pitch shifter, speed changer and looper for online videos like YouTube. |
 | 🟨 | | [Unhook](https://chromewebstore.google.com/detail/unhook-remove-youtube-rec/khncfooichmfjbepaaaebmommgaepoid) | Extension | Remove YouTube Recommended Videos, Comments, etc. |
 | 🟨 | | [Unsaid](https://chromewebstore.google.com/detail/unsaid-youtube-ai-summary/pmflhgicnajckkbficlnlehhphbefkpn) | Extension | Chrome and Firefox extension that shows next to a YouTube video what it claims, whether each claim is backed by a source, and the interests at play. |
+| 🟨 | | [Watch Later Cleaner for YouTube: backup & bulk remove](https://chromewebstore.google.com/detail/ekgnbklljchnfllchaaanbfkfpophehd) | Extension | Backs up Watch Later to CSV, then bulk removes all, watched, unavailable or the first N videos; free, runs locally |
 | 🟪 | | [YMusic Android](https://ymusic.io) | Android | Music player with offline and download capabilities | 
 | 🟫 | | [YouTube Transcript API](https://apify.com/johnvc/youtubetranscripts) | Web, API, MCP | Timestamped transcripts and subtitles for YouTube videos and Shorts as JSON, for up to 100 URLs or a channel's uploads per run; paid per video on Apify |
 | 🟨 | | [Yout](https://yout.com) | Web | Record any YouTube video into an Mp3 or Mp4 |
@@ -350,7 +357,9 @@ Apps that can be used across multiple social media apps.
 | 🟦 | | [Kapwing](https://www.kapwing.com) | Web | Create images, videos, and GIFs. |
 | 🟨 | | [Kreatix](https://kreatix.cc) | Web, MCP | Schedule one video to many accounts at once: Instagram, TikTok, YouTube, Facebook, X, LinkedIn and Pinterest  |
 | 🟫 | | [LurkAPI](https://lurkapi.com) | Web, API, MCP | Public posts, profiles, comments, transcripts and ad library results from 16 platforms as JSON, for code or AI agents; 100 free credits, then paid credit packs |
+| 🟧 | | [Maestro B2B Ad Library](https://maestrogtm.com/b2b-ad-library/) | Web | Search LinkedIn and Meta ads by brand, keyword or image and see the landing pages behind them. Free with email |
 | ⬛ | | [ManyChat](https://manychat.com) | Bot | Automate conversations in Facebook Messenger and Instagram |
+| 🟥 | | [Marly Studio](https://marly.studio/) | Web | Find highlights in stream recordings and export captioned vertical clips for Shorts, Reels and TikTok |
 | 🟨 | | [MeetEdgar](https://meetedgar.com) | Web | Automation and scheduling |
 | 🟧 | | [metricool](https://metricool.com) | Web | Sheduling and analytics for multiple social media platforms |
 | 🟨 | | [MicroPoster](https://microposter.so) | Web | Automatically crosspost between X, Threads, Bluesky, Mastodon and LinkedIn, with scheduling and shadowban checks; 7-day free trial |
@@ -370,6 +379,7 @@ Apps that can be used across multiple social media apps.
 | 🟨 | | [Savebase](https://savebase.space) | Web, Extension | Save and organize posts from 11 social platforms with folders, tags, notes, reminders and media backup |
 | 🟥 | | [Savoclip](https://savoclip.com) | Web | Save public TikTok videos without the watermark, Instagram Reels and photos, and YouTube Shorts as MP4 or MP3 in the browser; free, no sign-up |
 | 🟫 | | [ScrapingRabbit](https://scrapingrabbit.com/apis) | Web, API, MCP | Public profiles, posts, comments and transcripts from YouTube, TikTok, Instagram, X, Bluesky, Telegram, Pinterest and more as JSON, with Python and Node SDKs; 1,000 free credits, then paid |
+| 🟨 | | [Set to Send](https://settosend.com) | Web, API, MCP | Schedule Bluesky posts and Pinterest Pins from one calendar and queue, with CSV import, a REST API and an MCP server; free for 10 posts a month |
 | 🟥 | | [shortshort](https://www.shortshort.io) | Web | Turn one long video (talk, podcast, course) into vertical 9:16 shorts with word-by-word captions |
 | 🟫 | [❋](https://github.com/sokomishalov/skraper) | [skraper](https://github.com/sokomishalov/skraper) | Kotlin | Library & CLI for scraping posts and media w/o authorization and page rendering: FB, IG, Twitter, YT, Reddit, etc. |
 | 🟨 | | [Smart Post Studio](https://smartpoststudio.com) | Web, MacOS, Windows | Schedule posts to Instagram, X, TikTok, LinkedIn, YouTube, Threads, Facebook and Fanvue; the desktop app publishes media from your own machine in original quality; includes an MCP server for Claude, Cursor and other AI clients |
@@ -387,6 +397,7 @@ Apps that can be used across multiple social media apps.
 | 🟥 | [❋](https://github.com/keenanlk/stayput) | [Stayput](https://stayput.dev/compress-video-for-discord) | Web | Fit a video under Discord's 10 MB free-account limit in the browser; the file is not uploaded and no account is needed |
 | 🟦 | | [Storybeat](https://www.storybeat.com) | iOS, Android | Add music to your stories |
 | 🟧 | | [Storyheap](https://storyheap.com) | Web | Analytics for Snapchat & Instagram Stories |
+| 🟫 | | [TranscriptFetch](https://transcriptfetch.com) | Web, API, MCP | Transcripts of YouTube, TikTok and Instagram videos with timestamps, with AI transcription when a video has no captions, as JSON for code or AI agents |
 | 🟦 | [❋](https://github.com/trypostit/trypost) | [TryPost](https://github.com/trypostit/trypost) | Web | Open-source Social Media Scheduling |
 | 🟨 | | [Tuckii](https://tuckii.app) | iOS, Android | Save links and screenshots from TikTok, Instagram, X, YouTube, Reddit and other apps into searchable collections |
 | 🟥 | | [Video Size Reducer](https://videosizereducer.org) | Web | Compress video to a target file size to fit platform upload limits |
