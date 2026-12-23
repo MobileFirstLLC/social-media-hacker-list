@@ -328,6 +328,7 @@ Apps that can be used across multiple social media apps.
 | 🟩 | | [Carbon](https://carbon.now.sh) | Web | Create images of code for sharing | 
 | 🟥 | [❋](https://github.com/ColinGPT9/clips-studio) | [Clips Kitty](https://colingpt9.github.io/clips-studio) | Windows | Turn Twitch, Kick and YouTube streams or long videos into captioned 9:16 clips for TikTok, Reels and Shorts, with AI that runs on your own PC |
 | 🟫 | | [CurlShot](https://curlshot.com/tools/open-graph-image-generator) | API | Render Open Graph share images (1200×630 PNG) from your own HTML template, one per post or page; free plan of 100 a month |
+| 🟫 | | [DataXAPI](https://dataxapi.com) | Web, API, MCP | For researchers and analysts pulling public posts, comments and creator metrics from Weibo, Zhihu, Douyin, Xiaohongshu, TikTok, YouTube and X as JSON; pay-per-call with free trial. |
 | 🟨 | | [dlvr.it](https://dlvrit.com) | Web | social media automation |
 | 🟥 | | [Douzy](https://godouzy.com/en) | MacOS, Windows | Desktop app that saves videos, photo posts, profiles and playlists from Douyin, TikTok, YouTube, Telegram and X |
 | 🟥 | | [DownloadPremium](https://downloadpremium.net) | Web | Download videos and images from social platforms by pasting a link |
