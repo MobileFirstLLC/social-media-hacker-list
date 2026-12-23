@@ -296,6 +296,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟫 | [❋](https://github.com/fent/node-ytdl) | [node-ytdl](https://github.com/fent/node-ytdl) | Node.js | YouTube video downloader |
 | 🟨 | | [Picture in Picture - PiP View](https://chromewebstore.google.com/detail/picture-in-picture-pip-vi/eaeedemddlledlghhjebjgdmhjekgegd) | Extension | Watch videos in a floating PiP window (always on top of other windows) |
 | 🟪 | [❋](https://github.com/TeamPiped/Piped) | [Piped](https://piped.kavin.rocks) | Web | Privacy-friendly YouTube frontend which is efficient by design |
+| 🟨 | | [Playlist Exporter for YouTube: CSV, JSON, TXT](https://chromewebstore.google.com/detail/lmmnokoophoddddlkpkmjlojlnlnipja) | Extension | Exports a whole YouTube playlist to CSV, JSON or a TXT link list, scrolling long playlists automatically; free, runs locally |
 | 🟨 | | [PocketTube](https://yousub.info) | Extension, iOS, Android | Organize subscriptions |
 | 🟨 | [❋](https://github.com/SomeStay07/shoo-for-youtube) | [Shoo for YouTube](https://somestay07.github.io/errand-for-youtube/shoo/) | Extension | Hide chosen channels in YouTube search and recommendations, filter titles by keyword and import BlockTube lists in Chrome |
 | 🟪 | [❋](https://github.com/SkyTubeTeam/SkyTube) | [SkyTube](https://f-droid.org/packages/free.rm.skytube.oss) | Android | Open-source Youtube client | 
@@ -306,6 +307,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟨 | | [Transpose](https://transpose.video) | Extension | Pitch shifter, speed changer and looper for online videos like YouTube. |
 | 🟨 | | [Unhook](https://chromewebstore.google.com/detail/unhook-remove-youtube-rec/khncfooichmfjbepaaaebmommgaepoid) | Extension | Remove YouTube Recommended Videos, Comments, etc. |
 | 🟨 | | [Unsaid](https://chromewebstore.google.com/detail/unsaid-youtube-ai-summary/pmflhgicnajckkbficlnlehhphbefkpn) | Extension | Chrome and Firefox extension that shows next to a YouTube video what it claims, whether each claim is backed by a source, and the interests at play. |
+| 🟨 | | [Watch Later Cleaner for YouTube: backup & bulk remove](https://chromewebstore.google.com/detail/ekgnbklljchnfllchaaanbfkfpophehd) | Extension | Backs up Watch Later to CSV, then bulk removes all, watched, unavailable or the first N videos; free, runs locally |
 | 🟪 | | [YMusic Android](https://ymusic.io) | Android | Music player with offline and download capabilities | 
 | 🟫 | | [YouTube Transcript API](https://apify.com/johnvc/youtubetranscripts) | Web, API, MCP | Timestamped transcripts and subtitles for YouTube videos and Shorts as JSON, for up to 100 URLs or a channel's uploads per run; paid per video on Apify |
 | 🟨 | | [Yout](https://yout.com) | Web | Record any YouTube video into an Mp3 or Mp4 |
