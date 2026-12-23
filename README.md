@@ -353,6 +353,7 @@ Apps that can be used across multiple social media apps.
 | 🟨 | | [Kreatix](https://kreatix.cc) | Web, MCP | Schedule one video to many accounts at once: Instagram, TikTok, YouTube, Facebook, X, LinkedIn and Pinterest  |
 | 🟫 | | [LurkAPI](https://lurkapi.com) | Web, API, MCP | Public posts, profiles, comments, transcripts and ad library results from 16 platforms as JSON, for code or AI agents; 100 free credits, then paid credit packs |
 | ⬛ | | [ManyChat](https://manychat.com) | Bot | Automate conversations in Facebook Messenger and Instagram |
+| 🟥 | | [Marly Studio](https://marly.studio/) | Web | Find highlights in stream recordings and export captioned vertical clips for Shorts, Reels and TikTok |
 | 🟨 | | [MeetEdgar](https://meetedgar.com) | Web | Automation and scheduling |
 | 🟧 | | [metricool](https://metricool.com) | Web | Sheduling and analytics for multiple social media platforms |
 | 🟨 | | [MicroPoster](https://microposter.so) | Web | Automatically crosspost between X, Threads, Bluesky, Mastodon and LinkedIn, with scheduling and shadowban checks; 7-day free trial |
