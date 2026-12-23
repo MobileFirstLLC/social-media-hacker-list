@@ -292,6 +292,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟫 | [❋](https://github.com/fent/node-ytdl) | [node-ytdl](https://github.com/fent/node-ytdl) | Node.js | YouTube video downloader |
 | 🟨 | | [Picture in Picture - PiP View](https://chromewebstore.google.com/detail/picture-in-picture-pip-vi/eaeedemddlledlghhjebjgdmhjekgegd) | Extension | Watch videos in a floating PiP window (always on top of other windows) |
 | 🟪 | [❋](https://github.com/TeamPiped/Piped) | [Piped](https://piped.kavin.rocks) | Web | Privacy-friendly YouTube frontend which is efficient by design |
+| 🟫 | | [Plainprobe YouTube Transcript](https://apify.com/plainprobe/youtube-transcript-ai) | Web, API, MCP | Transcripts of videos, playlists or channels as text, SRT, VTT or chunks linked to the exact second; paid per video on Apify, videos without captions are free |
 | 🟨 | | [PocketTube](https://yousub.info) | Extension, iOS, Android | Organize subscriptions |
 | 🟨 | [❋](https://github.com/SomeStay07/shoo-for-youtube) | [Shoo for YouTube](https://somestay07.github.io/errand-for-youtube/shoo/) | Extension | Hide chosen channels in YouTube search and recommendations, filter titles by keyword and import BlockTube lists in Chrome |
 | 🟪 | [❋](https://github.com/SkyTubeTeam/SkyTube) | [SkyTube](https://f-droid.org/packages/free.rm.skytube.oss) | Android | Open-source Youtube client | 
