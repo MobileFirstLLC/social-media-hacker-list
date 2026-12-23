@@ -233,6 +233,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟪 | | [Albatross for Twitter](https://play.google.com/store/apps/details?id=com.nick.mowen.albatross) | Android | Albatross for Twitter is an ad-free, effortless Twitter client |  
 | ⬛ | | [AwardThisTweet](https://twitter.com/AwardThisTweet) | Bot | Award your favorite tweets with this bot |
 | 🟨 | | [Bkmark](https://bkmark.io) | Extension, bot | Bookmark your favorite tweets |
+| 🟫 | | [Blipbird](https://blipbird.com/) | Web, API, MCP | Search public posts on X and retrieve profiles, replies and follower lists for use in apps or AI assistants. |
 | 🟨 | | [Block Party](https://www.blockpartyapp.com) | App | filter out unwanted Twitter @mentions | 
 | 🟧 | | [Celebex Fake Follower Checker](https://celebex.notpeople.ai/tools/fake-follower-checker) | Web | Compares real views per post with follower count and looks for bought likes on any public X account |
 | 🟩 | | [Chirpty](https://chirpty.com) | Web |  Create your own Twitter interaction circle |
