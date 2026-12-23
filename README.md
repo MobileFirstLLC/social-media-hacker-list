@@ -386,6 +386,7 @@ Apps that can be used across multiple social media apps.
 | 🟥 | [❋](https://github.com/keenanlk/stayput) | [Stayput](https://stayput.dev/compress-video-for-discord) | Web | Fit a video under Discord's 10 MB free-account limit in the browser; the file is not uploaded and no account is needed |
 | 🟦 | | [Storybeat](https://www.storybeat.com) | iOS, Android | Add music to your stories |
 | 🟧 | | [Storyheap](https://storyheap.com) | Web | Analytics for Snapchat & Instagram Stories |
+| 🟫 | | [TranscriptFetch](https://transcriptfetch.com) | Web, API, MCP | Transcripts of YouTube, TikTok and Instagram videos with timestamps, with AI transcription when a video has no captions, as JSON for code or AI agents |
 | 🟦 | [❋](https://github.com/trypostit/trypost) | [TryPost](https://github.com/trypostit/trypost) | Web | Open-source Social Media Scheduling |
 | 🟨 | | [Tuckii](https://tuckii.app) | iOS, Android | Save links and screenshots from TikTok, Instagram, X, YouTube, Reddit and other apps into searchable collections |
 | 🟥 | | [Video Size Reducer](https://videosizereducer.org) | Web | Compress video to a target file size to fit platform upload limits |
