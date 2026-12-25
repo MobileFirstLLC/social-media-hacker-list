@@ -245,6 +245,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟥 | | [hhhtwi.com](https://hhhtwi.com) | Web | Download video, GIFs and photos from twitter.com, x.com or t.co links in original quality |
 | 🟧 | | [Ilo](https://ilo.so) | Web | Twitter analytics |
 | 🟪 | | [Kizie](https://kizie.co) | Web | Cleaner, better way to browse Twitter |
+| 🟨 | | [LeadsOnX](https://leadsonx.com) | Web, API, MCP | Finds public posts from people who look for a freelancer or an agency, with alerts in Telegram and by email |
 | 🟨 | | [Megablock](https://megablock.xyz) | Web | Block the tweet, its author, and every single person who liked it. |
 | 🟩 | | [Mugshot Bot](https://mugshotbot.com) | Web | Automated link previews |
 | 🟨 | | [NotPeople Thread Reader](https://notpeople.ai/thread-reader) | Web | Unroll an X thread from any of its posts into one page and copy as text or Markdown |
