@@ -290,6 +290,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | --- | --- | --- | --- | --- |
 | 🟫 | [❋](https://github.com/PierfrancescoSoffritti/android-youtube-player) | [Android Youtube Player](https://github.com/PierfrancescoSoffritti/android-youtube-player) | Kotlin | YouTube Player library for Android and Chromecast |
 | 🟫 | [❋](https://github.com/iawia002/annie) | [Annie](https://github.com/iawia002/annie) | Go | Video downloader |
+| 🟧 | | [BeyondComments](https://beyondcomments.io) | Web | Summarizes the comments on any public YouTube video into topics, sentiment, common questions and ranked viewer requests; free reports up to 50 comments, then one-time credit packs |
 | 🟨 | [❋](https://github.com/SomeStay07/errand-for-youtube) | [Errand for YouTube](https://somestay07.github.io/errand-for-youtube/) | Extension | Hide Shorts, the home feed and recommendations in Chrome and get a prompt to close the tab when a video ends |
 | 🟪 | [❋](https://github.com/FreeTubeApp/FreeTube) | [FreeTube](https://github.com/FreeTubeApp/FreeTube) | Desktop | The Private YouTube Client |
 | 🟨 | | [GetYouTubeTranscript](https://getyoutubetranscript.com) | Web, API | Get YouTube video transcripts with timestamps and export them as SRT, VTT, JSON, CSV, Markdown or TXT |
