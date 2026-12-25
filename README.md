@@ -371,6 +371,7 @@ Apps that can be used across multiple social media apps.
 | 🟨 | | [ORANO](https://oranoai.com) | iOS, Android, Web | Turn saved Reels, TikToks and YouTube videos into summaries, links and step-by-step plans |
 | 🟨 | | [Octopost](https://octopost.ink) | Web, API, MCP | Post, schedule and thread to X, Bluesky, Mastodon and LinkedIn from one place or from an agent over MCP, with a queue and human approval |
 | 🟨 | [❋](https://github.com/getopenpost/openpost) | [OpenPost](https://openpo.st) | Web | Self-hosted scheduling and publishing across multiple social networks |
+| 🟨 | | [PostEverywhere](https://posteverywhere.ai) | Web | Schedule and publish posts to Instagram, TikTok, X, LinkedIn, YouTube, Facebook, Threads and Pinterest from one calendar, with AI caption help |
 | 🟨 | | [PostWharf](https://postwharf.com) | Web, API, CLI, MCP | Publish one post to Instagram, TikTok, X, LinkedIn, YouTube, Facebook, Threads, Pinterest, Bluesky and Telegram from a web composer, REST API, CLI or hosted MCP server, with a delivery receipt per network |
 | 🟨 | [❋](https://github.com/postmill-ai/postmill-app) | [Postmill](https://postmill.ai) | Web | Self-hostable social media management platform with a visual publishing calendar, scheduling across 45+ channels, analytics, a unified engagement inbox and built-in image/video editor; AGPL-3.0 |
 | 🟩 | | [Profile Pic Maker](https://pfpmaker.com) | Web | Make an awesome profile picture |
