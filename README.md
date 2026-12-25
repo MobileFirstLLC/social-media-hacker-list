@@ -351,6 +351,7 @@ Apps that can be used across multiple social media apps.
 | 🟨 | | [Encer](https://encer.me/en) | Web | Interactive link-in-bio pages with polls, messages, giveaways, live updates, and privacy-aware analytics |
 | 🟫 | | [FanOwl](https://fanowl.dev) | Web, API, MCP | Public profiles, posts, comments, transcripts and ad libraries from TikTok, Instagram, YouTube, X, LinkedIn, Facebook and Threads as JSON, with a hosted MCP server |
 | 🟦 | | [Fastory](https://www.fastory.io) | Web | Stories editor for Snapchat, Facebook, Instagram |
+| 🟥 | | [FeedSaver](https://feedsaver.app) | Windows | Windows 10 and 11 desktop app that saves whole Instagram and TikTok accounts (posts, reels, stories, etc.) with a free daily limit and paid Pro |
 | 🟫 | | [FeedMCP](https://feedmcp.com) | Web, API, MCP | Search one keyword on up to 16 social platforms in a single request and get one merged list, or read TikTok Shop products and buyer reviews by country; pay-per-call with a small free trial |
 | 🟨 | | [ForceIndexer](https://forceindexer.com) | Web | Organize and index social media links from TikTok, Instagram, YouTube and more with bulk imports, platform detection, duplicate removal and searchable records. |
 | 🟫 | | [Groundsocial](https://groundsocial.dev) | API, MCP | Public posts, comments, profiles, transcripts and search as JSON from 77 platforms: Reddit, X, TikTok, Instagram, YouTube, LinkedIn, etc. |
