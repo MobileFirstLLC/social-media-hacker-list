@@ -411,6 +411,7 @@ Apps that can be used across multiple social media apps.
 | 🟦 | | [Storybeat](https://www.storybeat.com) | iOS, Android | Add music to your stories |
 | 🟧 | | [Storyheap](https://storyheap.com) | Web | Analytics for Snapchat & Instagram Stories |
 | 🟫 | | [TranscriptFetch](https://transcriptfetch.com) | Web, API, MCP | Transcripts of YouTube, TikTok and Instagram videos with timestamps, with AI transcription when a video has no captions, as JSON for code or AI agents |
+| 🟥 | | [Trusty Calculator](https://trustycalculator.com/math/aspect-ratio-calculator) | Web | Compare the crop and padding needed to turn one video into square posts or vertical clips |
 | 🟦 | [❋](https://github.com/trypostit/trypost) | [TryPost](https://github.com/trypostit/trypost) | Web | Open-source Social Media Scheduling |
 | 🟨 | | [Tuckii](https://tuckii.app) | iOS, Android | Save links and screenshots from TikTok, Instagram, X, YouTube, Reddit and other apps into searchable collections |
 | 🟥 | | [Video Size Reducer](https://videosizereducer.org) | Web | Compress video to a target file size to fit platform upload limits |
