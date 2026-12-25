@@ -63,6 +63,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | --- | --- | --- | --- | --- |
 | 🟨 | [❋](https://github.com/ArnaudLigny/F-Notifier) | [F-notifier](https://dev.ligny.org/F-Notifier/) | Extension | Displays Facebook notifications unread count |
 | 🟥 | | [FDOWN.net](https://fdown.net) | [Web](https://fdown.net), [Chrome](https://chromewebstore.google.com/detail/video-downloader-plus/njgehaondchbmjmajphnhlojfnbfokng) | Facebook video downloader |
+| 🟥 | | [FB Video Saver](https://fbvid.download/) | Web | Save public Facebook videos and Reels as MP4, with HD or SD when available. |
 | 🟥 | | [FBTake.com](https://fbtake.com) | Web |  Facebook video downloader |
 | 🟥 | | [FVDownloader.net](https://fvdownloader.net) | Web | Facebook Reels, Video, Profile Picture Downloader |
 | 🟥 | | [hhhfac.com](https://hhhfac.com) | Web | Facebook video, reels and photo downloader in HD MP4 |
