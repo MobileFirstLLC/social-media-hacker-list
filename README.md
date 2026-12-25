@@ -366,6 +366,7 @@ Apps that can be used across multiple social media apps.
 | 🟨 | | [MicroPoster](https://microposter.so) | Web | Automatically crosspost between X, Threads, Bluesky, Mastodon and LinkedIn, with scheduling and shadowban checks; 7-day free trial |
 | 🟨 | | [Multi Upload Tool](https://multi-upload-tool.com) | Web | Schedule one video to TikTok, YouTube Shorts, Instagram, Facebook, LinkedIn, Pinterest, Bluesky, Threads and X, with a REST API and MCP server |
 | 🟩 | [❋](https://github.com/non-npc/No-WEBP) | [No-WEBP](https://github.com/non-npc/No-WEBP) | Javascript | Chrome plugin to force original image formats (GIF, PNG, JPG) instead of WebP/AVIF |
+| 🟥 | | [NoSub](https://nosubapp.com/) | Web | Watch available Twitch and Kick VODs and clips—including available subscriber-only VODs—on desktop and mobile with synced replay chat, no signup or extension required |
 | 🟥 | | [NoWM](https://nowm.dev) | Web | No-watermark video downloader for TikTok, Douyin, Instagram, X, Threads, Kuaishou, Xiaohongshu & Weibo |
 | 🟨 | | [ORANO](https://oranoai.com) | iOS, Android, Web | Turn saved Reels, TikToks and YouTube videos into summaries, links and step-by-step plans |
 | 🟨 | | [Octopost](https://octopost.ink) | Web, API, MCP | Post, schedule and thread to X, Bluesky, Mastodon and LinkedIn from one place or from an agent over MCP, with a queue and human approval |
