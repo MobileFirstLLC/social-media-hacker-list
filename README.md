@@ -63,6 +63,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | --- | --- | --- | --- | --- |
 | 🟨 | [❋](https://github.com/ArnaudLigny/F-Notifier) | [F-notifier](https://dev.ligny.org/F-Notifier/) | Extension | Displays Facebook notifications unread count |
 | 🟥 | | [FDOWN.net](https://fdown.net) | [Web](https://fdown.net), [Chrome](https://chromewebstore.google.com/detail/video-downloader-plus/njgehaondchbmjmajphnhlojfnbfokng) | Facebook video downloader |
+| 🟥 | | [FB Video Saver](https://fbvid.download/) | Web | Save public Facebook videos and Reels as MP4, with HD or SD when available. |
 | 🟥 | | [FBTake.com](https://fbtake.com) | Web |  Facebook video downloader |
 | 🟥 | | [FVDownloader.net](https://fvdownloader.net) | Web | Facebook Reels, Video, Profile Picture Downloader |
 | 🟥 | | [hhhfac.com](https://hhhfac.com) | Web | Facebook video, reels and photo downloader in HD MP4 |
@@ -78,6 +79,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟥 | | [Audio Downloader](https://audiodownloader.app) | Web | Preview and download MP3 audio from public Instagram Reels, video posts, stories and highlights |
 | ⬛ | | [CommentKeyword](https://commentkeyword.com) | Web, [MCP server](https://github.com/commentkeyword/agent-toolkit) | Sends an automatic DM with your link to everyone who comments a chosen keyword on your post or reel |
 | 🟧 | | [Engagement Rate Calculator](https://engagementrate.app) | [Chrome](https://chromewebstore.google.com/detail/engagement-rate-calculato/pbnhnemmmpipgiocpenpimbabmhfined) | Measure engagement and post outliers on public Instagram profiles while logged in |
+| 🟧 | | [FollowerChange](https://followerchange.com/) | Web | Free browser-only tool to compare your own Instagram follower export and find non-followers; no password, login, or upload required |
 | 🟩 | | [Heepsy](https://www.heepsy.com) | Web | Uncover ideal influencers effortlessly |
 | 🟥 | | [hhhins.com](https://hhhins.com) | Web | Save Instagram videos and reels in original HD quality |
 | 🟧 | | [HypeAuditor](https://hypeauditor.com) | Web | Analyze any Instagram account for fake followers and likes |
@@ -95,6 +97,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟦 | | [Line Break Generator](https://pallyy.com/tools/instagram-line-break) | Web | Instagram Line Break Generator |
 | 🟧 | | [Nolyn Reels Views Checker](https://www.nolyn.ai/tools/instagram-reels-views-checker) | Web | Check view counts for a list of Instagram Reels |
 | 🟧 | | [PenguinRadar](https://penguinradar.com) | Web, MPC | Instagram viewer, tracker and analyzer for public accounts: view stories and track detected new follows, followers and unfollows over time |
+| 🟨 | | [SocialQ](https://socialq.richexplorer.com/) | macOS, Windows | $29 once (lifetime licence, no subscription): schedules Reels, photos and carousels to unlimited Instagram accounts from a Google Drive folder whose name sets the post time; uses your own Composio API key |
 | 🟥 | | [Stories Download](https://storiesdownload.com) | Web | Free Instagram Story downloader for public Reels and posts in HD, no login or watermark. |
 | 🟥 | | [Turn](https://www.turn.audio) | Web | Turn your audio into videos you can share on Instagram | 
 | 🟦 | | Unfold | [iOS](https://apps.apple.com/us/app/unfold-create-stories/id1247275033), [Android](https://play.google.com/store/apps/details?id=com.moonlab.unfold) | Create beautiful stories for Instagram |
@@ -175,7 +178,7 @@ If you would like to add a project or suggest some other correction, edit this r
 
 |  |  |  Name | Platform | Description |
 | --- | --- | --- | --- | --- |
-| 🟧 | | [Chat X-Ray](https://t.me/ChatXrayBot) | Telegram | Analyzes an exported WhatsApp or Telegram chat: relationship type, reply stats, signs of manipulation and contradictions with quotes, charts and a shareable result page |
+| 🟧 | | [Chat X-Ray](https://t.me/ChatXrayBot) | Telegram | Analyzes an exported WhatsApp or Telegram chat: relationship type, reply stats, signs of manipulation and contradictions, charts and a shareable result page |
 | ⬛ | | [Media Clean Labels](https://t.me/AIMediaclean_bot) | Telegram | Remove hidden metadata (C2PA, XMP, IPTC, software tags) from photos and videos before posting to Instagram or TikTok with optional blur of intimate areas or the eye area |
 | ⬛ | | [Media Clean Save](https://t.me/MediaCleanSave_bot) | Bot | Downloads public TikTok and Instagram videos by link with hidden file metadata removed and shows a short report of what was in the file |
 | 🟨 | | [OpenSparta](https://opensparta.com/en) | Web | Telegram operations SaaS workspace for conversation discovery, connected-account management, and proxy operations.                      |
@@ -245,6 +248,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟥 | | [hhhtwi.com](https://hhhtwi.com) | Web | Download video, GIFs and photos from twitter.com, x.com or t.co links in original quality |
 | 🟧 | | [Ilo](https://ilo.so) | Web | Twitter analytics |
 | 🟪 | | [Kizie](https://kizie.co) | Web | Cleaner, better way to browse Twitter |
+| 🟨 | | [LeadsOnX](https://leadsonx.com) | Web, API, MCP | Finds public posts from people who look for a freelancer or an agency, with alerts in Telegram and by email |
 | 🟨 | | [Megablock](https://megablock.xyz) | Web | Block the tweet, its author, and every single person who liked it. |
 | 🟩 | | [Mugshot Bot](https://mugshotbot.com) | Web | Automated link previews |
 | 🟨 | | [NotPeople Thread Reader](https://notpeople.ai/thread-reader) | Web | Unroll an X thread from any of its posts into one page and copy as text or Markdown |
@@ -287,6 +291,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | --- | --- | --- | --- | --- |
 | 🟫 | [❋](https://github.com/PierfrancescoSoffritti/android-youtube-player) | [Android Youtube Player](https://github.com/PierfrancescoSoffritti/android-youtube-player) | Kotlin | YouTube Player library for Android and Chromecast |
 | 🟫 | [❋](https://github.com/iawia002/annie) | [Annie](https://github.com/iawia002/annie) | Go | Video downloader |
+| 🟧 | | [BeyondComments](https://beyondcomments.io) | Web | Summarizes the comments on any public YouTube video into topics, sentiment, common questions and ranked viewer requests; free reports up to 50 comments, then one-time credit packs |
 | 🟨 | [❋](https://github.com/SomeStay07/errand-for-youtube) | [Errand for YouTube](https://somestay07.github.io/errand-for-youtube/) | Extension | Hide Shorts, the home feed and recommendations in Chrome and get a prompt to close the tab when a video ends |
 | 🟪 | [❋](https://github.com/FreeTubeApp/FreeTube) | [FreeTube](https://github.com/FreeTubeApp/FreeTube) | Desktop | The Private YouTube Client |
 | 🟨 | | [GetYouTubeTranscript](https://getyoutubetranscript.com) | Web, API | Get YouTube video transcripts with timestamps and export them as SRT, VTT, JSON, CSV, Markdown or TXT |
@@ -345,6 +350,7 @@ Apps that can be used across multiple social media apps.
 | 🟨 | | [Encer](https://encer.me/en) | Web | Interactive link-in-bio pages with polls, messages, giveaways, live updates, and privacy-aware analytics |
 | 🟫 | | [FanOwl](https://fanowl.dev) | Web, API, MCP | Public profiles, posts, comments, transcripts and ad libraries from TikTok, Instagram, YouTube, X, LinkedIn, Facebook and Threads as JSON, with a hosted MCP server |
 | 🟦 | | [Fastory](https://www.fastory.io) | Web | Stories editor for Snapchat, Facebook, Instagram |
+| 🟫 | | [FeedMCP](https://feedmcp.com) | Web, API, MCP | Search one keyword on up to 16 social platforms in a single request and get one merged list, or read TikTok Shop products and buyer reviews by country; pay-per-call with a small free trial |
 | 🟨 | | [ForceIndexer](https://forceindexer.com) | Web | Organize and index social media links from TikTok, Instagram, YouTube and more with bulk imports, platform detection, duplicate removal and searchable records. |
 | 🟫 | | [Groundsocial](https://groundsocial.dev) | API, MCP | Public posts, comments, profiles, transcripts and search as JSON from 77 platforms: Reddit, X, TikTok, Instagram, YouTube, LinkedIn, etc. |
 | ⬛ | [❋](https://github.com/Ananto30/hadith-every-hour) | [Hadith Every Hour](https://github.com/Ananto30/hadith-every-hour) | Python | Bot posting to Twitter and Facebook using Github actions |
@@ -371,6 +377,7 @@ Apps that can be used across multiple social media apps.
 | 🟨 | | [Octopost](https://octopost.ink) | Web, API, MCP | Post, schedule and thread to X, Bluesky, Mastodon and LinkedIn from one place or from an agent over MCP, with a queue and human approval |
 | 🟨 | [❋](https://github.com/getopenpost/openpost) | [OpenPost](https://openpo.st) | Web | Self-hosted scheduling and publishing across multiple social networks |
 | 🟨 | | [Postey](https://postey.ai) | Web, API, MCP | Write one draft, give it a separate caption for X, LinkedIn, Instagram, TikTok, YouTube, Threads, Bluesky, Facebook and Pinterest, then publish or schedule it; also sends DMs to people who comment on Instagram and X, and has a Store page for selling digital products; free plan, with AI and scheduling on paid plans |
+| 🟨 | | [PostEverywhere](https://posteverywhere.ai) | Web | Schedule and publish posts to Instagram, TikTok, X, LinkedIn, YouTube, Facebook, Threads and Pinterest from one calendar, with AI caption help |
 | 🟨 | | [PostWharf](https://postwharf.com) | Web, API, CLI, MCP | Publish one post to Instagram, TikTok, X, LinkedIn, YouTube, Facebook, Threads, Pinterest, Bluesky and Telegram from a web composer, REST API, CLI or hosted MCP server, with a delivery receipt per network |
 | 🟨 | [❋](https://github.com/postmill-ai/postmill-app) | [Postmill](https://postmill.ai) | Web | Self-hostable social media management platform with a visual publishing calendar, scheduling across 45+ channels, analytics, a unified engagement inbox and built-in image/video editor; AGPL-3.0 |
 | 🟩 | | [Profile Pic Maker](https://pfpmaker.com) | Web | Make an awesome profile picture |
@@ -378,12 +385,14 @@ Apps that can be used across multiple social media apps.
 | 🟥 | | [RefVid](https://refvid.com) | Web | Make AI videos that keep a character or product the same in every shot, from a few reference images |
 | 🟥 | | [Remove Audio Video Compressor](https://remove-audio.com/tools/compress-video) | Web | Compress a video in the browser to fit Discord, WhatsApp, email or social media size limits, without uploading it |
 | 🟨 | | [Revenue Scout](https://revenuescout.ai) | Web, [MCP](https://revenuescout.ai/product/agents) | Find buying signals in public posts across seven social platforms |
+| 🟨 | | [Rizamo](https://rizamo.com) | Web | Schedule and publish posts, read results and answer comments and messages, from a dashboard, REST API or MCP server |
 | 🟨 | | [Savebase](https://savebase.space) | Web, Extension | Save and organize posts from 11 social platforms with folders, tags, notes, reminders and media backup |
 | 🟥 | | [Savoclip](https://savoclip.com) | Web | Save public TikTok videos without the watermark, Instagram Reels and photos, and YouTube Shorts as MP4 or MP3 in the browser; free, no sign-up |
 | 🟫 | | [ScrapingRabbit](https://scrapingrabbit.com/apis) | Web, API, MCP | Public profiles, posts, comments and transcripts from YouTube, TikTok, Instagram, X, Bluesky, Telegram, Pinterest and more as JSON, with Python and Node SDKs; 1,000 free credits, then paid |
 | 🟨 | | [Set to Send](https://settosend.com) | Web, API, MCP | Schedule Bluesky posts and Pinterest Pins from one calendar and queue, with CSV import, a REST API and an MCP server; free for 10 posts a month |
 | 🟥 | | [shortshort](https://www.shortshort.io) | Web | Turn one long video (talk, podcast, course) into vertical 9:16 shorts with word-by-word captions |
 | 🟫 | [❋](https://github.com/sokomishalov/skraper) | [skraper](https://github.com/sokomishalov/skraper) | Kotlin | Library & CLI for scraping posts and media w/o authorization and page rendering: FB, IG, Twitter, YT, Reddit, etc. |
+| 🟨 | | [Skryvo](https://skryvo.ai) | Web, API, MCP | Write posts in your brand's voice, design their pictures and schedule them to your channels from one calendar or from Claude and ChatGPT; paid, 7-day free trial, no card |
 | 🟨 | | [Smart Post Studio](https://smartpoststudio.com) | Web, MacOS, Windows | Schedule posts to Instagram, X, TikTok, LinkedIn, YouTube, Threads, Facebook and Fanvue; the desktop app publishes media from your own machine in original quality; includes an MCP server for Claude, Cursor and other AI clients |
 | 🟫 | | [Social Fetch](https://www.socialfetch.dev) | Web, API, MCP | Public profiles, posts, comments and transcripts from TikTok, Instagram, YouTube, X, Reddit and LinkedIn as JSON, with a hosted MCP server |
 | 🟩 | [❋](https://github.com/LydiaTools/aspectory) | [Social Post Image Maker](https://lydiatools.github.io/aspectory) | Web | Compose platform-sized images for Pinterest, Instagram, Lemon8, and Facebook from your own copy; free and local-first |
