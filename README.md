@@ -89,6 +89,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟫 | [❋](https://github.com/adw0rd/instagrapi) | [instagrapi](https://github.com/adw0rd/instagrapi) | Python |  Unofficial Instagram private API for Python |
 | 🟫 | [❋](https://github.com/instaloader/instaloader) | [Instaloader](https://instaloader.github.io) | Python | Download pictures, video and metadata from Instagram | 
 | ⬛ | [❋](https://github.com/ayuuxh2/insta-p8) | [InstaAuto](https://ayush.myhabits.in) | Web | Self-hosted Instagram DM, comment, story, and AI reply automation |
+| 🟦 | | [Instatools](https://instatools.net/tools/) | Web | Free browser tools for creators: Reel transcripts as TXT, SRT or VTT, highlight covers, grid splitter, safe zone check and character counter; no account |
 | 🟥 | | [iStoryTracker](https://istorytracker.com) | Web | Anonymous Instagram Story viewer for public accounts — no Instagram login |
 | 🟦 | | [Kards](https://apps.apple.com/us/app/apple-store/id1448729099) | iOS | Instagram stories editor | 
 | 🟨 | | [Later](https://later.com/instagram-scheduler/auto-post/) | Web | Auto Publish for Instagram | 
