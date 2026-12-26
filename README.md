@@ -265,6 +265,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟧 | | [StockTwits](https://stocktwits.com) | Web, iOS, Android | Realtime tweets about stocks, crypto, futures, and forex |
 | 🟨 | | [TWMate](https://twmate.com) | Web | Twitter Video & GIF downloader |
 | 🟨 | | [Thread Reader](https://threadreaderapp.com) | Web/Bot | Read and share Twitter threads easily |
+| 🟪 | [❋](https://github.com/htanaka1234/TimelineDeck) | [TimelineDeck](https://github.com/htanaka1234/TimelineDeck) | Windows, macOS, Linux | Desktop client that tiles X's official web timelines, with multiple accounts, decks and windows, and word, region and language filters per tile (alpha; macOS and Linux are previews) |
 | 🟨 | | [Transformer.gg](https://transformer.gg) | Web, MCP | Marketplace where brands book sponsored posts on X creators, from the site or an MCP server |
 | 🟫 | [❋](https://github.com/tweepy/tweepy) | [Tweepy](https://www.tweepy.org) | Python | Twitter API client |
 | 🟫 | | [tweet.md](https://tweet.md) | Web, API | Convert X posts, threads, Articles, and profiles to clean Markdown for AI, research, and archives |
