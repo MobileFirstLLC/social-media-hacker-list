@@ -413,6 +413,7 @@ Apps that can be used across multiple social media apps.
 | 🟫 | | [TranscriptFetch](https://transcriptfetch.com) | Web, API, MCP | Transcripts of YouTube, TikTok and Instagram videos with timestamps, with AI transcription when a video has no captions, as JSON for code or AI agents |
 | 🟦 | [❋](https://github.com/trypostit/trypost) | [TryPost](https://github.com/trypostit/trypost) | Web | Open-source Social Media Scheduling |
 | 🟨 | | [Tuckii](https://tuckii.app) | iOS, Android | Save links and screenshots from TikTok, Instagram, X, YouTube, Reddit and other apps into searchable collections |
+| 🟨 | | [Uplora](https://uplora.io) | Web, Extension, API, CLI, MCP | Schedule one post to X, LinkedIn, YouTube, Bluesky, Mastodon, Telegram and more, with its own caption on each; comments inbox, analytics, client approvals, REST API, CLI and MCP server |
 | 🟥 | | [Video Size Reducer](https://videosizereducer.org) | Web | Compress video to a target file size to fit platform upload limits |
 | 🟨 | | [Warmr](https://warmr.pt-pro.ch/en/) | Web, MCP | Schedule posts to Instagram, TikTok, LinkedIn and YouTube from one calendar, with approval before publishing and an MCP server for Claude or ChatGPT; free for 12 posts a month on each network |
 | 🟦 | | [WAVconverter](https://www.wavconverter.com) | Web | Fast, free, secure audio file conversion for musicians and creators. |
