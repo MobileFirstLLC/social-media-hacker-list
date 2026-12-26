@@ -414,6 +414,7 @@ Apps that can be used across multiple social media apps.
 | 🟦 | [❋](https://github.com/trypostit/trypost) | [TryPost](https://github.com/trypostit/trypost) | Web | Open-source Social Media Scheduling |
 | 🟨 | | [Tuckii](https://tuckii.app) | iOS, Android | Save links and screenshots from TikTok, Instagram, X, YouTube, Reddit and other apps into searchable collections |
 | 🟥 | | [Video Size Reducer](https://videosizereducer.org) | Web | Compress video to a target file size to fit platform upload limits |
+| 🟥 | | [VibeRoll](https://viberoll.richexplorer.com/) | macOS, Windows | $29 once (lifetime licence, no subscription): turns a talking-head recording into a 9:16 reel with word-synced captions and b-roll, edited locally on your computer |
 | 🟨 | | [Warmr](https://warmr.pt-pro.ch/en/) | Web, MCP | Schedule posts to Instagram, TikTok, LinkedIn and YouTube from one calendar, with approval before publishing and an MCP server for Claude or ChatGPT; free for 12 posts a month on each network |
 | 🟦 | | [WAVconverter](https://www.wavconverter.com) | Web | Fast, free, secure audio file conversion for musicians and creators. |
 | 🟦 | | [Wavegrain](https://wavegrain.com) | Web | Make curated TikTok slideshows and Instagram carousels for your brand, then schedule and post them; includes a hosted MCP server for AI clients |
