@@ -193,6 +193,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟥 | | [Threads Downloader](https://threadsdownloader.com) | Web | Threads Video Downloader |
 | 🟩 | | [ThreadFaker](https://threadfaker.com) | Web | Fake Threads Post Generator |
 | 🟩 | | [Threads Circles](https://threadscircles.com) | Web | Create your own Threads interaction circle |
+| 🟫 | | [Threads Search Scraper](https://apify.com/getascraper/threads-search-scraper) | Web, API, MCP | Search public Threads posts by keyword or hashtag and export the text, author, time, likes and replies as JSON or CSV; no Threads login, paid per post on Apify |
 
 
 ### TikTok
