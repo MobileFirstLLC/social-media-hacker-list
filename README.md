@@ -375,6 +375,7 @@ Apps that can be used across multiple social media apps.
 | 🟨 | | [Multi Upload Tool](https://multi-upload-tool.com) | Web | Schedule one video to TikTok, YouTube Shorts, Instagram, Facebook, LinkedIn, Pinterest, Bluesky, Threads and X, with a REST API and MCP server |
 | 🟩 | [❋](https://github.com/non-npc/No-WEBP) | [No-WEBP](https://github.com/non-npc/No-WEBP) | Javascript | Chrome plugin to force original image formats (GIF, PNG, JPG) instead of WebP/AVIF |
 | 🟥 | | [NoWM](https://nowm.dev) | Web | No-watermark video downloader for TikTok, Douyin, Instagram, X, Threads, Kuaishou, Xiaohongshu & Weibo |
+| 🟫 | | [OneFeedAPI](https://onefeedapi.com) | API, MCP | Retrieve timestamped transcripts from Douyin, Kuaishou and WeChat Channels, or export public RedNote comments by note ID. Pay per use. |
 | 🟨 | | [ORANO](https://oranoai.com) | iOS, Android, Web | Turn saved Reels, TikToks and YouTube videos into summaries, links and step-by-step plans |
 | 🟨 | | [Octopost](https://octopost.ink) | Web, API, MCP | Post, schedule and thread to X, Bluesky, Mastodon and LinkedIn from one place or from an agent over MCP, with a queue and human approval |
 | 🟨 | [❋](https://github.com/getopenpost/openpost) | [OpenPost](https://openpo.st) | Web | Self-hosted scheduling and publishing across multiple social networks |
