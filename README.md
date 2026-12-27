@@ -391,6 +391,7 @@ Apps that can be used across multiple social media apps.
 | 🟥 | | [Recast Studio](https://recast.studio) | Web | Turn long-form video & audio content into engaging social media videos |
 | 🟥 | | [RefVid](https://refvid.com) | Web | Make AI videos that keep a character or product the same in every shot, from a few reference images |
 | 🟥 | | [Remove Audio Video Compressor](https://remove-audio.com/tools/compress-video) | Web | Compress a video in the browser to fit Discord, WhatsApp, email or social media size limits, without uploading it |
+| 🟨 | | [Retenu](https://retenu.app/en/) | iOS, MCP | Turn the Instagram, TikTok and Facebook videos you save into searchable notes: recipes with ingredients, places, steps and transcript; 5 free credits, then paid plans |
 | 🟨 | | [Revenue Scout](https://revenuescout.ai) | Web, [MCP](https://revenuescout.ai/product/agents) | Find buying signals in public posts across seven social platforms |
 | 🟨 | | [Rizamo](https://rizamo.com) | Web | Schedule and publish posts, read results and answer comments and messages, from a dashboard, REST API or MCP server |
 | 🟨 | | [Savebase](https://savebase.space) | Web, Extension | Save and organize posts from 11 social platforms with folders, tags, notes, reminders and media backup |
