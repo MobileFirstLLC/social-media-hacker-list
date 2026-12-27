@@ -305,6 +305,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟫 | [❋](https://github.com/mps-youtube/mps-youtube) | [mps-youtube](https://github.com/mps-youtube/mps-youtube) | Python | Terminal based YouTube player and downloader |
 | 🟪 | [❋](https://github.com/TeamNewPipe/NewPipe)| [NewPipe](https://github.com/TeamNewPipe/NewPipe) | Android | The lightweight YouTube experience for Android | 
 | 🟫 | [❋](https://github.com/fent/node-ytdl) | [node-ytdl](https://github.com/fent/node-ytdl) | Node.js | YouTube video downloader |
+| 🟪 | [❋](https://github.com/TuguiDragos/Petunia) | [Petunia](https://petunia.tuguidragos.com/) | macOS | Unofficial YouTube Music app with synced lyrics and video, in a window that takes the colors of whatever is playing; needs macOS 26 or later and Apple silicon |
 | 🟨 | | [Picture in Picture - PiP View](https://chromewebstore.google.com/detail/picture-in-picture-pip-vi/eaeedemddlledlghhjebjgdmhjekgegd) | Extension | Watch videos in a floating PiP window (always on top of other windows) |
 | 🟪 | [❋](https://github.com/TeamPiped/Piped) | [Piped](https://piped.kavin.rocks) | Web | Privacy-friendly YouTube frontend which is efficient by design |
 | 🟫 | | [Plainprobe YouTube Transcript](https://apify.com/plainprobe/youtube-transcript-ai) | Web, API, MCP | Transcripts of videos, playlists or channels as text, SRT, VTT or chunks linked to the exact second; paid per video on Apify, videos without captions are free |
