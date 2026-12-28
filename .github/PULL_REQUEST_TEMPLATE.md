@@ -1,14 +1,15 @@
 ### Pull Request Checklist
 
-I have included:
+Entry formatting includes:
 - [ ] app name
-- [ ] appropriate category (see "legend")
+- [ ] appropriate category symbol (see "legend")
 - [ ] link to the app and, if applicable, link to the source code repository 
 - [ ] platform(s)
-- [ ] short description
-
+- [ ] description: 1 sentence that describes the long-term core functionality or use case;
+      omit, for example, pricing details that are likely to change over time.
+      
 Placement:
-- [ ] entry placement is under the appropriate social media platform
+- [ ] placement is under the most appropriate social media platform
 - [ ] placement maintains alphabetical sort by app name
 
-Complete all of the above to have your PR approved.
+
