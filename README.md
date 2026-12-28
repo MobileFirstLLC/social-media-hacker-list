@@ -391,6 +391,7 @@ Apps that can be used across multiple social media apps.
 | 🟨 | | [ORANO](https://oranoai.com) | iOS, Android, Web | Turn saved Reels, TikToks and YouTube videos into summaries, links and step-by-step plans |
 | 🟨 | | [Octopost](https://octopost.ink) | Web, API, MCP | Post, schedule and thread to X, Bluesky, Mastodon and LinkedIn from one place or from an agent over MCP, with a queue and human approval |
 | 🟨 | [❋](https://github.com/getopenpost/openpost) | [OpenPost](https://openpo.st) | Web | Self-hosted scheduling and publishing across multiple social networks |
+| 🟨 | | [Postaluma](https://postaluma.com) | Web, API, MCP | Write a post once, adjust the text for each network, and publish or schedule it to Bluesky, Mastodon, Telegram, Discord and blogs from a calendar, a REST API or an AI assistant over MCP |
 | 🟨 | | [Postey](https://postey.ai) | Web, API, MCP | Write one draft, give it a separate caption per platform, then publish or schedule it; also sends DMs to people who comment on Instagram and X, and has a Store page for selling digital products |
 | 🟨 | | [PostEverywhere](https://posteverywhere.ai) | Web | Schedule and publish posts to Instagram, TikTok, X, LinkedIn, YouTube, Facebook, Threads and Pinterest from one calendar, with AI caption help |
 | 🟨 | | [PostWharf](https://postwharf.com) | Web, API, CLI, MCP | Publish one post to Instagram, TikTok, X, LinkedIn, YouTube, Facebook, Threads, Pinterest, Bluesky and Telegram from a web composer, REST API, CLI or hosted MCP server, with a delivery receipt per network |
