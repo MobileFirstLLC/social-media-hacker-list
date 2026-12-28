@@ -150,7 +150,7 @@ If you would like to add a project or suggest some other correction, edit this r
 |  |  | Name | Platform | Description |
 | --- | --- | --- | --- | --- |
 | 🟪 | | [Apollo](https://apolloapp.io) | iOS | Reddit client |
-| 🟧 | [❋](https://github.com/ArthurHeitmann/arctic_shift) | [Arctic Shift](https://arctic-shift.photon-reddit.com) | Web, API | A project to preserve Reddit comments  |
+| 🟧 | [❋](https://github.com/ArthurHeitmann/arctic_shift) | [Arctic Shift](https://github.com/ArthurHeitmann/arctic_shift) | Web, API | A project to preserve Reddit comments  |
 | ⬛ | | [F5Bot](https://f5bot.com) | Bot | Get an email when selected keywords are mentioned on Reddit |
 | 🟧 | | [Front Page Stats](https://frontpagestats.com) | Web | Reddit front page analytics |
 | 🟪 | | [HopWatch for Reddit](https://play.google.com/store/apps/details?id=com.ugglynoodle.hopwatch) | Android TV | Reddit client for TVs |
