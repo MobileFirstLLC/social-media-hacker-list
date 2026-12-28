@@ -164,7 +164,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟧 | | [SpideyData Reddit Scraper](https://kieapi.com/tools/reddit-scraper) | Web | Free Reddit scraper for public data: list a subreddit's posts, export comments to CSV, or search Reddit posts, no login |
 | 🟫 | [❋](https://github.com/andrewbanchich/shreddit) | [Shreddit](https://github.com/andrewbanchich/shreddit) | Rust | Reddit post/comment mass deletion. |
 | 🟧 | | [Subreddit Stats](https://subredditstats.com) | Web | Statistics for every subreddit |
-| 🟧 | | [UpvotePulse](https://upvotepulse.com/) | Web, API, MCP | Read-only Reddit public data API, RSS migration checker, private Atom 1.0, webhooks, and hosted MCP (unaffiliated with Reddit, Inc.) |
+| 🟧 | | [UpvotePulse](https://upvotepulse.com/) | Web, API, MCP | Read-only Reddit public data API, RSS migration checker, private Atom 1.0, webhooks, and hosted MCP |
 
 
 ### Snapchat
