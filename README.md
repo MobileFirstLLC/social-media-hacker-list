@@ -99,6 +99,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟧 | | [Nolyn Reels Views Checker](https://www.nolyn.ai/tools/instagram-reels-views-checker) | Web | Check view counts for a list of Instagram Reels |
 | 🟧 | | [PenguinRadar](https://penguinradar.com) | Web, MPC | Instagram viewer, tracker and analyzer for public accounts: view stories and track detected new follows, followers and unfollows over time |
 | 🟨 | | [SocialQ](https://socialq.richexplorer.com/) | macOS, Windows | $29 once (lifetime licence, no subscription): schedules Reels, photos and carousels to unlimited Instagram accounts from a Google Drive folder whose name sets the post time; uses your own Composio API key |
+| 🟧 | | [Soclytic Instagram Data Viewer](https://soclytic.com/tools/instagram-facebook-data-viewer/) | Web | Browse your own Instagram or Facebook JSON export (posts, comments, likes, saved items, follows) in the browser; no upload or signup |
 | 🟦 | | [Sofia Instagram Character Counter](https://www.sofia-post.com/en/tools/character-counter/instagram) | Web | Check caption length including hashtags against the Instagram character limit |
 | 🟥 | | [Stories Download](https://storiesdownload.com) | Web | Free Instagram Story downloader for public Reels and posts in HD, no login or watermark. |
 | 🟥 | | [Turn](https://www.turn.audio) | Web | Turn your audio into videos you can share on Instagram | 
@@ -210,6 +211,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟥 | | [SSSTikTok](https://ssstik.link) | Web | No-Watermark TikTok Video Downloader |
 | 🟧 | | [SearchComments](https://searchcomments.com) | Web | Search public TikTok and YouTube comments by text or author, filter the results, and download a basic CSV for free without a social account login |
 | 🟥 | | [SnapTik Downloader](https://snaptik.pro) | Web | TikTok Video Downloader Without Watermark |
+| 🟧 | | [Soclytic TikTok Data Viewer](https://soclytic.com/tools/tiktok-data-viewer/) | Web | Browse and search your own TikTok data download (watch history, likes, searches, comments) in the browser; no upload or signup |
 | 🟨 | | [StoryRecorder](https://storyrecorder.app) | Web | Monitor public TikTok creators and automatically save detected Stories; download videos, photos, Stories and Highlights |
 | 🟧 | | [TKMetrics](https://tkmetrics.com) | Web | TikTok creator stats: profile pages for 1,300+ creators, sample reports with plays and posting times, and a free money calculator |
 | 🟥 | | [Tik.ninja](https://tik.ninja) | Web | Fast and free TikTok viewer and downloader |
@@ -266,6 +268,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟨 | | [Readwise](https://readwise.io) | [iOS](https://apps.apple.com/us/app/readwise/id1476885528), [Android](https://play.google.com/store/apps/details?id=com.readwise) | Save and revisit your best twitter highlights |    
 | 🟥 | | [RememberThisX](https://www.rememberthisx.com) | Web | Download videos, GIFs and MP3 audio from public X/Twitter posts, no account needed |
 | 🟫 | [❋](https://github.com/Altimis/Scweet) | [Scweet](https://github.com/Altimis/Scweet) | Python | Twitter scraper using Selenium |
+| 🟧 | | [Soclytic X Archive Viewer](https://soclytic.com/tools/x-archive-viewer/) | Web | Search your own X archive by word and date and save matching posts as CSV, in the browser; no upload or signup |
 | 🟫 | [❋](https://github.com/Sorsa-io/sorsa-mcp) | [Sorsa API](https://api.sorsa.io/) | Web, API, MCP | Read public X profiles and timelines or look up posts by ID. Requires an API key, with 100 trial requests before paid use. |
 | 🟧 | | [StockTwits](https://stocktwits.com) | Web, iOS, Android | Realtime tweets about stocks, crypto, futures, and forex |
 | 🟨 | | [TWMate](https://twmate.com) | Web | Twitter Video & GIF downloader |
