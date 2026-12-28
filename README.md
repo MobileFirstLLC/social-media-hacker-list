@@ -393,6 +393,7 @@ Apps that can be used across multiple social media apps.
 | 🟨 | | [PostWharf](https://postwharf.com) | Web, API, CLI, MCP | Publish one post to Instagram, TikTok, X, LinkedIn, YouTube, Facebook, Threads, Pinterest, Bluesky and Telegram from a web composer, REST API, CLI or hosted MCP server, with a delivery receipt per network |
 | 🟨 | [❋](https://github.com/postmill-ai/postmill-app) | [Postmill](https://postmill.ai) | Web | Self-hostable social media management platform with a visual publishing calendar, scheduling across 45+ channels, analytics, a unified engagement inbox and built-in image/video editor; AGPL-3.0 |
 | 🟩 | | [Profile Pic Maker](https://pfpmaker.com) | Web | Make an awesome profile picture |
+| 🟨 | | [Publora](https://publora.com) | Web, API, MCP | Draft, schedule and publish posts to LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon and Telegram from one calendar, a REST API, or a hosted MCP server for Claude, ChatGPT and Cursor |
 | 🟥 | | [Recast Studio](https://recast.studio) | Web | Turn long-form video & audio content into engaging social media videos |
 | 🟥 | | [RefVid](https://refvid.com) | Web | Make AI videos that keep a character or product the same in every shot, from a few reference images |
 | 🟥 | | [Remove Audio Video Compressor](https://remove-audio.com/tools/compress-video) | Web | Compress a video in the browser to fit Discord, WhatsApp, email or social media size limits, without uploading it |
