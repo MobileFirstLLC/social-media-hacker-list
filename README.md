@@ -345,7 +345,7 @@ Apps that can be used across multiple social media apps.
 | 🟨 | | [BulkPublish](https://www.bulkpublish.com) | Web | Schedule, cross-post, and analyze posts on 15 social platforms, with a REST API and MCP server |
 | 🟩 | | [Canva](https://www.canva.com) | Web | Design social media graphics | 
 | 🟩 | | [Carbon](https://carbon.now.sh) | Web | Create images of code for sharing | 
-| 🟨 | | [Chime AI Scheduler](https://schedule.getchime.co/?utm_source=gh-mobilefirstllc-social-media-hacker-list&utm_medium=directory&utm_campaign=scheduler_listings) | Web, MCP | Write, schedule and publish posts to 20 networks, including LinkedIn, X, Instagram, TikTok, YouTube, Bluesky and Mastodon, by asking ChatGPT, Claude or any MCP app; free, except X posts at 5 cents each or 75 cents with a link |
+| 🟨 | | [Chime AI Scheduler](https://schedule.getchime.co) | Web, MCP | Write, schedule and publish posts to 20 networks (LinkedIn, X, Instagram, TikTok, YouTube, Bluesky, Mastodon, etc.), by asking ChatGPT, Claude or any MCP app |
 | 🟥 | [❋](https://github.com/ColinGPT9/clips-studio) | [Clips Kitty](https://colingpt9.github.io/clips-studio) | Windows | Turn Twitch, Kick and YouTube streams or long videos into captioned 9:16 clips for TikTok, Reels and Shorts, with AI that runs on your own PC |
 | 🟫 | | [CurlShot](https://curlshot.com/tools/open-graph-image-generator) | API | Render Open Graph share images (1200×630 PNG) from your own HTML template, one per post or page; free plan of 100 a month |
 | 🟫 | | [DataXAPI](https://dataxapi.com) | Web, API, MCP | For researchers and analysts pulling public posts, comments and creator metrics from Weibo, Zhihu, Douyin, Xiaohongshu, TikTok, YouTube and X as JSON; pay-per-call with free trial. |
