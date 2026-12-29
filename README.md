@@ -253,6 +253,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟨 | | [Dewey](https://getdewey.co) | Web | Search, organize, and share all your Twitter bookmarks |
 | 🟥 | | [Download Twitter Videos](https://play.google.com/store/apps/details?id=tweeter.gif.twittervideodownloader) | Android | Download videos |
 | 🟧 | | [ExportData](https://www.exportdata.io) | Web | Export Twitter Historical Data |
+| 🟦 | | [Findly.tools X Character Counter](https://findly.tools/free-tools/twitter-character-counter) | Web | Counts a post the way X does (each link 23, each emoji 2), checks the same text against Bluesky, Mastodon, Threads and LinkedIn limits, and splits a long post into a thread |
 | 🟥 | | [hhhtwi.com](https://hhhtwi.com) | Web | Download video, GIFs and photos from twitter.com, x.com or t.co links in original quality |
 | 🟧 | | [Ilo](https://ilo.so) | Web | Twitter analytics |
 | 🟪 | | [Kizie](https://kizie.co) | Web | Cleaner, better way to browse Twitter |
