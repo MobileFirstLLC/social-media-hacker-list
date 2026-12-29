@@ -435,3 +435,4 @@ Apps that can be used across multiple social media apps.
 | 🟦 | | [Wavegrain](https://wavegrain.com) | Web | Make curated TikTok slideshows and Instagram carousels for your brand, then schedule and post them; includes a hosted MCP server for AI clients |
 | 🟥 | | [Wavve](https://wavve.co) | Web | Turn audio into animated videos for sharing |
 | 🟥 | | [Zubtitle](https://zubtitle.com) | Web | Automatically add captions to any video |
+| 🟨 | | [Zumpo](https://zumpo.io/) | Web, API, MCP | Schedule posts across connected social accounts and compare engagement for each published post. |
