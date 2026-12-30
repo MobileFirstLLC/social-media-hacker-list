@@ -369,6 +369,7 @@ Apps that can be used across multiple social media apps.
 | 🟦 | | [Fastory](https://www.fastory.io) | Web | Stories editor for Snapchat, Facebook, Instagram |
 | 🟥 | | [FeedSaver](https://feedsaver.app) | Windows | Windows 10 and 11 desktop app that saves whole Instagram and TikTok accounts (posts, reels, stories, etc.) with a free daily limit and paid Pro |
 | 🟫 | | [FeedMCP](https://feedmcp.com) | Web, API, MCP | Search one keyword on up to 16 social platforms in a single request and get one merged list, or read TikTok Shop products and buyer reviews by country; pay-per-call with a small free trial |
+| 🟫 | | [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/social?utm_source=social-media-hacker-list&utm_medium=integration) | Web, API, CLI, MCP | Get public posts, profiles, comments and creator metrics as structured data, then use Firecrawl Search and Scrape to read pages linked from posts. |
 | 🟨 | | [ForceIndexer](https://forceindexer.com) | Web | Organize and index social media links from TikTok, Instagram, YouTube and more with bulk imports, platform detection, duplicate removal and searchable records. |
 | 🟫 | | [Groundsocial](https://groundsocial.dev) | API, MCP | Public posts, comments, profiles, transcripts and search as JSON from 77 platforms: Reddit, X, TikTok, Instagram, YouTube, LinkedIn, etc. |
 | ⬛ | [❋](https://github.com/Ananto30/hadith-every-hour) | [Hadith Every Hour](https://github.com/Ananto30/hadith-every-hour) | Python | Bot posting to Twitter and Facebook using Github actions |
