@@ -112,6 +112,7 @@ If you would like to add a project or suggest some other correction, edit this r
 
 |  |  | Name | Platform | Description |
 | --- | --- | --- | --- | --- |
+| 🟦 | | [Clinko LinkedIn Connection Note Generator](https://clinko.ai/en/tools/linkedin-connection-request-generator) | Web | Draft and copy a LinkedIn invitation note with a live character count |
 | 🟦 | | [CommenTron](https://chromewebstore.google.com/detail/commentron-%E2%80%94-ai-booster-f/hdappgahcgpifoabanfifjicfllpokgo) | Extension | Auto-Comment on LinkedIn Posts |
 | 🟫 | [❋](https://github.com/ebx/ebx-linkedin-sdk) | [ebx-linkedin-sdk](https://github.com/ebx/ebx-linkedin-sdk) | Java | A pure Java LinkedIn API client which implements the v2 API |
 | 🟨 | | [HeyReagent](https://heyreagent.com/?utm_source=social-media-hacker-list&utm_medium=listing) | Web | AI agent and hosted MCP server for your own LinkedIn account: read your inbox, send messages and invitations, search people, and work with posts |
