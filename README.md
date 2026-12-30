@@ -219,6 +219,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟥 | | [TikFace](https://tikface.com) | Web | TikTok Web Profile Viewer |
 | 🟥 | | [TikTok Downloader](https://tiktokdownloader.com) | Web | TikTok Video Downloader |
 | 🟧 | [❋](https://github.com/conoro/tiktok-rss-flat) | [TikTok RSS](https://github.com/conoro/tiktok-rss-flat) | GH Actions | Generate RSS feeds for TikTok accounts |
+| 🟫 | | [TikTok Shop Product Scraper](https://apify.com/getascraper/tiktok-shop-products-scraper) | Web, API, MCP | US TikTok Shop products by keyword, store or category link, with price, discount, rating, seller and sold count where shown; no TikTok login, paid per product on Apify |
 | 🟥 | | [TikTok Viewer](https://ttonlineviewer.com) | Web | Anonymous TikTok viewer for public profiles and stories |
 | 🟫 | [❋](https://github.com/davidteather/TikTok-Api) | [TikTok-Api](https://github.com/davidteather/TikTok-Api) | Python | The Unofficial TikTok API Wrapper In Python |
 | 🟫 | [❋](https://github.com/zerodytrash/TikTok-Live-Connector) | [TikTok-Live-Connector](https://github.com/zerodytrash/TikTok-Live-Connector) | Node.js | Node.js library to receive live stream events |
