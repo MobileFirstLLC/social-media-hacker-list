@@ -157,6 +157,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟧 | | [KissMyPost](https://kissmypost.com) | Web, API | Subreddit search, audience stats and historical brand mention counts for Reddit |
 | 🟧 | | [KissMyPost Research](https://kissmypost.com/research) | Web | Open datasets and findings from 20 years of Reddid |
 | 🟪 | | [Now for Reddit](https://play.google.com/store/apps/details?id=com.phyora.apps.reddit_now) | Android | Beautiful, easy-to-use app for browsing Reddit | 
+| 🟧 | | [PostRewind](https://postrewind.com/reddit) | Web | Search archived Reddit posts and comments by username, subreddit, or thread URL |
 | 🟫 | [❋](https://github.com/praw-dev/praw) | [PRAW](https://praw.readthedocs.io/en/latest/) | Python | Python Reddit API Wrapper for building bots |
 | 🟧 | | [Reddit Enhancement Suite](https://redditenhancementsuite.com) | Extension | suite of mods to enhance your reddit browsing experience |
 | 🟥 | | [RedditSave](https://redditsave.com) | Web, Extension, Bot | Reddit Video Downloader |
