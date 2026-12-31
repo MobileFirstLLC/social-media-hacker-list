@@ -270,6 +270,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟧 | | [Politwoops](https://projects.propublica.org/politwoops) | Web | Archive of deleted political tweets |
 | 🟨 | | [Readwise](https://readwise.io) | [iOS](https://apps.apple.com/us/app/readwise/id1476885528), [Android](https://play.google.com/store/apps/details?id=com.readwise) | Save and revisit your best twitter highlights |    
 | 🟥 | | [RememberThisX](https://www.rememberthisx.com) | Web | Download videos, GIFs and MP3 audio from public X/Twitter posts, no account needed |
+| 🟥 | | [SaveNowX](https://www.savenowx.com) | Web, [Chrome](https://chromewebstore.google.com/detail/bhjmopehdjkeibglekjcbnjdjfkakafk) | Download videos from public X/Twitter posts as MP4, MP3 or GIF, plus trim and compress tools, with no account needed |
 | 🟫 | [❋](https://github.com/Altimis/Scweet) | [Scweet](https://github.com/Altimis/Scweet) | Python | Twitter scraper using Selenium |
 | 🟧 | | [Soclytic X Archive Viewer](https://soclytic.com/tools/x-archive-viewer/) | Web | Search your own X archive by word and date and save matching posts as CSV, in the browser; no upload or signup |
 | 🟫 | [❋](https://github.com/Sorsa-io/sorsa-mcp) | [Sorsa API](https://api.sorsa.io/) | Web, API, MCP | Read public X profiles and timelines or look up posts by ID. Requires an API key, with 100 trial requests before paid use. |
