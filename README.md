@@ -393,6 +393,7 @@ Apps that can be used across multiple social media apps.
 | 🟧 | | [metricool](https://metricool.com) | Web | Sheduling and analytics for multiple social media platforms |
 | 🟨 | | [MicroPoster](https://microposter.so) | Web | Automatically crosspost between X, Threads, Bluesky, Mastodon and LinkedIn, with scheduling and shadowban checks; 7-day free trial |
 | 🟨 | | [Multi Upload Tool](https://multi-upload-tool.com) | Web | Schedule one video to TikTok, YouTube Shorts, Instagram, Facebook, LinkedIn, Pinterest, Bluesky, Threads and X, with a REST API and MCP server |
+| 🟥 | | [Nabfox](https://nabfox.com/) | Web | Saves videos, images, and GIFs from public posts on X, TikTok, Instagram, Facebook, and Pinterest in the browser |
 | 🟩 | [❋](https://github.com/non-npc/No-WEBP) | [No-WEBP](https://github.com/non-npc/No-WEBP) | Javascript | Chrome plugin to force original image formats (GIF, PNG, JPG) instead of WebP/AVIF |
 | 🟥 | | [NoWM](https://nowm.dev) | Web | No-watermark video downloader for TikTok, Douyin, Instagram, X, Threads, Kuaishou, Xiaohongshu & Weibo |
 | 🟫 | | [OneFeedAPI](https://onefeedapi.com) | API, MCP | Retrieve timestamped transcripts from Douyin, Kuaishou and WeChat Channels, or export public RedNote comments by note ID. Pay per use. |
