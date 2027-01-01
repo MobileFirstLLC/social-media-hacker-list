@@ -367,7 +367,7 @@ Apps that can be used across multiple social media apps.
 | 🟥 | | [Douzy](https://godouzy.com/en) | MacOS, Windows | Desktop app that saves videos, photo posts, profiles and playlists from Douyin, TikTok, YouTube, Telegram and X |
 | 🟥 | | [DownloadPremium](https://downloadpremium.net) | Web | Download videos and images from social platforms by pasting a link |
 | 🟩 | | [DynaPictures](https://dynapictures.com) | Web | Auto-generate banners for social media |
-| 🟦 | | [ETeext](https://www.eteext.com) | Web | Write a long post and set only the words you choose in bold, italic or script (Unicode) |
+| 🟦 | | [ETeext](https://www.eteext.com) | Web | Write a post once, style only the words you choose, and get a version ready for each network (length, threads, formatting) that you then post yourself |
 | 🟨 | | [Encer](https://encer.me/en) | Web | Interactive link-in-bio pages with polls, messages, giveaways, live updates, and privacy-aware analytics |
 | 🟫 | | [FanOwl](https://fanowl.dev) | Web, API, MCP | Public profiles, posts, comments, transcripts and ad libraries from TikTok, Instagram, YouTube, X, LinkedIn, Facebook and Threads as JSON, with a hosted MCP server |
 | 🟦 | | [Fastory](https://www.fastory.io) | Web | Stories editor for Snapchat, Facebook, Instagram |
