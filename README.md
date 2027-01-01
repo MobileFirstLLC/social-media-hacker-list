@@ -292,6 +292,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟨 | | [Twiks](https://chromewebstore.google.com/detail/twiks/pkmjihonggeefhkldlbdnpnhecgfgojc) | Extension | Adds special features like undo button |
 | 🟨 | | [Twitee Twitter Video Downloader](https://twitee.co/twitter-video-downloader) | Web | Download Twitter video for public X/Twitter viewer without account |
 | 🟫 | | [TwitterAPI.io](https://twitterapi.io) | Web, API, MCP, AI | X (Twitter) data API for developers: search, profiles, followers, timelines, real-time streams and webhooks, plus MCP and AI SDK tools |
+| 🟥 | | [TwitterGIF](https://twittergif.com/twitter-gif-downloader) | Web | Save an animation from a public X post as an MP4 or an animated GIF |
 | 🟧 | | [twtData](https://twtdata.com) | Web | Export X followers, following and tweets to CSV (paid per export), plus a dated archive of X trending topics by country (past week free, older days with a Trend Archive subscription) and a free one-handle bot-risk check, no account needed |
 | 🟨 | | [Typefully](https://typefully.app) | Web | Distraction-free editor to write & publish tweets and threads |
 | 🟨 | | [Xbase Extension](https://chrome.google.com/webstore/detail/ipldmffgjegnflofelcomladejjllfli) | Extension | Export your X Bookmarks for free |
