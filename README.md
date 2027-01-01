@@ -154,7 +154,6 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟧 | [❋](https://github.com/ArthurHeitmann/arctic_shift) | [Arctic Shift](https://github.com/ArthurHeitmann/arctic_shift) | Web, API | A project to preserve Reddit comments  |
 | ⬛ | | [F5Bot](https://f5bot.com) | Bot | Get an email when selected keywords are mentioned on Reddit |
 | 🟧 | | [Front Page Stats](https://frontpagestats.com) | Web | Reddit front page analytics |
-| 🟨 | | [Hearl](https://hearl.org) | Web | Monitors Reddit and other communities for mentions of your product, filters out noise with AI and tracks each relevant post until it is answered |
 | 🟪 | | [HopWatch for Reddit](https://play.google.com/store/apps/details?id=com.ugglynoodle.hopwatch) | Android TV | Reddit client for TVs |
 | 🟧 | | [KissMyPost](https://kissmypost.com) | Web, API | Subreddit search, audience stats and historical brand mention counts for Reddit |
 | 🟧 | | [KissMyPost Research](https://kissmypost.com/research) | Web | Open datasets and findings from 20 years of Reddid |
@@ -378,6 +377,7 @@ Apps that can be used across multiple social media apps.
 | 🟨 | | [ForceIndexer](https://forceindexer.com) | Web | Organize and index social media links from TikTok, Instagram, YouTube and more with bulk imports, platform detection, duplicate removal and searchable records. |
 | 🟫 | | [Groundsocial](https://groundsocial.dev) | API, MCP | Public posts, comments, profiles, transcripts and search as JSON from 77 platforms: Reddit, X, TikTok, Instagram, YouTube, LinkedIn, etc. |
 | ⬛ | [❋](https://github.com/Ananto30/hadith-every-hour) | [Hadith Every Hour](https://github.com/Ananto30/hadith-every-hour) | Python | Bot posting to Twitter and Facebook using Github actions |
+| 🟨 | | [Hearl](https://hearl.org) | Web | Monitors Reddit and other communities for mentions of your product, filters out noise with AI and tracks each relevant post until it is answered |
 | 🟥 | | [hhhdownload.com](https://hhhdownload.com) | Web | Download video, image and audio from Pinterest, Reddit, SoundCloud, Snapchat, Tumblr, Bandcamp, iFunny, Rumble, Streamable, Newgrounds and Suno |
 | 🟨 | | [Hootsuite](https://www.hootsuite.com) | iOS, Android, Web | Manage all your social media |
 | 🟨 | | [HypeFury](https://hypefury.com) | Web | Grow & monetize your social media |
