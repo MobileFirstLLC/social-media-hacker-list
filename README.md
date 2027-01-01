@@ -154,6 +154,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟧 | [❋](https://github.com/ArthurHeitmann/arctic_shift) | [Arctic Shift](https://github.com/ArthurHeitmann/arctic_shift) | Web, API | A project to preserve Reddit comments  |
 | ⬛ | | [F5Bot](https://f5bot.com) | Bot | Get an email when selected keywords are mentioned on Reddit |
 | 🟧 | | [Front Page Stats](https://frontpagestats.com) | Web | Reddit front page analytics |
+| 🟨 | | [Hearl](https://hearl.org) | Web | Monitors Reddit and other communities for mentions of your product, filters out noise with AI and tracks each relevant post until it is answered |
 | 🟪 | | [HopWatch for Reddit](https://play.google.com/store/apps/details?id=com.ugglynoodle.hopwatch) | Android TV | Reddit client for TVs |
 | 🟧 | | [KissMyPost](https://kissmypost.com) | Web, API | Subreddit search, audience stats and historical brand mention counts for Reddit |
 | 🟧 | | [KissMyPost Research](https://kissmypost.com/research) | Web | Open datasets and findings from 20 years of Reddid |
