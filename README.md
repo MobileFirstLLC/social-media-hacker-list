@@ -416,6 +416,7 @@ Apps that can be used across multiple social media apps.
 | 🟨 | | [Retenu](https://retenu.app/en/) | iOS, MCP | Turn the Instagram, TikTok and Facebook videos you save into searchable notes: recipes with ingredients, places, steps and transcript; 5 free credits, then paid plans |
 | 🟨 | | [Revenue Scout](https://revenuescout.ai) | Web, [MCP](https://revenuescout.ai/product/agents) | Find buying signals in public posts across seven social platforms |
 | 🟨 | | [Rizamo](https://rizamo.com) | Web | Schedule and publish posts, read results and answer comments and messages, from a dashboard, REST API or MCP server |
+|🟧||[Rookzo](https://rookzo.com)|Web, MCP|SEO, social and ads for Claude and ChatGPT with Search Console and GA4; owner approval, free plan|
 | 🟨 | | [Savebase](https://savebase.space) | Web, Extension | Save and organize posts from 11 social platforms with folders, tags, notes, reminders and media backup |
 | 🟥 | | [Savoclip](https://savoclip.com) | Web | Save public TikTok videos without the watermark, Instagram Reels and photos, and YouTube Shorts as MP4 or MP3 in the browser; free, no sign-up |
 | 🟫 | | [ScrapingRabbit](https://scrapingrabbit.com/apis) | Web, API, MCP | Public profiles, posts, comments and transcripts from YouTube, TikTok, Instagram, X, Bluesky, Telegram, Pinterest and more as JSON, with Python and Node SDKs; 1,000 free credits, then paid |
