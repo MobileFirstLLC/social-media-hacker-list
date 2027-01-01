@@ -295,6 +295,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟥 | | [TwitterGIF](https://twittergif.com/twitter-gif-downloader) | Web | Save an animation from a public X post as an MP4 or an animated GIF |
 | 🟧 | | [twtData](https://twtdata.com) | Web | Export X followers, following and tweets to CSV (paid per export), plus a dated archive of X trending topics by country (past week free, older days with a Trend Archive subscription) and a free one-handle bot-risk check, no account needed |
 | 🟨 | | [Typefully](https://typefully.app) | Web | Distraction-free editor to write & publish tweets and threads |
+| 🟫 | [❋](https://github.com/xanguard-tech/xanguard-mcp-server) | [Xanguard](https://xanguard.tech) | Web, API, MCP | Real-time sub-second Twitter/X WebSocket stream, REST API, deleted-post recovery, image OCR, webhooks, and open-source MCP server (199 ms 7-day B2B median). |
 | 🟨 | | [Xbase Extension](https://chrome.google.com/webstore/detail/ipldmffgjegnflofelcomladejjllfli) | Extension | Export your X Bookmarks for free |
 | 🟨 | | [Xbase](https://xbase.so) | Web | Get more knowldge from X bookmarks |
 | 🟫 | | [xdataapi.io](https://xdataapi.io) | Web, API, MCP | Read-only API for public X profiles, tweets, followers and search, billed per item, with a hosted MCP server |
