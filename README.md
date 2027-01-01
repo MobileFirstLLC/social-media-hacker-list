@@ -313,7 +313,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟨 | | [GetYouTubeTranscript](https://getyoutubetranscript.com) | Web, API | Get YouTube video transcripts with timestamps and export them as SRT, VTT, JSON, CSV, Markdown or TXT |
 | 🟨 | [❋](https://github.com/code4charity/YouTube-Extension) | [ImprovedTube](https://github.com/code4charity/YouTube-Extension) | Extension | Improved youtube experience |
 | 🟨 | | [Lyrics Here](https://robwu.nl/lyricshere) | Extension | Instant lyrics on YouTube |
-| 🟩 | | [MartLLM Thumbnail Generator](https://martllm.com/create/ai-thumbnail-generator?ref=agent:social-media-hacker-list) | Web, API | Describe a YouTube thumbnail (the person, the big words, the colors) and make it at 16:9 with your choice of AI image models, in the browser or through an API |
+| 🟩 | | [MartLLM Thumbnail Generator](https://martllm.com/create/ai-thumbnail-generator) | Web, API | Describe a YouTube thumbnail and make it at 16:9 with your choice of AI image models, in the browser or through an API |
 | 🟫 | [❋](https://github.com/mps-youtube/mps-youtube) | [mps-youtube](https://github.com/mps-youtube/mps-youtube) | Python | Terminal based YouTube player and downloader |
 | 🟪 | [❋](https://github.com/TeamNewPipe/NewPipe)| [NewPipe](https://github.com/TeamNewPipe/NewPipe) | Android | The lightweight YouTube experience for Android | 
 | 🟫 | [❋](https://github.com/fent/node-ytdl) | [node-ytdl](https://github.com/fent/node-ytdl) | Node.js | YouTube video downloader |
