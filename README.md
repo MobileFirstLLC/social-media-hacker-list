@@ -18,6 +18,7 @@
   <a href="#telegram">Telegram</a> &bull;
   <a href="#threads">Threads</a> &bull; 
   <a href="#tiktok">TikTok</a> &bull; 
+  <a href="#whatsapp">WhatsApp</a> &bull; 
   <a href="#x">X</a> &bull;   
   <a href="#youtube">Youtube</a> &bull; 
   <a href="#multi-platform">Multi-platform</a>
@@ -241,6 +242,13 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟥 | | [Viewoo](https://viewoo.co) | Web, MCP | View public TikTok profiles, active Stories, Highlights, comments and reposts without an account, plus Watchlist alerts and a read-only remote MCP server |
 | 🟥 | | [ViewTikStories](https://viewtikstories.com) | Web | View and download public TikTok Stories and videos anonymously |
 | 🟥 | | [ViewTiktok](https://viewtiktok.com) | Web | TikTok video, music, photo and slideshow downloader, with public profile and story viewing tools |
+
+
+### WhatsApp
+
+|  |  |  Name | Platform | Description |
+| --- | --- | --- | --- | --- |
+| 🟨 | | [WA Folders](https://chromewebstore.google.com/detail/hahfpdlfieloofgjhanljbbnakinfhil?utm_source=github&utm_medium=awesome-list&utm_campaign=b1_outbox&utm_content=20270101-mobilefirst-social-media) | Chrome extension | Organizes WhatsApp Web chats into folders and color labels, with local search, private notes, reminders and chat exports |
 
 
 ### X
