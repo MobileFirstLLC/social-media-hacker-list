@@ -362,6 +362,7 @@ Apps that can be used across multiple social media apps.
 | 🟨 | | [Chime AI Scheduler](https://schedule.getchime.co) | Web, MCP | Write, schedule and publish posts to 20 networks (LinkedIn, X, Instagram, TikTok, YouTube, Bluesky, Mastodon, etc.), by asking ChatGPT, Claude or any MCP app |
 | 🟥 | [❋](https://github.com/ColinGPT9/clips-studio) | [Clips Kitty](https://colingpt9.github.io/clips-studio) | Windows | Turn Twitch, Kick and YouTube streams or long videos into captioned 9:16 clips for TikTok, Reels and Shorts, with AI that runs on your own PC |
 | 🟫 | | [CurlShot](https://curlshot.com/tools/open-graph-image-generator) | API | Render Open Graph share images (1200×630 PNG) from your own HTML template, one per post or page; free plan of 100 a month |
+| 🟫 | | [DataRoute](https://dataroute.dev/apis/social) | API, MCP | Read public X posts, Reddit threads, YouTube video details and TikTok profiles through one API key; pay per request |
 | 🟫 | | [DataXAPI](https://dataxapi.com) | Web, API, MCP | For researchers and analysts pulling public posts, comments and creator metrics from Weibo, Zhihu, Douyin, Xiaohongshu, TikTok, YouTube and X as JSON; pay-per-call with free trial. |
 | 🟨 | | [dlvr.it](https://dlvrit.com) | Web | social media automation |
 | 🟥 | | [Douzy](https://godouzy.com/en) | MacOS, Windows | Desktop app that saves videos, photo posts, profiles and playlists from Douyin, TikTok, YouTube, Telegram and X |
