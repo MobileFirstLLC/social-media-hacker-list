@@ -311,6 +311,7 @@ If you would like to add a project or suggest some other correction, edit this r
 | 🟧 | | [BeyondComments](https://beyondcomments.io) | Web | Summarizes the comments on any public YouTube video into topics, sentiment, common questions and ranked viewer requests; free reports up to 50 comments, then one-time credit packs |
 | 🟨 | [❋](https://github.com/SomeStay07/errand-for-youtube) | [Errand for YouTube](https://somestay07.github.io/errand-for-youtube/) | Extension | Hide Shorts, the home feed and recommendations in Chrome and get a prompt to close the tab when a video ends |
 | 🟪 | [❋](https://github.com/FreeTubeApp/FreeTube) | [FreeTube](https://github.com/FreeTubeApp/FreeTube) | Desktop | The Private YouTube Client |
+| 🟧 | | [Forge Data YouTube Comments Scraper](https://apify.com/forge-data/youtube-comments-scraper) | Web, API, MCP | Exports YouTube comments and replies to CSV, Excel or JSON and collects only new ones on scheduled monitoring runs |
 | 🟨 | | [GetYouTubeTranscript](https://getyoutubetranscript.com) | Web, API | Get YouTube video transcripts with timestamps and export them as SRT, VTT, JSON, CSV, Markdown or TXT |
 | 🟨 | [❋](https://github.com/code4charity/YouTube-Extension) | [ImprovedTube](https://github.com/code4charity/YouTube-Extension) | Extension | Improved youtube experience |
 | 🟨 | | [Lyrics Here](https://robwu.nl/lyricshere) | Extension | Instant lyrics on YouTube |
