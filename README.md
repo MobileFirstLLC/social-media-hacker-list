@@ -441,6 +441,7 @@ Apps that can be used across multiple social media apps.
 | 🟥 | | [SoundMadeSeen](https://soundmadeseen.com) | Web | Create animated videos for sharing, add captions and create text content |
 | 🟥 | | [SpokesX](https://www.spokesx.com) | Web | Create short-form AI spokesperson and prompt-based marketing videos for TikTok, Instagram, and YouTube |
 | 🟨 | | [Spreadcast](https://spreadcast.app) | Web, MCP | Schedule posts to 11 networks from one calendar, or paste an App Store or Google Play link and get branded posts made from the app's news; free plan |
+| 🟨 | | [Status 200 Uploads](https://status200uploads.com) | Web, API, MCP | Schedule and publish posts to TikTok, Instagram, Facebook, YouTube, X, LinkedIn, Pinterest, Threads and Skool |
 | 🟥 | [❋](https://github.com/keenanlk/stayput) | [Stayput](https://stayput.dev/compress-video-for-discord) | Web | Fit a video under Discord's 10 MB free-account limit in the browser; the file is not uploaded and no account is needed |
 | 🟦 | | [Storybeat](https://www.storybeat.com) | iOS, Android | Add music to your stories |
 | 🟧 | | [Storyheap](https://storyheap.com) | Web | Analytics for Snapchat & Instagram Stories |
